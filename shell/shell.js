@@ -35,7 +35,7 @@
   var URL_LIVE = {
     nav: 'https://netcn.org/', ask: 'https://ask.netcn.org/', quiz: 'https://quiz.netcn.org/',
     game: 'https://game.netcn.org/', sky: 'https://sky.netcn.org/',
-    tools: 'https://tools.netcn.org/', template: 'https://template.netcn.org/'
+    tools: 'https://tools.netcn.org/', template: 'https://tpl.netcn.org/'
   };
   /* 本地预览用四套静态服务（repo root / ask/www / sky / template），端口与验收脚本一致 */
   var URL_LOCAL = {
@@ -83,7 +83,7 @@
         game: '游戏厅 · 49 款游戏 | netcn.org',
         sky: '火烧云 · 今晚晚霞、朝霞、星空、月亮观测指南',
         tools: '工具箱 · 度量衡、尺寸、汇率与日常计算 | tools.netcn.org',
-        template: '模板库 · 简历、办公、学习模板免费下载 | template.netcn.org'
+        template: '模板库 · 简历、办公、学习模板免费下载 | tpl.netcn.org'
       },
       themeDark: '切换为深色', themeLight: '切换为浅色',
       langToEn: '切换到英文', langToZh: '切换到中文',
@@ -123,7 +123,7 @@
         game: 'Arcade · 49 games, play instantly | game.netcn.org',
         sky: "Sky Watch · Tonight's sunset, stars & moon outlook | sky.netcn.org",
         tools: 'Tools · Units, Sizes, Rates & Everyday Calculators | tools.netcn.org',
-        template: 'Templates · Free resumes, office & study templates | template.netcn.org'
+        template: 'Templates · Free resumes, office & study templates | tpl.netcn.org'
       },
       themeDark: 'Switch to dark', themeLight: 'Switch to light',
       langToEn: 'Switch to English', langToZh: 'Switch to Chinese',
