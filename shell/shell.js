@@ -66,7 +66,7 @@
         tools: '搜索工具，如 英寸、鞋码、USD…',
         template: '搜索模板，如 简历、发票、计划表…'
       },
-      footNote: '© 2011–2026 netcn.org',
+      footNote: 'CC BY 4.0 · netcn.org',
       footSite: {
         nav: '900+ 站点',
         ask: '1,057 题 · 93 篇深度 Hub',
@@ -106,7 +106,7 @@
         tools: 'Search tools, e.g. inch, shoe size, USD…',
         template: 'Search templates, e.g. resume, invoice, planner…'
       },
-      footNote: '© 2011–2026 netcn.org',
+      footNote: 'CC BY 4.0 · netcn.org',
       footSite: {
         nav: '900+ sites',
         ask: '1,057 Q · 93 hubs',
