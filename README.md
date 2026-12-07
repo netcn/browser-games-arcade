@@ -18,12 +18,8 @@ npm build is required.
 
 ## License
 
-- Content and game code: CC BY 4.0.
-- Site shell and build code: MIT.
+- All original content, game code, site shell and build code: CC BY 4.0.
 
 Commercial use, modification and redistribution are allowed with credit to
 **netcn.org**, a link to <https://netcn.org/> and the CC BY 4.0 license. See
 `LICENSING.md`.
-
-Open-source entry point:
-<https://github.com/netcn/open-web-tools-templates>
