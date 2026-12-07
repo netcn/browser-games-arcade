@@ -26,11 +26,13 @@
 [data-nc="game"]{--nc-ac:#7c5cff;--nc-ac2:#00f0ff;--nc-soft:rgba(124,92,255,.14);--nc-glow:rgba(124,92,255,.30)}
 [data-nc="sky"]{--nc-ac:#d1432a;--nc-ac2:#ffb08a;--nc-soft:rgba(209,67,42,.10);--nc-glow:rgba(209,67,42,.26)}
 [data-nc="tools"]{--nc-ac:#0e7490;--nc-ac2:#67e8f9;--nc-soft:rgba(14,116,144,.10);--nc-glow:rgba(14,116,144,.28)}
+[data-nc="template"]{--nc-ac:#b45309;--nc-ac2:#fbbf24;--nc-soft:rgba(180,83,9,.10);--nc-glow:rgba(180,83,9,.28)}
 [data-theme="dark"] [data-nc="nav"],.dark [data-nc="nav"],[data-nc-tone="dark"][data-nc="nav"]{--nc-ac:#60a5fa;--nc-soft:rgba(96,165,250,.14);--nc-glow:rgba(96,165,250,.30)}
 [data-theme="dark"] [data-nc="ask"],.dark [data-nc="ask"],[data-nc-tone="dark"][data-nc="ask"]{--nc-ac:#1fd6b6;--nc-soft:rgba(31,214,182,.14);--nc-glow:rgba(31,214,182,.30)}
 [data-theme="dark"] [data-nc="quiz"],.dark [data-nc="quiz"],[data-nc-tone="dark"][data-nc="quiz"]{--nc-ac:#fb923c;--nc-soft:rgba(251,146,60,.14);--nc-glow:rgba(251,146,60,.30)}
 [data-theme="dark"] [data-nc="sky"],.dark [data-nc="sky"],[data-nc-tone="dark"][data-nc="sky"]{--nc-ac:#ff7a55;--nc-soft:rgba(255,122,85,.14);--nc-glow:rgba(255,122,85,.28)}
 [data-theme="dark"] [data-nc="tools"],.dark [data-nc="tools"],[data-nc-tone="dark"][data-nc="tools"]{--nc-ac:#22d3ee;--nc-soft:rgba(34,211,238,.14);--nc-glow:rgba(34,211,238,.30)}
+[data-theme="dark"] [data-nc="template"],.dark [data-nc="template"],[data-nc-tone="dark"][data-nc="template"]{--nc-ac:#fbbf24;--nc-soft:rgba(251,191,36,.14);--nc-glow:rgba(251,191,36,.30)}
 
 /* ---------- 顶栏 ---------- */
 /* 各站全局 box-sizing 不同（部分站有 reset、部分没有），壳层统一固定，
@@ -53,6 +55,7 @@
 [data-nc="game"] .nc-mk,[data-nc="game"] .brand-ic{background-image:url("mk-game.png")}
 [data-nc="sky"] .nc-mk,[data-nc="sky"] .brand-ic{background-image:url("mk-sky.png")}
 [data-nc="tools"] .nc-mk,[data-nc="tools"] .brand-ic{background-image:url("mk-tools.png")}
+[data-nc="template"] .nc-mk{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='12' y='6' width='40' height='52' rx='5' fill='%23fbbf24'/%3E%3Cpath d='M20 18h24M20 26h24M20 34h16' stroke='%239a5b00' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M34 43l5 5 9-11' fill='none' stroke='%239a5b00' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
 [data-nc="game"] .brand-ic{background-repeat:no-repeat;background-position:center;
   background-size:contain}
 [data-nc="game"] .brand-ic>*{display:none}
@@ -100,6 +103,36 @@
   font-family:inherit;font-size:12px;font-weight:700;text-decoration:none;transition:.16s}
 .nc-tools button:hover,.nc-tools a:hover{color:var(--nc-ac);border-color:var(--nc-ac);background:var(--nc-soft)}
 .nc-tools .theme-toggle,.nc-tools [id="theme"]{border-radius:999px;padding:0;width:var(--nc-h)}
+.nc-tools .nc-menu-btn{display:none;font-size:16px;line-height:1}
+
+/* 窄屏站群菜单：全屏遮罩 + 面板，不做下拉、不横向滑动 */
+.nc-sitemenu{position:fixed;inset:0;z-index:140;display:flex;align-items:flex-start;justify-content:center;
+  padding:calc(14px + env(safe-area-inset-top,0px)) 14px 14px;
+  background:rgba(5,8,13,.62);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  opacity:0;transition:opacity .18s ease}
+.nc-sitemenu.is-open{opacity:1}
+.nc-sitemenu[hidden]{display:none}
+.nc-sitemenu-panel{width:min(520px,100%);max-height:calc(100vh - 28px - env(safe-area-inset-top,0px));
+  overflow:auto;box-sizing:border-box;padding:14px;border-radius:18px;
+  background:var(--ui-card,#fff);border:1px solid var(--ui-line,#e5e8ee);
+  box-shadow:var(--ui-shadow-up,0 18px 50px rgba(20,28,48,.22))}
+.nc-sitemenu-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:2px 2px 10px}
+.nc-sitemenu-head strong{font-size:14px;color:var(--ui-ink,#141821)}
+.nc-sitemenu-close{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;
+  border:1px solid var(--ui-line,#e5e8ee);border-radius:10px;background:transparent;color:var(--ui-ink2,#5c6577);
+  font-family:inherit;font-size:22px;line-height:1;cursor:pointer}
+.nc-sitemenu-close:hover{color:var(--ui-ac,#2563eb);border-color:var(--ui-ac,#2563eb)}
+.nc-sitemenu-list{display:grid;gap:4px}
+.nc-sitemenu-list a{display:flex;align-items:center;gap:11px;padding:11px 10px;border-radius:12px;
+  text-decoration:none;color:var(--ui-ink,#141821);border:1px solid transparent}
+.nc-sitemenu-list a:hover,.nc-sitemenu-list a:focus-visible{background:var(--ui-surface,#f4f6f8);border-color:var(--ui-line,#e5e8ee);outline:0}
+.nc-sitemenu-list a[aria-current="page"]{background:var(--ui-ac-soft,rgba(37,99,235,.08));border-color:var(--ui-ac-soft,rgba(37,99,235,.18))}
+.nc-sitemenu-ic{flex:0 0 auto;width:34px;height:34px;display:grid;place-items:center;border-radius:10px;
+  background:var(--ui-surface,#f4f6f8);font-size:18px}
+.nc-sitemenu-tx{display:block;min-width:0}
+.nc-sitemenu-tx b{display:block;font-size:13px;line-height:1.35;color:var(--ui-ink,#141821)}
+.nc-sitemenu-tx small{display:block;margin-top:1px;font-size:11px;line-height:1.35;color:var(--ui-ink3,#98a1b0)}
+body.nc-menu-open{overflow:hidden}
 
 /* ---------- 页脚 ---------- */
 .nc-foot{display:flex;align-items:center;flex-wrap:wrap;gap:7px 12px;
@@ -169,9 +202,10 @@
 .nc-tabbar{display:none}
 .nc-install{display:none}
 
-@media (max-width:768px){
-  /* 顶栏收成一行：胶囊导航交给底部 Tab，避免上下两层重复入口 */
-  .nc-shell .nc-sw{display:none}
+@media (max-width:1099px){
+  /* 顶栏收成一行：胶囊导航交给站群菜单 + 底部 Tab */
+  html.nc-js .nc-shell .nc-sw{display:none}
+  .nc-tools .nc-menu-btn{display:inline-flex}
   .nc-shell{gap:6px;padding-top:6px;padding-bottom:6px}
   .nc-brand{font-size:13px}
   .nc-mk{width:26px;height:26px}
@@ -243,6 +277,13 @@
   }
   .nc-install .nc-install-go{background:var(--ui-ac,#2563eb);border-color:var(--ui-ac,#2563eb);color:#fff}
   .nc-install .nc-install-no{padding:4px 9px;font-size:14px;line-height:1}
+}
+
+/* 平板窄屏：底部 Tab 居中、不铺满整屏 */
+@media (min-width:769px) and (max-width:1099px){
+  .nc-tabbar{left:50%;right:auto;transform:translateX(-50%);width:min(760px,100%);
+    border-left:1px solid var(--ui-line,#e5e8ee);border-right:1px solid var(--ui-line,#e5e8ee);
+    border-radius:16px 16px 0 0}
 }
 
 /* 320px 极窄屏：8 个站群 Tab 仍保持单行，英文长标签也不互相挤压 */
