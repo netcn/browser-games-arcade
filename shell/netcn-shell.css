@@ -25,10 +25,12 @@
 [data-nc="quiz"]{--nc-ac:#c2410c;--nc-ac2:#ffb56b;--nc-soft:rgba(194,65,12,.09);--nc-glow:rgba(194,65,12,.26)}
 [data-nc="game"]{--nc-ac:#7c5cff;--nc-ac2:#00f0ff;--nc-soft:rgba(124,92,255,.14);--nc-glow:rgba(124,92,255,.30)}
 [data-nc="sky"]{--nc-ac:#d1432a;--nc-ac2:#ffb08a;--nc-soft:rgba(209,67,42,.10);--nc-glow:rgba(209,67,42,.26)}
+[data-nc="tools"]{--nc-ac:#0e7490;--nc-ac2:#67e8f9;--nc-soft:rgba(14,116,144,.10);--nc-glow:rgba(14,116,144,.28)}
 [data-theme="dark"] [data-nc="nav"],.dark [data-nc="nav"],[data-nc-tone="dark"][data-nc="nav"]{--nc-ac:#60a5fa;--nc-soft:rgba(96,165,250,.14);--nc-glow:rgba(96,165,250,.30)}
 [data-theme="dark"] [data-nc="ask"],.dark [data-nc="ask"],[data-nc-tone="dark"][data-nc="ask"]{--nc-ac:#1fd6b6;--nc-soft:rgba(31,214,182,.14);--nc-glow:rgba(31,214,182,.30)}
 [data-theme="dark"] [data-nc="quiz"],.dark [data-nc="quiz"],[data-nc-tone="dark"][data-nc="quiz"]{--nc-ac:#fb923c;--nc-soft:rgba(251,146,60,.14);--nc-glow:rgba(251,146,60,.30)}
 [data-theme="dark"] [data-nc="sky"],.dark [data-nc="sky"],[data-nc-tone="dark"][data-nc="sky"]{--nc-ac:#ff7a55;--nc-soft:rgba(255,122,85,.14);--nc-glow:rgba(255,122,85,.28)}
+[data-theme="dark"] [data-nc="tools"],.dark [data-nc="tools"],[data-nc-tone="dark"][data-nc="tools"]{--nc-ac:#22d3ee;--nc-soft:rgba(34,211,238,.14);--nc-glow:rgba(34,211,238,.30)}
 
 /* ---------- 顶栏 ---------- */
 /* 各站全局 box-sizing 不同（部分站有 reset、部分没有），壳层统一固定，
@@ -50,6 +52,7 @@
 [data-nc="quiz"] .nc-mk{background-image:url("mk-quiz.png")}
 [data-nc="game"] .nc-mk,[data-nc="game"] .brand-ic{background-image:url("mk-game.png")}
 [data-nc="sky"] .nc-mk,[data-nc="sky"] .brand-ic{background-image:url("mk-sky.png")}
+[data-nc="tools"] .nc-mk,[data-nc="tools"] .brand-ic{background-image:url("mk-tools.png")}
 [data-nc="game"] .brand-ic{background-repeat:no-repeat;background-position:center;
   background-size:contain}
 [data-nc="game"] .brand-ic>*{display:none}
@@ -255,3 +258,14 @@
   .nc-shell{padding-top:calc(6px + env(safe-area-inset-top,0px))}
 }
 @media (prefers-reduced-motion:reduce){.nc-tabbar a,.nc-install{transition:none!important}}
+
+
+/* 2026-12-07：出尘入画 / 稀奇奇 / 尺度退出顶栏、页脚与底部 Tab。
+   旧页面若仍写死外站链接，先隐藏，避免 JS 加载前闪一下；shell.js 也会移除节点。 */
+.nc-sw a[data-nc-to="chenhua"],.nc-sw a[data-nc-to="xiqi"],.nc-sw a[data-nc-to="chidu"],
+.nc-foot-nav a[data-nc-to="chenhua"],.nc-foot-nav a[data-nc-to="xiqi"],.nc-foot-nav a[data-nc-to="chidu"],
+.nc-tabbar a[data-nc-to="chenhua"],.nc-tabbar a[data-nc-to="xiqi"],.nc-tabbar a[data-nc-to="chidu"],
+.nc-sw a[href*="chenhua.net"],.nc-sw a[href*="xiqiqi.com"],.nc-sw a[href*="chidu.org"],
+.nc-foot-nav a[href*="chenhua.net"],.nc-foot-nav a[href*="xiqiqi.com"],.nc-foot-nav a[href*="chidu.org"]{
+  display:none!important;
+}

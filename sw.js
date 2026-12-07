@@ -1,14 +1,14 @@
 /* ============================================================
    游戏厅 Service Worker（game/ 子站）
-   —— 缓存版本：arcade-hall-v31（2026-11-19：低分棋盘/首屏画质专项；blocks、2048、扫雷、数方、连连看、迷宫、战棋、骰子、黑白棋、跳棋、填数、24点）
+   —— 缓存版本：arcade-hall-v33（2026-11-19：方形分割/电路连接精装画质；深蓝谜题册与电源控制台）
    —— 策略：HTML 导航 network-first（离线回退缓存）；
            静态资源（JS/CSS/字体/图片）cache-first
    —— 预缓存：2D 首页 + 49 款游戏页 + 子站 assets 核心
    版本号约定：全站所有本地 js/css/woff2 只用 ASSET_VER 一个值，
    HTML 由 tools/normalize_pages.py 统一注入，改版只需改这里 + 工具里的 VER。
    ============================================================ */
-var CACHE = 'arcade-hall-v32';
-var ASSET_VER = '20261119f1';
+var CACHE = 'arcade-hall-v33';
+var ASSET_VER = '20261119r';
 
 /* 各游戏目录内的额外脚本（非 <id>.js / <id>-i18n.js），
    需与 index.html 中同版本号一起预缓存 */

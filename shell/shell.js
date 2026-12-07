@@ -1,13 +1,12 @@
 /* ============================================================
-   netcn 统一运行时内核 · v20261119f1
+   netcn 统一运行时内核 · v20261207a1
    ------------------------------------------------------------
-   五站共用一份：判站、明暗、中英字典、顶栏/页脚/搜索/无障碍文案、
+   六站共用一份：判站、明暗、中英字典、顶栏/页脚/搜索/无障碍文案、
    首页标题、移动端 App 底部 Tab、状态栏颜色、PWA 安装钩子。
-   各站业务核心（检索 / 题库 / 游戏 / 气象）仍完全独立，不在此文件内。
+   各站业务核心（检索 / 题库 / 游戏 / 气象 / 工具）仍完全独立。
 
-   2026-11-18：五个 netcn 站统一为同一套「五站 + 三外站」入口。
-   顶栏 / 页脚 / 底部 Tab 都由本文件补齐缺失的外站链接与免责声明，
-   这样 1,973 个既有 HTML 不需要逐个改也能保持同一顺序。
+   2026-12-07：六站统一入口（导航 / 问答 / 体操 / 游戏 / 火烧云 / 工具）。
+   出尘入画 / 稀奇奇 / 尺度退出顶栏、页脚与底部 Tab；外站链接不再由壳层补齐。
    事件契约不变：ncn:theme / ncn:lang 仍是唯一真源。
    ============================================================ */
 (function () {
@@ -15,7 +14,8 @@
   var d = document, r = d.documentElement;
   var host = (location.hostname || '').replace(/^www\./, '');
   var key = /^ask\./.test(host) ? 'ask' : /^quiz\./.test(host) ? 'quiz'
-    : /^game\./.test(host) ? 'game' : /^sky\./.test(host) ? 'sky' : 'nav';
+    : /^game\./.test(host) ? 'game' : /^sky\./.test(host) ? 'sky'
+    : /^tools\./.test(host) ? 'tools' : 'nav';
   var path = (location.pathname || '').split('/')[1] || '';
   var local = host === 'localhost' || host === '127.0.0.1';
   if (local) {
@@ -23,41 +23,40 @@
        否则 ask 内页 /topic/... 会被误判成 nav，品牌名渲染错站。 */
     if (location.port === '8802') key = 'ask';
     else if (location.port === '8803') key = 'sky';
-    else if (path === 'quiz' || path === 'game' || path === 'ask' || path === 'sky') key = path;
+    else if (path === 'quiz' || path === 'game' || path === 'ask' || path === 'sky' || path === 'tools') key = path;
     else if (path === 'home') key = 'nav';
   }
-  var force = (location.search.match(/[?&]nc=(nav|ask|quiz|game|sky)/) || [])[1];
+  var force = (location.search.match(/[?&]nc=(nav|ask|quiz|game|sky|tools)/) || [])[1];
   if (force) key = force;
 
-  var SITES = ['nav', 'ask', 'quiz', 'game', 'sky'];
+  var SITES = ['nav', 'ask', 'quiz', 'game', 'sky', 'tools'];
   var URL_LIVE = {
     nav: 'https://netcn.org/', ask: 'https://ask.netcn.org/', quiz: 'https://quiz.netcn.org/',
-    game: 'https://game.netcn.org/', sky: 'https://sky.netcn.org/'
+    game: 'https://game.netcn.org/', sky: 'https://sky.netcn.org/',
+    tools: 'https://tools.netcn.org/'
   };
   /* 本地预览用三套静态服务（repo root / ask/www / sky），端口与验收脚本一致 */
   var URL_LOCAL = {
     nav: 'http://127.0.0.1:8801/home/', ask: 'http://127.0.0.1:8802/?nc=ask',
     quiz: 'http://127.0.0.1:8801/quiz/', game: 'http://127.0.0.1:8801/game/',
-    sky: 'http://127.0.0.1:8803/?nc=sky'
+    sky: 'http://127.0.0.1:8803/?nc=sky',
+    tools: 'http://127.0.0.1:8080/tools/'
   };
   var URLS = local ? URL_LOCAL : URL_LIVE;
-  var ICON = { nav: '🧭', ask: '🔬', quiz: '🧩', game: '🕹️', sky: '🌇' };
-  /* 三个站群外站：不再只挂在 nav 首页；五站顶栏/页脚/Tab 都补齐。 */
-  var EXTRA_TAB = [
-    { key: 'chenhua', href: 'https://chenhua.net/', icon: '🖼️' },
-    { key: 'xiqi', href: 'https://xiqiqi.com/', icon: '🔮' },
-    { key: 'chidu', href: 'https://chidu.org/', icon: '📐' }
-  ];
+  var ICON = { nav: '🧭', ask: '🔬', quiz: '🧩', game: '🕹️', sky: '🌇', tools: '📐' };
+  /* 顶部 / 页脚 / 底部 Tab 统一为 netcn 六站；外站不再进导航。 */
+  var EXTRA_TAB = [];
 
   /* ---------- 1. 全站中英字典（唯一真源） ---------- */
   var I18N = {
     zh: {
-      site: { nav: '导航', ask: '科学问答', quiz: '头脑体操', game: '游戏厅', sky: '火烧云', chenhua: '出尘入画', xiqi: '稀奇奇', chidu: '尺度' },
-      tab: { nav: '导航', ask: '问答', quiz: '脑力', game: '游戏', sky: '观天', chenhua: '尘画', xiqi: '稀奇', chidu: '尺度' },
-      brand: { nav: '简洁导航', ask: '科学问答', quiz: '头脑体操', game: '游戏厅', sky: '火烧云' },
+      site: { nav: '导航', ask: '科学问答', quiz: '头脑体操', game: '游戏厅', sky: '火烧云', chenhua: '出尘入画', xiqi: '稀奇奇', chidu: '尺度', tools: '工具' },
+      tab: { nav: '导航', ask: '问答', quiz: '脑力', game: '游戏', sky: '观天', chenhua: '尘画', xiqi: '稀奇', chidu: '尺度', tools: '工具' },
+      brand: { nav: '简洁导航', ask: '科学问答', quiz: '头脑体操', game: '游戏厅', sky: '火烧云', tools: '工具' },
       ph: {
         nav: '搜索站点...', ask: '搜索科学问题，或随便逛逛…', quiz: '搜索 1,166 题…',
-        game: '搜索游戏…（按 / 聚焦）', sky: '搜城市，如 上海 / 敦煌'
+        game: '搜索游戏…（按 / 聚焦）', sky: '搜城市，如 上海 / 敦煌',
+        tools: '搜索工具，如 英寸、鞋码、USD…'
       },
       footNote: '© 2011–2026 netcn.org',
       footSite: {
@@ -65,14 +64,16 @@
         ask: '1,057 题 · 93 篇深度 Hub',
         quiz: '1,166 题',
         game: '49 款游戏',
-        sky: '518 城 · 数据仅供参考'
+        sky: '518 城 · 数据仅供参考',
+        tools: '3 个原型页 · 本地计算'
       },
       title: {
         nav: '简洁导航 - 精选网址导航 | netcn.org',
         ask: '科学问答 · 93 篇深度 Hub + 1,057 题 | ask.netcn.org',
         quiz: '头脑体操 - 1,166 道脑筋急转弯·猜字谜·猜谜语·智力测试',
         game: '游戏厅 · 49 款游戏 | netcn.org',
-        sky: '火烧云 · 今晚晚霞、朝霞、星空、月亮观测指南'
+        sky: '火烧云 · 今晚晚霞、朝霞、星空、月亮观测指南',
+        tools: '工具 · 度量衡、尺寸、汇率 | tools.netcn.org'
       },
       themeDark: '切换为深色', themeLight: '切换为浅色',
       langToEn: '切换到英文', langToZh: '切换到中文',
@@ -81,12 +82,13 @@
       installTitle: '把 netcn 装到桌面，用起来更像 App', installBtn: '安装', installNo: '不用了'
     },
     en: {
-      site: { nav: 'Nav', ask: 'Science Q&A', quiz: 'Brain Teasers', game: 'Arcade', sky: 'Sky Watch', chenhua: 'Chenhua', xiqi: 'Xiqiqi', chidu: 'Chidu' },
-      tab: { nav: 'Nav', ask: 'Ask', quiz: 'Quiz', game: 'Games', sky: 'Sky', chenhua: 'Chenhua', xiqi: 'Xiqiqi', chidu: 'Chidu' },
-      brand: { nav: 'Simple Nav', ask: 'Science Q&A', quiz: 'Brain Teasers', game: 'Arcade', sky: 'Sky Watch' },
+      site: { nav: 'Nav', ask: 'Science Q&A', quiz: 'Brain Teasers', game: 'Arcade', sky: 'Sky Watch', chenhua: 'Chenhua', xiqi: 'Xiqiqi', chidu: 'Chidu', tools: 'Tools' },
+      tab: { nav: 'Nav', ask: 'Ask', quiz: 'Quiz', game: 'Games', sky: 'Sky', chenhua: 'Chenhua', xiqi: 'Xiqiqi', chidu: 'Chidu', tools: 'Tools' },
+      brand: { nav: 'Simple Nav', ask: 'Science Q&A', quiz: 'Brain Teasers', game: 'Arcade', sky: 'Sky Watch', tools: 'Tools' },
       ph: {
         nav: 'Search sites...', ask: 'Search science questions, or just wander…',
-        quiz: 'Search 1,166 questions...', game: 'Search games...', sky: 'Search a city, e.g. Shanghai'
+        quiz: 'Search 1,166 questions...', game: 'Search games...', sky: 'Search a city, e.g. Shanghai',
+        tools: 'Search tools, e.g. inch, shoe size, USD…'
       },
       footNote: '© 2011–2026 netcn.org',
       footSite: {
@@ -94,14 +96,16 @@
         ask: '1,057 Q · 93 hubs',
         quiz: '1,166 puzzles',
         game: '49 games',
-        sky: '518 cities · for reference'
+        sky: '518 cities · for reference',
+        tools: '3 prototype pages · local processing'
       },
       title: {
         nav: 'Simple Nav - A clean start page | netcn.org',
         ask: 'Science Q&A · 93 hubs, 1,057 questions | ask.netcn.org',
         quiz: 'Brain Teasers · 1,166 Chinese wordplay & IQ puzzles | quiz.netcn.org',
         game: 'Arcade · 49 games, play instantly | game.netcn.org',
-        sky: "Sky Watch · Tonight's sunset, stars & moon outlook | sky.netcn.org"
+        sky: "Sky Watch · Tonight's sunset, stars & moon outlook | sky.netcn.org",
+        tools: 'Tools · Units, Sizes & Rates | tools.netcn.org'
       },
       themeDark: 'Switch to dark', themeLight: 'Switch to light',
       langToEn: 'Switch to English', langToZh: 'Switch to Chinese',
@@ -171,7 +175,7 @@
   /* ---------- 3. 全站文案重渲染（幂等） ---------- */
   function isHome() {
     var p = (location.pathname || '').replace(/index\.html$/, '');
-    return p === '/' || p === '' || (local && /^\/(home|quiz|game|sky|ask\/www)\/$/.test(p));
+    return p === '/' || p === '' || (local && /^\/(home|quiz|game|sky|ask\/www|tools)\/$/.test(p));
   }
   /* 现有 1,973 个 HTML 只写入了五站入口；三个外站和免责声明由这里补齐。
      只在缺失时追加，主站已经静态写死的 8 项不会被重复插入。 */
@@ -208,16 +212,22 @@
     ['.nc-sw', '.nc-foot-nav'].forEach(function (sel) {
       var box = d.querySelector(sel);
       if (!box) return;
-      EXTRA_TAB.forEach(function (item) {
-        if (box.querySelector('[data-nc-to="' + item.key + '"]') || box.querySelector('a[href="' + item.href + '"]')) return;
-        var a = d.createElement('a');
-        a.href = item.href;
-        a.setAttribute('data-nc-to', item.key);
-        if (sel === '.nc-sw') a.className = 'nc-sw-ext';
-        else a.className = 'nc-foot-ext';
-        a.textContent = t.site[item.key];
-        box.appendChild(a);
-      });
+      [].slice.call(d.querySelectorAll('[data-nc-to="chenhua"],[data-nc-to="xiqi"],[data-nc-to="chidu"]')).forEach(function (a) { a.remove(); });
+      [].slice.call(d.querySelectorAll('.nc-sw a[href*="chenhua.net"],.nc-sw a[href*="xiqiqi.com"],.nc-sw a[href*="chidu.org"],.nc-foot-nav a[href*="chenhua.net"],.nc-foot-nav a[href*="xiqiqi.com"],.nc-foot-nav a[href*="chidu.org"]')).forEach(function (a) { a.remove(); });
+      if (!box.querySelector('[data-nc-to="nav"]')) {
+        var navA = d.createElement('a');
+        navA.href = URLS.nav;
+        navA.setAttribute('data-nc-to', 'nav');
+        navA.textContent = t.site.nav;
+        box.insertBefore(navA, box.firstChild);
+      }
+      if (box.querySelector('[data-nc-to="tools"]')) return;
+      var a = d.createElement('a');
+      a.href = URLS.tools;
+      a.setAttribute('data-nc-to', 'tools');
+      a.textContent = t.site.tools;
+      if (sel === '.nc-foot-nav') a.className = 'nc-foot-ext';
+      box.appendChild(a);
     });
     [].slice.call(d.querySelectorAll('.nc-foot')).forEach(function (foot) {
       if (foot.querySelector('.nc-foot-legal')) return;
@@ -338,7 +348,7 @@
     bar.className = 'nc-tabbar';
     bar.setAttribute('aria-label', t.aTab);
     bar.setAttribute('data-nc', key);
-    var tabs = SITES.map(function (k) { return { key: k, href: URLS[k], icon: ICON[k] }; }).concat(EXTRA_TAB);
+    var tabs = SITES.map(function (k) { return { key: k, href: URLS[k], icon: ICON[k] }; });
     tabs.forEach(function (item) {
       var k = item.key;
       var a = d.createElement('a');

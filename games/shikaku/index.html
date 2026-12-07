@@ -38,13 +38,13 @@
   </script>
 <link rel="icon" href="../../assets/icons/icon-512.png">
     <!-- 字体 preload（S5）：Press Start 2P 无条件；中文像素字仅 zh（内联脚本探测语言） -->
-  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261119f1" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261119r" as="font" type="font/woff2" crossorigin>
   <script>
   (function(){var K="arcade_lang",lang="zh";try{var s=localStorage.getItem(K);if(s==="zh"||s==="en"){lang=s;}else{lang=/^zh/i.test(navigator.language||navigator.userLanguage||"")?"zh":"en";}}catch(e){}var de=document.documentElement;if(de){de.setAttribute("lang",lang==="en"?"en":"zh-CN");}if(lang==="en"){return;}var l=document.createElement("link");l.rel="preload";l.as="font";l.type="font/woff2";l.crossOrigin="anonymous";l.href="../../assets/fonts/fusion-pixel-site.woff2";document.head.appendChild(l);})();
   </script>
-<link rel="stylesheet" href="../../assets/css/game-core.css?v=20261119f1">
-<link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261119f1">
-<script src="../../shell/shell.js?v=20261119f1"></script>
+<link rel="stylesheet" href="../../assets/css/game-core.css?v=20261119r">
+<link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261119r">
+<script src="../../shell/shell.js?v=20261207a3"></script>
   <style>
     .sh-wrap { padding: 10px 0 14px; width: min(430px, 100vw); max-width: 100%; margin: 0 auto;
       text-align: center; box-sizing: border-box; }
@@ -195,6 +195,165 @@
     html:not([data-theme="dark"]) .sh-cell.inblock { color: #1d2a3f; text-shadow: 0 1px 0 rgba(255,255,255,.7); }
     html[data-theme="light"] .sh-cell.inblock.seeded,
     html:not([data-theme="dark"]) .sh-cell.inblock.seeded { color: #5f3a06; text-shadow: 0 1px 0 rgba(255,255,255,.65); }
+
+    /* 2026-11-19 精装版：深蓝装帧 + 方格纸 + 黄铜印章 */
+    html[data-theme="light"] .sh-size-row,
+    html:not([data-theme="dark"]) .sh-size-row {
+      flex-wrap: nowrap; gap: 3px; padding: 4px;
+      background: linear-gradient(180deg, #0d2233, #071521);
+      border: 1px solid rgba(0, 240, 255, .20); border-radius: 12px;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.07), 0 8px 18px rgba(20,45,65,.12);
+    }
+    html[data-theme="light"] .sh-size-btn,
+    html:not([data-theme="dark"]) .sh-size-btn {
+      flex: 1 1 0; min-width: 0; min-height: 44px; padding: 6px 3px;
+      background: transparent; border-color: transparent; color: #9fb8c8;
+      border-radius: 8px; font-size: 11px;
+    }
+    html[data-theme="light"] .sh-size-btn.selected,
+    html:not([data-theme="dark"]) .sh-size-btn.selected {
+      background: linear-gradient(180deg, #2ee6ff, #00a9c6); color: #031018;
+      border-color: #a9fbff;
+      box-shadow: 0 0 14px rgba(0,240,255,.25), inset 0 1px 0 rgba(255,255,255,.7);
+    }
+    html[data-theme="light"] .sh-daily-btn.selected,
+    html:not([data-theme="dark"]) .sh-daily-btn.selected {
+      background: linear-gradient(180deg, #c6a2ff, #8455ff); color: #12061f;
+      border-color: #e1cbff; box-shadow: 0 0 14px rgba(140,90,255,.25);
+    }
+    html[data-theme="light"] .sh-hud,
+    html:not([data-theme="dark"]) .sh-hud {
+      justify-content: space-between; gap: 2px; margin: 6px 0 8px; padding: 8px 10px;
+      background: linear-gradient(180deg, #0b1d2b, #081620);
+      border: 1px solid rgba(0,240,255,.16); border-radius: 10px;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.06);
+    }
+    html[data-theme="light"] .sh-hud-item,
+    html:not([data-theme="dark"]) .sh-hud-item {
+      flex: 1; justify-content: center; gap: 3px;
+    }
+    html[data-theme="light"] .sh-hud-item + .sh-hud-item,
+    html:not([data-theme="dark"]) .sh-hud-item + .sh-hud-item {
+      border-left: 1px solid rgba(120,180,200,.16); padding-left: 4px;
+    }
+    html[data-theme="light"] .sh-hud-item em,
+    html:not([data-theme="dark"]) .sh-hud-item em { font-size: 9.5px; color: #81a3b4; letter-spacing: .5px; }
+    html[data-theme="light"] .sh-hud-item b,
+    html:not([data-theme="dark"]) .sh-hud-item b { font-size: 12px; color: #8ff8ff; text-shadow: 0 0 8px rgba(0,240,255,.35); }
+    html[data-theme="light"] .sh-hud-item:nth-child(4) b,
+    html:not([data-theme="dark"]) .sh-hud-item:nth-child(4) b { color: #ffd98a; text-shadow: 0 0 8px rgba(255,190,80,.32); }
+    html[data-theme="light"] .sh-daily-status,
+    html:not([data-theme="dark"]) .sh-daily-status { margin: 2px 0 7px; color: #6d7f8f; font-size: 10.5px; letter-spacing: .3px; }
+    html[data-theme="light"] .sh-board,
+    html:not([data-theme="dark"]) .sh-board {
+      padding: 26px 10px 12px;
+      background: linear-gradient(160deg, #10283a, #071521 55%, #040c14);
+      border: 1px solid rgba(255,210,130,.28); border-radius: 16px;
+      box-shadow: 0 22px 40px rgba(20,45,65,.18), inset 0 1px 0 rgba(255,255,255,.08), inset 0 0 0 1px rgba(0,240,255,.16);
+    }
+    html[data-theme="light"] .sh-board::before,
+    html:not([data-theme="dark"]) .sh-board::before {
+      content: 'SHIKAKU · PAPER LOGIC'; position: absolute; left: 50%; top: 7px; transform: translateX(-50%);
+      font-family: var(--font-pixel); font-size: 8.5px; letter-spacing: .22em; white-space: nowrap;
+      color: #ffd98a; text-shadow: 0 0 8px rgba(255,190,80,.30); pointer-events: none;
+    }
+    html[data-theme="light"] .sh-board::after,
+    html:not([data-theme="dark"]) .sh-board::after {
+      content: ''; position: absolute; inset: 5px; border-radius: 12px; pointer-events: none;
+      border: 1px solid rgba(0,240,255,.16);
+      box-shadow: inset 0 0 22px rgba(0,0,0,.20);
+    }
+    html[data-theme="light"] .sh-grid,
+    html:not([data-theme="dark"]) .sh-grid {
+      gap: 2px; border-radius: 8px;
+      background: #fbf6e8;
+      box-shadow: inset 0 0 0 1px rgba(120,95,55,.18), inset 0 2px 7px rgba(70,55,30,.10);
+    }
+    html[data-theme="light"] .sh-cell,
+    html:not([data-theme="dark"]) .sh-cell {
+      border: 1px solid rgba(140,115,78,.22); border-radius: 2px;
+      background: linear-gradient(180deg, #fffef9, #f5efdf);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.95);
+      color: rgba(92,78,56,.45);
+    }
+    html[data-theme="light"] .sh-cell.seeded,
+    html:not([data-theme="dark"]) .sh-cell.seeded {
+      background: linear-gradient(160deg, #fff8df, #f3e0b3);
+      border-color: rgba(170,120,35,.55); color: #6b420f;
+      text-shadow: 0 1px 0 #fff, 0 0 6px rgba(200,150,50,.18);
+      box-shadow: inset 0 1px 0 #fff, inset 0 0 0 1px rgba(190,140,50,.12);
+    }
+    html[data-theme="light"] .sh-cell.inblock,
+    html:not([data-theme="dark"]) .sh-cell.inblock {
+      background: linear-gradient(180deg, #eef7ff, #d8e9f6);
+      border-color: rgba(80,125,155,.28); color: #17364e;
+      text-shadow: 0 1px 0 rgba(255,255,255,.75);
+    }
+    html[data-theme="light"] .sh-cell.inblock.seeded,
+    html:not([data-theme="dark"]) .sh-cell.inblock.seeded {
+      background: linear-gradient(160deg, #fff4d4, #e3edf4);
+      color: #6b420f; text-shadow: 0 1px 0 rgba(255,255,255,.8);
+    }
+    html[data-theme="light"] .sh-cell.sel,
+    html:not([data-theme="dark"]) .sh-cell.sel {
+      background: linear-gradient(180deg, #dffaff, #bfeef8);
+      outline: 2px solid #008fae; outline-offset: -2px; color: #0c3242;
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,.8), 0 0 10px rgba(0,200,230,.25);
+    }
+    html[data-theme="light"] .sh-zoom,
+    html:not([data-theme="dark"]) .sh-zoom {
+      width: fit-content; gap: 4px; padding: 4px; margin-top: 7px;
+      background: #0a1b28; border: 1px solid rgba(0,240,255,.18); border-radius: 12px;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.06);
+    }
+    html[data-theme="light"] .sh-zbtn,
+    html:not([data-theme="dark"]) .sh-zbtn {
+      min-width: 44px; min-height: 44px; background: #102837; color: #9ffcff;
+      border-color: rgba(0,240,255,.24); border-radius: 8px;
+    }
+    html[data-theme="light"] .sh-zlbl,
+    html:not([data-theme="dark"]) .sh-zlbl {
+      min-width: 74px; background: #1e1708; color: #ffd98a;
+      border-color: rgba(255,209,102,.30);
+    }
+    html[data-theme="light"] .sh-zlbl span,
+    html:not([data-theme="dark"]) .sh-zlbl span { color: #b9a77d; }
+    html[data-theme="light"] .sh-zreset,
+    html:not([data-theme="dark"]) .sh-zreset { color: #9fb8c8; font-size: 10.5px; }
+    html[data-theme="light"] .sh-msg,
+    html:not([data-theme="dark"]) .sh-msg { color: #0b7c91; font-size: 11.5px; }
+    html[data-theme="light"] .sh-tools,
+    html:not([data-theme="dark"]) .sh-tools {
+      padding: 7px; gap: 6px; margin: 2px 0 10px;
+      background: linear-gradient(180deg, #0b1d2b, #071521);
+      border: 1px solid rgba(0,240,255,.18); border-radius: 14px;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.06), 0 10px 20px rgba(20,45,65,.10);
+    }
+    html[data-theme="light"] .sh-tools .btn,
+    html:not([data-theme="dark"]) .sh-tools .btn {
+      background: #102837 !important; color: #c7edf5 !important; border-color: rgba(0,240,255,.20) !important;
+    }
+    html[data-theme="light"] .sh-tools .btn.yellow,
+    html:not([data-theme="dark"]) .sh-tools .btn.yellow {
+      background: #241b08 !important; color: #ffd98a !important; border-color: rgba(255,209,102,.28) !important;
+    }
+    html[data-theme="light"] .sh-tools .btn.purple,
+    html:not([data-theme="dark"]) .sh-tools .btn.purple {
+      background: #1b1230 !important; color: #d9c4ff !important; border-color: rgba(190,150,255,.28) !important;
+    }
+    html[data-theme="light"] .sh-help,
+    html:not([data-theme="dark"]) .sh-help {
+      background: linear-gradient(180deg, #fffdf8, #f5efe0);
+      border: 1px solid #e4d9c2; border-radius: 12px; color: #5d5544;
+    }
+    html[data-theme="light"] .sh-help-sub,
+    html:not([data-theme="dark"]) .sh-help-sub { color: #7a705d; }
+    @media (min-width: 900px) {
+      html[data-theme="light"] .sh-wrap,
+      html:not([data-theme="dark"]) .sh-wrap { width: min(560px, 100%); }
+      html[data-theme="light"] .sh-view,
+      html:not([data-theme="dark"]) .sh-view { max-height: none; overflow: visible; }
+    }
   </style>
 </head>
 <body data-game-id="shikaku" data-game-title="方形分割" data-best-mode="min">
@@ -217,20 +376,20 @@
 </nav>
   <h1 class="seo-h1">方形分割</h1>
   <main id="game-root"></main>
-  <script src="../../assets/js/core/storage.js?v=20261119f1"></script>
-  <script src="../../assets/js/core/input.js?v=20261119f1"></script>
-  <script src="../../assets/js/core/loop.js?v=20261119f1"></script>
-    <script src="../../assets/js/core/i18n.js?v=20261119f1"></script>
-  <script src="../../assets/js/core/i18n-dict.js?v=20261119f1"></script>
-<script src="../../games.js?v=20261119f1"></script>
-  <script src="shikaku-i18n.js?v=20261119f1"></script>
-  <script src="../../assets/js/core/extras.js?v=20261119f1"></script>
-  <script src="../../assets/js/core/i18n-extra.js?v=20261119f1"></script>
-  <script src="../../assets/js/core/i18n-live.js?v=20261119f1"></script>
-<script src="../../assets/js/shell.js?v=20261119f1"></script>
-  <script src="../_shared/kit.js?v=20261119f1"></script>
-  <script src="shikaku.js?v=20261119f1"></script>
-  <script src="../../assets/js/pwa.js?v=20261119f1"></script>
+  <script src="../../assets/js/core/storage.js?v=20261119r"></script>
+  <script src="../../assets/js/core/input.js?v=20261119r"></script>
+  <script src="../../assets/js/core/loop.js?v=20261119r"></script>
+    <script src="../../assets/js/core/i18n.js?v=20261119r"></script>
+  <script src="../../assets/js/core/i18n-dict.js?v=20261119r"></script>
+<script src="../../games.js?v=20261119r"></script>
+  <script src="shikaku-i18n.js?v=20261119r"></script>
+  <script src="../../assets/js/core/extras.js?v=20261119r"></script>
+  <script src="../../assets/js/core/i18n-extra.js?v=20261119r"></script>
+  <script src="../../assets/js/core/i18n-live.js?v=20261119r"></script>
+<script src="../../assets/js/shell.js?v=20261119r"></script>
+  <script src="../_shared/kit.js?v=20261119r"></script>
+  <script src="shikaku.js?v=20261119r"></script>
+  <script src="../../assets/js/pwa.js?v=20261119r"></script>
 <footer class="nc-foot">
   <nav class="nc-foot-nav" aria-label="netcn 站点">
     <a href="https://netcn.org/" data-nc-to="nav">导航</a>
@@ -241,6 +400,6 @@
   <span class="nc-foot-note">© 2011-2026 游戏厅 game.netcn.org</span>
   <a class="nc-foot-legal" href="https://netcn.org/disclaimer/">免责声明</a><span class="nc-foot-site">49 款游戏 · 打开即玩 · 纪录仅存本地</span>
 </footer>
-<script src="../../assets/js/family-bridge.js?v=20261119f1"></script>
+<script src="../../assets/js/family-bridge.js?v=20261119r"></script>
 </body>
 </html>
