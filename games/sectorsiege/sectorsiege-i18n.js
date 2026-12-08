@@ -216,8 +216,8 @@
   N('tut2','森林连片成秘境（产出低、防御高）；山岭难以攻克，只有关隘可穿越；河流阻断两岸，仅渡口可渡。地形还影响产兵与行军速度。',
            'Forests form hidden realms (low yield, high defence); mountains are hard to take and only passable at mountain gates; rivers block movement except at fords. Terrain also changes production and marching speed.');
   N('tut3t','操作',       'Controls');
-  N('tut3','点己方据点拖向目标派兵；右上角 − / ＋ / ⊙ 缩放地图，空白处拖拽平移视野。弟子随修为突破境界，战力随之提升。',
-           'Drag from your post to a target to send troops; use − / ＋ / ⊙ at top-right to zoom and drag empty space to pan. Disciples break through realms as cultivation grows, raising combat power.');
+  N('tut3','点己方据点拖向目标即派出全部弟子；右上角 − / ＋ / ⊙ 缩放地图，空白处拖拽平移，右下 ⛶ 切换全屏（手机开局自动全屏）。弟子随修为突破境界，战力随之提升。',
+           'Drag from your post to a target to send ALL disciples; use − / ＋ / ⊙ at top-right to zoom, drag empty space to pan, and tap ⛶ at bottom-right for fullscreen (auto on mobile). Disciples break through realms as cultivation grows.');
   N('tut4t','宗门',       'Factions');
   N('tut4','青云宗对血魔教、万妖谷、天机阁、散修盟、昆仑派、碧游宫。占领全部敌方据点即胜。',
            'Azure Cloud Sect against Blood Demon, Ten Thousand Beasts, Heavenly Mechanism, Rogue Cultivators, Kunlun and Biyou Palace. Capture every enemy post to win.');
@@ -256,7 +256,7 @@
   N('grandStart','全域会战开始！','The Grand Campaign begins!');
   N('enter','进入 {n} · {c} 据点','Entering {n} · {c} posts');
   N('grandTitle','全域会战','Grand Campaign');
-  N('battleHint','拖拽派弟子 · 河流山脉形成天然阻隔 · 缩放 {z}×','Drag to send disciples · rivers and mountains block the way · zoom {z}x');
+  N('battleHint','全军出击 · 山河阻隔 · 缩放 {z}× · ⛶ 全屏','All out · terrain blocks the way · zoom {z}x · ⛶ fullscreen');
   N('timeUp','时限到','Time is up');
   N('breakthrough','突破！','Breakthrough!');
   N('regionWon','此域已定！','Region secured!');
@@ -274,6 +274,9 @@
   N('power','战力','power');
   N('fewTroops','弟子不足','Not enough disciples');
   N('sent','派遣 {n} 名{r}弟子','Sent {n} {r} disciples');
+  N('sentAll','全军出击 · {n} 名{r}弟子','All out · {n} {r} disciples');
+  N('fullscreen','全屏','Fullscreen');
+  N('exitFullscreen','退出全屏','Exit fullscreen');
   N('restarted','已重开灵脉争锋','Spirit Vein Contest restarted');
   N('welcome','选仙子或修士，开始征途','Choose a maiden or cultivator to begin');
 

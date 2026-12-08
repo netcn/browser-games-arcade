@@ -4,7 +4,7 @@
 <meta charset="utf-8"><script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>游戏厅 · 48 款游戏 | netcn.org</title>
-<meta name="description" content="49 款经典小游戏——街机、逻辑、空间、动作、棋类、牌骰、球类，按分类挑一款，打开即玩，纪录仅存本地。">
+<meta name="description" content="48 款经典小游戏——街机、逻辑、空间、动作、棋类、牌骰、球类，按分类挑一款，打开即玩，纪录仅存本地。">
 <meta name="theme-color" content="#fafbfc">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="mobile-web-app-capable" content="yes">
@@ -15,12 +15,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="游戏厅 · Arcade">
 <meta property="og:title" content="游戏厅 · Arcade">
-<meta property="og:description" content="49 款经典小游戏，按分类挑一款，打开即玩。">
+<meta property="og:description" content="48 款经典小游戏，按分类挑一款，打开即玩。">
 <meta property="og:url" content="https://game.netcn.org/">
 <meta property="og:image" content="https://game.netcn.org/assets/icons/og-share.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="游戏厅 · Arcade">
-<meta name="twitter:description" content="49 款经典小游戏，按分类挑一款，打开即玩。">
+<meta name="twitter:description" content="48 款经典小游戏，按分类挑一款，打开即玩。">
 <meta name="twitter:image" content="https://game.netcn.org/assets/icons/og-share.png">
 <link rel="canonical" href="https://game.netcn.org/">
 <link rel="manifest" href="manifest.webmanifest">
@@ -33,13 +33,13 @@
   "name": "游戏厅 · Arcade",
   "url": "https://game.netcn.org/",
   "inLanguage": "zh-CN",
-  "description": "49 款经典小游戏——街机、逻辑、空间、动作、棋类、牌骰、球类，全部打开即玩，纪录仅存本地。"
+  "description": "48 款经典小游戏——街机、逻辑、空间、动作、棋类、牌骰、球类，全部打开即玩，纪录仅存本地。"
 }
 </script>
-<link rel="stylesheet" href="assets/css/theme.css?v=20261208b">
-<link rel="stylesheet" href="shell/netcn-shell.css?v=20261208b">
-<link rel="stylesheet" href="shell/netcn-ui.css?v=20261208b">
-<script src="shell/shell.js?v=20261208b"></script>
+<link rel="stylesheet" href="assets/css/theme.css?v=20261208c">
+<link rel="stylesheet" href="shell/netcn-shell.css?v=20261208c">
+<link rel="stylesheet" href="shell/netcn-ui.css?v=20261208c">
+<script src="shell/shell.js?v=20261208c"></script>
 <style>
   :root{
     --ui-ac-site:#7c5cff;
@@ -57,43 +57,29 @@
   /* 顶栏/页脚由 netcn-ui.css 统一为全站纸感，不再在这里叠加深色街机皮肤 */
   .nc-tools .lang-btn{border-radius:999px;min-width:38px}
   .wrap{max-width:1120px;margin:0 auto;padding:24px 16px 52px}
-  /* ===== 重点推荐：主推游戏（带封面图） ===== */
-  .featured{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:0;
-    margin:0 0 26px;border-radius:18px;overflow:hidden;text-decoration:none;color:inherit;
+  /* ===== 重点推荐：一张地图图 + 简短介绍 ===== */
+  .featured{position:relative;display:grid;grid-template-columns:132px 1fr;align-items:center;gap:14px;
+    margin:0 0 18px;padding:10px 14px;border-radius:12px;overflow:hidden;text-decoration:none;color:inherit;
     border:1px solid rgba(201,162,39,.55);
     background:linear-gradient(135deg,rgba(36,29,22,.96),rgba(20,17,14,.98));
-    box-shadow:0 12px 30px rgba(0,0,0,.28),inset 0 0 0 1px rgba(255,255,255,.04);
     transition:transform .18s,border-color .18s,box-shadow .18s}
-  .featured:hover,.featured:focus-visible{transform:translateY(-3px);border-color:var(--gold,#c9a227);
-    box-shadow:0 18px 38px rgba(0,0,0,.38)}
-  .featured-copy{position:relative;z-index:2;padding:26px 26px 24px;display:flex;flex-direction:column;justify-content:center;gap:10px}
-  .featured-badge{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;padding:3px 10px;border-radius:99px;
-    background:var(--gold,#c9a227);color:#1a150e;font-size:10px;font-weight:800;letter-spacing:.06em}
-  .featured-kicker{font-size:10px;letter-spacing:.26em;color:var(--gold,#c9a227);text-transform:uppercase}
-  .featured-title{font-family:"Songti SC","SimSun",serif;font-size:34px;line-height:1.15;letter-spacing:.08em;color:#f4e8cc;margin:0}
-  .featured-sub{font-size:12px;letter-spacing:.14em;color:var(--gold,#c9a227)}
-  .featured-desc{font-size:12.5px;line-height:1.85;color:#b9ad96;margin:2px 0 4px}
-  .featured-tags{display:flex;gap:6px;flex-wrap:wrap}
-  .featured-tags span{font-size:10px;padding:2px 8px;border-radius:99px;border:1px solid rgba(201,162,39,.4);color:#d8c9a6}
-  .featured-cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;align-self:flex-start;
-    margin-top:8px;padding:9px 20px;border-radius:10px;background:var(--gold,#c9a227);color:#1a150e;
-    font-size:13px;font-weight:800;box-shadow:0 6px 16px rgba(201,162,39,.28)}
-  .featured-art{display:block;position:relative;min-height:236px;background:#14110f url('assets/covers/lingmai-map.png') center/cover no-repeat}
-  .featured-shots{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:6px}
-  .featured-shots figure{position:relative;margin:0;border-radius:8px;overflow:hidden;border:1px solid rgba(201,162,39,.28);
-    aspect-ratio:360/205;background:#1b1712}
-  .featured-shots img{display:block;width:100%;height:100%;object-fit:cover;opacity:.92;transition:opacity .18s,transform .18s}
-  .featured:hover .featured-shots img{opacity:1;transform:scale(1.03)}
-  .featured-shots figcaption{position:absolute;left:0;right:0;bottom:0;padding:3px 4px;font-size:9px;text-align:center;
-    color:#f4e8cc;background:rgba(30,24,18,.82);letter-spacing:.04em}
-  .featured-art::after{content:'';position:absolute;inset:0;pointer-events:none;
-    background:linear-gradient(90deg,rgba(30,24,18,.55),rgba(30,24,18,0) 32%)}
+  .featured:hover,.featured:focus-visible{transform:translateY(-2px);border-color:var(--gold,#c9a227)}
+  .featured-thumb{display:block;width:132px;height:76px;border-radius:8px;background:#14110f
+    url('assets/covers/lingmai-map.jpg') center/cover no-repeat;border:1px solid rgba(201,162,39,.35)}
+  .featured-copy{position:relative;z-index:2;min-width:0;display:flex;flex-direction:column;gap:4px}
+  .featured-badge{display:inline-flex;align-items:center;align-self:flex-start;padding:2px 8px;border-radius:99px;
+    background:var(--gold,#c9a227);color:#1a150e;font-size:9px;font-weight:800;letter-spacing:.06em}
+  .featured-title{font-family:"Songti SC","SimSun",serif;font-size:20px;line-height:1.2;letter-spacing:.06em;color:#f4e8cc;margin:0}
+  .featured-desc{font-size:11.5px;line-height:1.6;color:#b9ad96;margin:0;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .featured-cta{display:inline-flex;align-items:center;align-self:flex-start;margin-top:2px;
+    padding:5px 12px;border-radius:8px;background:var(--gold,#c9a227);color:#1a150e;font-size:11px;font-weight:800}
   @media(max-width:760px){
-    .featured{grid-template-columns:1fr}
-    .featured-art{order:-1;min-height:0;aspect-ratio:1200/630}
-    .featured-art::after{display:none}
-    .featured-copy{padding:20px 18px 22px}
-    .featured-title{font-size:28px}
+    .featured{grid-template-columns:96px 1fr;gap:10px;padding:9px 10px;margin-bottom:14px}
+    .featured-thumb{width:96px;height:60px}
+    .featured-title{font-size:17px}
+    .featured-desc{font-size:10.5px;-webkit-line-clamp:2}
+    .featured-cta{font-size:10px;padding:4px 10px}
   }
   .chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 26px}
   .chip{
@@ -158,24 +144,16 @@
 </nav>
 
 <main class="wrap">
-  <h1 style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">游戏厅 - 49 款中文网页小游戏</h1>
+  <h1 style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">游戏厅 - 48 款中文网页小游戏</h1>
   <div class="chips" id="chips" aria-label="游戏分类"></div>
   <a class="featured" id="featured" href="games/sectorsiege/index.html" aria-label="灵脉争锋 · 重点推荐">
+    <span class="featured-thumb" role="img" aria-label="灵脉争锋自然地形地图"></span>
     <span class="featured-copy">
       <span class="featured-badge" data-i18n="feat.badge">重点推荐</span>
-      <span class="featured-kicker" data-i18n="feat.kicker">Featured · 精工细作 01</span>
       <span class="featured-title" data-i18n="feat.title">灵脉争锋</span>
-      <span class="featured-sub" data-i18n="feat.sub">自然地形 · 全域征途</span>
-      <span class="featured-desc" data-i18n="feat.desc">选仙子或修士入世，在森林、山脉与河流构成的山河地图上派弟子攻城略地。九区闯关逐张解锁，最终在 144 据点的完整大地图上打多宗门全域会战。</span>
-      <span class="featured-tags"><span data-i18n="feat.t1">不规则地块</span><span data-i18n="feat.t2">山河阻隔</span><span data-i18n="feat.t3">144 据点</span><span data-i18n="feat.t4">仙子 / 修士</span></span>
-      <span class="featured-shots">
-        <figure><img src="assets/covers/lingmai-thumb-role.jpg" alt="角色选择" loading="lazy"><figcaption data-i18n="feat.s1">选仙子 / 修士</figcaption></figure>
-        <figure><img src="assets/covers/lingmai-thumb-world.jpg" alt="九区地图" loading="lazy"><figcaption data-i18n="feat.s2">九区闯关</figcaption></figure>
-        <figure><img src="assets/covers/lingmai-thumb-battle.jpg" alt="战斗画面" loading="lazy"><figcaption data-i18n="feat.s3">自然地形战场</figcaption></figure>
-      </span>
+      <span class="featured-desc" data-i18n="feat.desc">山河地形占领策略：仙子/修士任选，九区闯关到 144 据点全域会战。</span>
       <span class="featured-cta" data-i18n="feat.cta">开始游戏 →</span>
     </span>
-    <span class="featured-art" role="img" aria-label="灵脉争锋自然地形全域地图封面"></span>
   </a>
   <div id="groups"></div>
   <p class="empty" id="empty"></p>
@@ -188,11 +166,11 @@
   <span class="nc-foot-site">48 款游戏</span>
 </footer>
 
-<script src="assets/js/core/storage.js?v=20261208b"></script>
-<script src="assets/js/core/i18n.js?v=20261208b"></script>
-<script src="assets/js/core/i18n-dict.js?v=20261208b"></script>
-<script src="games.js?v=20261208b"></script>
-<script src="assets/js/pwa.js?v=20261208b"></script>
+<script src="assets/js/core/storage.js?v=20261208c"></script>
+<script src="assets/js/core/i18n.js?v=20261208c"></script>
+<script src="assets/js/core/i18n-dict.js?v=20261208c"></script>
+<script src="games.js?v=20261208c"></script>
+<script src="assets/js/pwa.js?v=20261208c"></script>
 <script>
 (function () {
   'use strict';
