@@ -277,6 +277,8 @@
   N('sentAll','全军出击 · {n} 名{r}弟子','All out · {n} {r} disciples');
   N('fullscreen','全屏','Fullscreen');
   N('exitFullscreen','退出全屏','Exit fullscreen');
+  N('soundOn','♪ 音效','♪ Sound');
+  N('soundOff','♪ 静音','♪ Muted');
   N('restarted','已重开灵脉争锋','Spirit Vein Contest restarted');
   N('welcome','选仙子或修士，开始征途','Choose a maiden or cultivator to begin');
 
