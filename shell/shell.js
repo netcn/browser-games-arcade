@@ -111,7 +111,7 @@
         nav: '900+ sites',
         ask: '1,057 Q · 93 hubs',
         quiz: '1,166 puzzles',
-        game: '49 games',
+        game: '48 games',
         sky: '518 cities · for reference',
         tools: 'Tools · local processing',
         template: 'Free templates · local downloads'
@@ -120,7 +120,7 @@
         nav: 'Simple Nav - A clean start page | netcn.org',
         ask: 'Science Q&A · 93 hubs, 1,057 questions | ask.netcn.org',
         quiz: 'Brain Teasers · 1,166 Chinese wordplay & IQ puzzles | quiz.netcn.org',
-        game: 'Arcade · 49 games, play instantly | game.netcn.org',
+        game: 'Arcade · 48 games, play instantly | game.netcn.org',
         sky: "Sky Watch · Tonight's sunset, stars & moon outlook | sky.netcn.org",
         tools: 'Tools · Units, Sizes, Rates & Everyday Calculators | tools.netcn.org',
         template: 'Templates · Free resumes, office & study templates | tpl.netcn.org'
