@@ -205,4 +205,76 @@
   d.en['gs.sectorsiege.tut4'] = 'Score = time to unify the front, faster is better; campaign levels award 1–3 stars by time, and stars unlock the tech tree.';
   d.zh['gs.sectorsiege.helpText'] = '扇区围攻训练的是区域控制与资源竞争。';
   d.en['gs.sectorsiege.helpText'] = 'Sector siege trains area control and resource competition.';
+
+  /* ===== 灵脉争锋 · 自然地形版（覆盖旧文案，zh/en 对称） ===== */
+  function N(k,z,e){d.zh['gs.sectorsiege.'+k]=z;d.en['gs.sectorsiege.'+k]=e}
+  N('note','山河为界 · 自然为形 —— 一局从山谷开始，逐步打穿整张修仙界地图。','Where rivers and mountains divide the land — begin in one valley, then conquer the whole realm.');
+  N('tut1t','目标',       'Goal');
+  N('tut1','选仙子或修士入世。按住己方据点拖向相邻地块派弟子，到达时兵力强者占领。全图共有 144 个据点、九大片区分步解锁，打通九区后开启全域会战。',
+           'Choose a cultivator and drag from your own post to a neighbour to send disciples — the stronger force takes it. There are 144 posts across nine regions; clear all nine to unlock the Grand Campaign.');
+  N('tut2t','山河与地形', 'Terrain & Rivers');
+  N('tut2','森林连片成秘境（产出低、防御高）；山岭难以攻克，只有关隘可穿越；河流阻断两岸，仅渡口可渡。地形还影响产兵与行军速度。',
+           'Forests form hidden realms (low yield, high defence); mountains are hard to take and only passable at mountain gates; rivers block movement except at fords. Terrain also changes production and marching speed.');
+  N('tut3t','操作',       'Controls');
+  N('tut3','点己方据点拖向目标派兵；右上角 − / ＋ / ⊙ 缩放地图，空白处拖拽平移视野。弟子随修为突破境界，战力随之提升。',
+           'Drag from your post to a target to send troops; use − / ＋ / ⊙ at top-right to zoom and drag empty space to pan. Disciples break through realms as cultivation grows, raising combat power.');
+  N('tut4t','宗门',       'Factions');
+  N('tut4','青云宗对血魔教、万妖谷、天机阁、散修盟、昆仑派、碧游宫。占领全部敌方据点即胜。',
+           'Azure Cloud Sect against Blood Demon, Ten Thousand Beasts, Heavenly Mechanism, Rogue Cultivators, Kunlun and Biyou Palace. Capture every enemy post to win.');
+  /* 势力 / 境界 / 地形 / 区域 */
+  ['青云宗','血魔教','万妖谷','天机阁','散修盟','昆仑派','碧游宫'].forEach(function(v,i){N('f'+i,v,['Azure Cloud','Blood Demon','Ten Thousand Beasts','Heavenly Mechanism','Rogue Alliance','Kunlun Sect','Biyou Palace'][i])});
+  ['炼气','筑基','金丹','元婴','化神'].forEach(function(v,i){N('r'+i,v,['Qi Refining','Foundation','Golden Core','Nascent Soul','Spirit Severing'][i])});
+  ['灵田','秘境','山岭','关隘','渡口','灵脉','洞府','传送阵'].forEach(function(v,i){N('t'+i,v,['Spirit Field','Hidden Realm','Mountain','Mountain Gate','Ford','Spirit Vein','Cave Dwelling','Teleport Array'][i])});
+  ['青云坡','幽篁谷','赤沙原','云梦泽','天机岭','万妖山','寒潭渡','断剑崖','归墟境'].forEach(function(v,i){N('z'+i,v,['Azure Slope','Bamboo Vale','Red Sand Plain','Dream Marsh','Heavenly Ridge','Beast Mountain','Cold Ford','Broken Sword Cliff','Final Abyss'][i])});
+  /* 角色 / 世界图 / 战斗 */
+  N('gameTitle','灵脉争锋','Spirit Vein Contest');
+  N('gameSub','全域征途','The Grand Campaign');
+  N('pickHint','择一修行，入世争锋','Choose your path and enter the fray');
+  N('roleXianzi','仙 子','Immortal Maiden');
+  N('xianziA','初始弟子 18','18 disciples');
+  N('xianziB','初始境界 筑基','Foundation realm');
+  N('xianziC','灵气感知敏锐','Keen spiritual sense');
+  N('xianziD','修为增长较快','Faster cultivation');
+  N('roleXiushi','修 士','Cultivator');
+  N('xiushiA','初始弟子 26','26 disciples');
+  N('xiushiB','初始境界 炼气','Qi Refining realm');
+  N('xiushiC','根基稳固扎实','Solid foundation');
+  N('xiushiD','兵多势众','Greater numbers');
+  N('xian','仙','Xian');
+  N('xiu','修','Xiu');
+  N('clickPick','点击选择角色','Tap to choose');
+  N('slogan','山河为界 · 自然为形','Rivers and mountains draw the borders');
+  N('worldTitle','全域疆域图','The Whole Realm');
+  N('clearedFmt','已通关 {a} / 9 区','Cleared {a} / 9 regions');
+  N('stateDone','已定','Cleared');
+  N('stateOpen','可攻','Available');
+  N('stateLock','未解锁','Locked');
+  N('outposts','据点','posts');
+  N('allDone','九区尽定 · 可启全域会战','All nine regions cleared — Grand Campaign unlocked');
+  N('stepByStep','逐区推进 · 最终连通全域','Advance region by region to unite the realm');
+  N('startGrand','开启全域会战','Start Grand Campaign');
+  N('grandStart','全域会战开始！','The Grand Campaign begins!');
+  N('enter','进入 {n} · {c} 据点','Entering {n} · {c} posts');
+  N('grandTitle','全域会战','Grand Campaign');
+  N('battleHint','拖拽派弟子 · 河流山脉形成天然阻隔 · 缩放 {z}×','Drag to send disciples · rivers and mountains block the way · zoom {z}x');
+  N('timeUp','时限到','Time is up');
+  N('breakthrough','突破！','Breakthrough!');
+  N('regionWon','此域已定！','Region secured!');
+  N('allWon','全域平定！','The realm is united!');
+  N('lost','青云宗败退','Azure Cloud Sect retreats');
+  N('pickXianzi','仙子入世 · 从青云坡开始','The maiden enters the world — begin at Azure Slope');
+  N('pickXiushi','修士入世 · 从青云坡开始','The cultivator enters the world — begin at Azure Slope');
+  N('replay','此域已定，可重玩','Region cleared — replay available');
+  N('locked','先打通相邻区域','Clear a neighbouring region first');
+  N('selected','已选{r}弟子','{r} disciples selected');
+  N('needOwn','只能从青云宗派弟子','Send disciples only from your own posts');
+  N('target','目标','Target');
+  N('blocked','阻隔','Blocked');
+  N('troops','弟子','troops');
+  N('power','战力','power');
+  N('fewTroops','弟子不足','Not enough disciples');
+  N('sent','派遣 {n} 名{r}弟子','Sent {n} {r} disciples');
+  N('restarted','已重开灵脉争锋','Spirit Vein Contest restarted');
+  N('welcome','选仙子或修士，开始征途','Choose a maiden or cultivator to begin');
+
 })();

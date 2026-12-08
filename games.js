@@ -290,13 +290,6 @@ window.GAMES = [
     },
   /* ---------- 牌骰策略 ---------- */
   {
-    id: 'diceluck', title: '快艇骰子', category: '牌骰策略',
-    desc: '五颗骰子最多重掷两次，按 13 种牌型挑一格计分。',
-    icon: '🎲', path: 'games/diceluck/index.html',
-    mobile: 'ok', bestMode: 'max',
-    lvl: 'mid', time: '5min',
-    },
-  {
     id: 'poker', title: '扑克对决', category: '牌骰策略',
     desc: '跟注、加注或弃牌，用成手牌型赢下底池筹码。',
     icon: '🃏', path: 'games/poker/index.html',
@@ -311,11 +304,11 @@ window.GAMES = [
     lvl: 'mid', time: '5min',
     },
   {
-    id: 'sectorsiege', title: '拉线占领', category: '牌骰策略',
-    desc: '即时战略：随机网格产兵，拖线派兵占领——吞并中立滚雪球，统一整张地图。',
+    id: 'sectorsiege', title: '灵脉争锋', category: '牌骰策略',
+    desc: '重点推荐 · 自然地形占领策略：选仙子或修士派弟子攻城略地，144 据点全域九区闯关，山河阻隔、多宗门会战。',
     icon: '⚡', path: 'games/sectorsiege/index.html',
     mobile: 'ok', bestMode: 'min',
-    lvl: 'mid', time: '5min',
+    lvl: 'mid', time: '10min',
     },
   {
     id: 'blackjack', title: '21点', category: '牌骰策略',

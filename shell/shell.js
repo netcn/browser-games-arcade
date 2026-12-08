@@ -71,7 +71,7 @@
         nav: '900+ 站点',
         ask: '1,057 题 · 93 篇深度 Hub',
         quiz: '1,166 题',
-        game: '49 款游戏',
+        game: '48 款游戏',
         sky: '518 城 · 数据仅供参考',
         tools: '工具站 · 本地计算',
         template: '免费模板 · 本地下载'
@@ -80,7 +80,7 @@
         nav: '简洁导航 - 精选网址导航 | netcn.org',
         ask: '科学问答 · 93 篇深度 Hub + 1,057 题 | ask.netcn.org',
         quiz: '头脑体操 - 1,166 道脑筋急转弯·猜字谜·猜谜语·智力测试',
-        game: '游戏厅 · 49 款游戏 | netcn.org',
+        game: '游戏厅 · 48 款游戏 | netcn.org',
         sky: '火烧云 · 今晚晚霞、朝霞、星空、月亮观测指南',
         tools: '工具箱 · 度量衡、尺寸、汇率与日常计算 | tools.netcn.org',
         template: '模板库 · 简历、办公、学习模板免费下载 | tpl.netcn.org'

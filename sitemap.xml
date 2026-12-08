@@ -242,12 +242,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://game.netcn.org/games/diceluck/</loc>
-    <lastmod>2026-11-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://game.netcn.org/games/poker/</loc>
     <lastmod>2026-11-18</lastmod>
     <changefreq>monthly</changefreq>
