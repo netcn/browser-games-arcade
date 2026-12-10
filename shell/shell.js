@@ -1,11 +1,11 @@
 /* ============================================================
-   netcn 统一运行时内核 · v20261207a2
+   netcn 统一运行时内核 · v20261210a1
    ------------------------------------------------------------
    七站共用一份：判站、明暗、中英字典、顶栏/页脚/菜单/搜索/无障碍文案、
    首页标题、移动端 App 底部 Tab、状态栏颜色、PWA 安装钩子。
-   各站业务核心（检索 / 题库 / 游戏 / 气象 / 工具 / 模板）仍完全独立。
+   各站业务核心（检索 / 题库 / 游戏 / 气象 / 工具 / 素材）仍完全独立。
 
-   2026-12-07：七站统一入口（导航 / 问答 / 体操 / 工具 / 模板 / 火烧云 / 游戏）。
+   2026-12-07：七站统一入口（导航 / 问答 / 体操 / 工具 / 素材 / 火烧云 / 游戏）。
    桌面顶栏列全七站；≤1099 收为「菜单 + 底部导航」，不做横向滑动。
    事件契约不变：ncn:theme / ncn:lang 仍是唯一真源。
    ============================================================ */
@@ -15,7 +15,7 @@
   var host = (location.hostname || '').replace(/^www\./, '');
   var key = /^ask\./.test(host) ? 'ask' : /^quiz\./.test(host) ? 'quiz'
     : /^game\./.test(host) ? 'game' : /^sky\./.test(host) ? 'sky'
-    : /^template\./.test(host) ? 'template'
+    : /^res\./.test(host) ? 'template'
     : /^tools\./.test(host) ? 'tools' : 'nav';
   var path = (location.pathname || '').split('/')[1] || '';
   var local = host === 'localhost' || host === '127.0.0.1';
@@ -35,7 +35,7 @@
   var URL_LIVE = {
     nav: 'https://netcn.org/', ask: 'https://ask.netcn.org/', quiz: 'https://quiz.netcn.org/',
     game: 'https://game.netcn.org/', sky: 'https://sky.netcn.org/',
-    tools: 'https://tools.netcn.org/', template: 'https://tpl.netcn.org/'
+    tools: 'https://tools.netcn.org/', template: 'https://res.netcn.org/'
   };
   /* 本地预览用四套静态服务（repo root / ask/www / sky / template），端口与验收脚本一致 */
   var URL_LOCAL = {
@@ -52,12 +52,12 @@
   /* ---------- 1. 全站中英字典（唯一真源） ---------- */
   var I18N = {
     zh: {
-      site: { nav: '导航', ask: '科学问答', quiz: '头脑体操', game: '玩游戏', sky: '火烧云', chenhua: '出尘入画', xiqi: '稀奇奇', chidu: '尺度', tools: '工具箱', template: '模板库' },
-      tab: { nav: '导航', ask: '问答', quiz: '脑力', game: '游戏', sky: '观天', chenhua: '尘画', xiqi: '稀奇', chidu: '尺度', tools: '工具', template: '模板' },
-      brand: { nav: '简洁导航', ask: '科学问答', quiz: '头脑体操', game: '游戏厅', sky: '火烧云', tools: '工具', template: '模板' },
+      site: { nav: '导航', ask: '科学问答', quiz: '头脑体操', game: '玩游戏', sky: '火烧云', chenhua: '出尘入画', xiqi: '稀奇奇', chidu: '尺度', tools: '工具箱', template: '素材库' },
+      tab: { nav: '导航', ask: '问答', quiz: '脑力', game: '游戏', sky: '观天', chenhua: '尘画', xiqi: '稀奇', chidu: '尺度', tools: '工具', template: '素材' },
+      brand: { nav: '简洁导航', ask: '科学问答', quiz: '头脑体操', game: '游戏厅', sky: '火烧云', tools: '工具', template: '素材库' },
       desc: {
         nav: '站群入口与精选外链', ask: '科学解释与知识库', quiz: '脑筋急转弯与练习',
-        tools: '计算、换算、文件', template: '简历、办公、学习模板',
+        tools: '计算、换算、文件', template: '免费模板素材下载',
         sky: '晚霞、朝霞、星空', game: '打开即玩的小游戏'
       },
       ph: {
@@ -74,7 +74,7 @@
         game: '48 款游戏',
         sky: '518 城 · 数据仅供参考',
         tools: '工具站 · 本地计算',
-        template: '免费模板 · 本地下载'
+        template: '免费素材 · 本地下载'
       },
       title: {
         nav: '简洁导航 - 精选网址导航 | netcn.org',
@@ -83,7 +83,7 @@
         game: '游戏厅 · 48 款游戏 | netcn.org',
         sky: '火烧云 · 今晚晚霞、朝霞、星空、月亮观测指南',
         tools: '工具箱 · 度量衡、尺寸、汇率与日常计算 | tools.netcn.org',
-        template: '模板库 · 简历、办公、学习模板免费下载 | tpl.netcn.org'
+        template: '素材库 · 简历、办公、学习模板免费下载 | res.netcn.org'
       },
       themeDark: '切换为深色', themeLight: '切换为浅色',
       langToEn: '切换到英文', langToZh: '切换到中文',
@@ -92,12 +92,12 @@
       installTitle: '把 netcn 装到桌面，用起来更像 App', installBtn: '安装', installNo: '不用了'
     },
     en: {
-      site: { nav: 'Nav', ask: 'Science Q&A', quiz: 'Brain Teasers', game: 'Games', sky: 'Sky Watch', chenhua: 'Chenhua', xiqi: 'Xiqiqi', chidu: 'Chidu', tools: 'Tools', template: 'Templates' },
-      tab: { nav: 'Nav', ask: 'Ask', quiz: 'Quiz', game: 'Games', sky: 'Sky', chenhua: 'Chenhua', xiqi: 'Xiqiqi', chidu: 'Chidu', tools: 'Tools', template: 'Templates' },
-      brand: { nav: 'Simple Nav', ask: 'Science Q&A', quiz: 'Brain Teasers', game: 'Arcade', sky: 'Sky Watch', tools: 'Tools', template: 'Templates' },
+      site: { nav: 'Nav', ask: 'Science Q&A', quiz: 'Brain Teasers', game: 'Games', sky: 'Sky Watch', chenhua: 'Chenhua', xiqi: 'Xiqiqi', chidu: 'Chidu', tools: 'Tools', template: 'Resources' },
+      tab: { nav: 'Nav', ask: 'Ask', quiz: 'Quiz', game: 'Games', sky: 'Sky', chenhua: 'Chenhua', xiqi: 'Xiqiqi', chidu: 'Chidu', tools: 'Tools', template: 'Resources' },
+      brand: { nav: 'Simple Nav', ask: 'Science Q&A', quiz: 'Brain Teasers', game: 'Arcade', sky: 'Sky Watch', tools: 'Tools', template: 'Resources' },
       desc: {
         nav: 'Curated links & site directory', ask: 'Science explained, clearly', quiz: 'Brain teasers & practice',
-        tools: 'Calculators, converters & files', template: 'Resumes, office & study templates',
+        tools: 'Calculators, converters & files', template: 'Free templates & resources',
         sky: 'Sunset, sunrise, stars & moon', game: 'Instant browser games'
       },
       ph: {
@@ -114,7 +114,7 @@
         game: '48 games',
         sky: '518 cities · for reference',
         tools: 'Tools · local processing',
-        template: 'Free templates · local downloads'
+        template: 'Free resources · local downloads'
       },
       title: {
         nav: 'Simple Nav - A clean start page | netcn.org',
@@ -123,7 +123,7 @@
         game: 'Arcade · 48 games, play instantly | game.netcn.org',
         sky: "Sky Watch · Tonight's sunset, stars & moon outlook | sky.netcn.org",
         tools: 'Tools · Units, Sizes, Rates & Everyday Calculators | tools.netcn.org',
-        template: 'Templates · Free resumes, office & study templates | tpl.netcn.org'
+        template: 'Resources · Free resumes, office & study templates | res.netcn.org'
       },
       themeDark: 'Switch to dark', themeLight: 'Switch to light',
       langToEn: 'Switch to English', langToZh: 'Switch to Chinese',
