@@ -1,6 +1,6 @@
 /* ============================================================
    游戏厅 Service Worker（game/ 子站）
-   —— 缓存版本：arcade-hall-v41（2026-12-11：统一内核批次 1，壳层版本串归一 core/sites.json）
+   —— 缓存版本：arcade-hall-v42（2026-12-11：批次 2 game bundle 重建 + 壳层版本 20261211a2）
    —— 策略：HTML 导航 network-first（离线回退缓存）；
            静态资源（JS/CSS/字体/图片）cache-first
    —— 预缓存：2D 首页 + 48 款游戏页 + 子站 assets 核心
@@ -8,8 +8,8 @@
    唯一真源 = core/sites.json 的 version（normalize_pages.py 已改读它），
    改版时改 sites.json → node sync-shell.mjs → python tools/normalize_pages.py → 同步升这里 ASSET_VER 与 CACHE。
    ============================================================ */
-var CACHE = 'arcade-hall-v41';
-var ASSET_VER = '20261211a1';
+var CACHE = 'arcade-hall-v42';
+var ASSET_VER = '20261211a2';
 
 /* 各游戏目录内的额外脚本（非 <id>.js / <id>-i18n.js），
    需与 index.html 中同版本号一起预缓存 */

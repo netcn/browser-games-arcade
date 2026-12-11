@@ -197,10 +197,10 @@ body.nc-menu-open{overflow:hidden}
 @media (prefers-reduced-motion:reduce){.nc-shell *,.nc-inner *,.nc-foot *{transition:none!important}}
 
 /* ============================================================
-   移动端 App 壳（v20261111b3）
-   DOM 由 shell.js 统一注入 .nc-tabbar，五站共用同一份样式。
+   移动端 App 壳（2026-11 引入）
+   DOM 由 shell.js 统一注入 .nc-tabbar，七站共用同一份样式。
    统一断点：≤768px 进入 App 模式；顶栏收成「品牌 + 搜索 + 工具」一行，
-   五站切换交给底部 Tab；桌面完全不受影响（.nc-tabbar 默认 display:none）。
+   七站切换交给底部 Tab；桌面完全不受影响（.nc-tabbar 默认 display:none）。
    设计 token 复用全站 --ui-*，与 netcn-ui.css 的纸感/深色态保持一致。
    ============================================================ */
 .nc-tabbar{display:none}
