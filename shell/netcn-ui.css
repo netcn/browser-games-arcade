@@ -39,6 +39,9 @@
   --ui-shadow:0 1px 2px rgba(0,0,0,.22);
   --ui-shadow-up:0 8px 22px rgba(0,0,0,.34);
 }
+/* ask 站 ink3 微调：保留 ask 现值（批次 1 零视觉变化；data-nc-site 由 shell.js 在 head 阶段设置） */
+:root[data-nc-site="ask"]{--ui-ink3:#5f6775}
+:root[data-nc-site="ask"][data-theme="dark"],:root[data-nc-site="ask"].dark{--ui-ink3:#8b95a8}
 
 html{font-family:var(--ui-font);-webkit-font-smoothing:antialiased}
 /* 四站统一预留滚动条槽：页面长短不同、切站时都不左右跳动 */
@@ -54,6 +57,14 @@ body::before,body::after{
   background:none!important;opacity:0!important;animation:none!important;filter:none!important;
 }
 a{color:var(--ui-ac)}
+/* 键盘用户跳过顶栏，直接到 #main */
+.nc-skip{
+  position:fixed;left:12px;top:-54px;z-index:200;
+  padding:9px 14px;border:1px solid var(--ui-ac);border-radius:8px;
+  background:var(--ui-card);color:var(--ui-ac);font-size:13px;font-weight:700;
+  text-decoration:none;transition:top .15s;
+}
+.nc-skip:focus,.nc-skip:focus-visible{top:10px;outline:2px solid var(--ui-ac);outline-offset:2px}
 button,input,select,textarea{font-family:inherit}
 
 /* ---------- 统一栅格：四站顶栏与主体左右边缘完全对齐 ----------

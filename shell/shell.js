@@ -1,5 +1,8 @@
 /* ============================================================
-   netcn 统一运行时内核 · v20261210a1
+   netcn 统一运行时内核 · v20261211a1
+   单一源：core/shell/shell.src.js；sync-shell.mjs 把 core/sites.json 编译注入
+   （替换 20261211a1 / {"version":"20261211a1","order":["nav","ask","quiz","tools","template","sky","game"],"detect":[["ask.","ask"],["quiz.","quiz"],["tools.","tools"],["res.","template"],["sky.","sky"],["game.","game"]],"ports":[["8802","ask"],["8080","tools"],["8081","template"],["8803","sky"]],"pathKeys":["ask","quiz","tools","template","sky","game"],"urlLive":{"nav":"https://netcn.org/","ask":"https://ask.netcn.org/","quiz":"https://quiz.netcn.org/","tools":"https://tools.netcn.org/","template":"https://res.netcn.org/","sky":"https://sky.netcn.org/","game":"https://game.netcn.org/"},"urlLocal":{"nav":"http://127.0.0.1:8801/home/","ask":"http://127.0.0.1:8802/?nc=ask","quiz":"http://127.0.0.1:8801/quiz/","tools":"http://127.0.0.1:8080/","template":"http://127.0.0.1:8081/","sky":"http://127.0.0.1:8803/?nc=sky","game":"http://127.0.0.1:8801/game/"},"icon":{"nav":"🧭","ask":"🔬","quiz":"🧩","tools":"📐","template":"📄","sky":"🌇","game":"🕹️"},"i18n":{"zh":{"site":{"nav":"导航","ask":"科学问答","quiz":"头脑体操","game":"玩游戏","sky":"火烧云","chenhua":"出尘入画","xiqi":"稀奇奇","chidu":"尺度","tools":"工具箱","template":"素材库"},"tab":{"nav":"导航","ask":"问答","quiz":"脑力","game":"游戏","sky":"观天","chenhua":"尘画","xiqi":"稀奇","chidu":"尺度","tools":"工具","template":"素材"},"brand":{"nav":"简洁导航","ask":"科学问答","quiz":"头脑体操","game":"游戏厅","sky":"火烧云","tools":"工具","template":"素材库"},"desc":{"nav":"站群入口与精选外链","ask":"科学解释与知识库","quiz":"脑筋急转弯与练习","tools":"计算、换算、文件","template":"免费模板素材下载","sky":"晚霞、朝霞、星空","game":"打开即玩的小游戏"},"ph":{"nav":"搜索站点...","ask":"搜索科学问题，或随便逛逛…","quiz":"搜索 1,166 题…","game":"搜索游戏…（按 / 聚焦）","sky":"搜城市，如 上海 / 敦煌","tools":"搜索工具，如 英寸、鞋码、USD…","template":"搜索模板，如 简历、发票、计划表…"},"footNote":"CC BY 4.0 · netcn.org","footSite":{"nav":"900+ 站点","ask":"1,057 题 · 93 篇深度 Hub","quiz":"1,166 题","game":"48 款游戏","sky":"518 城 · 数据仅供参考","tools":"工具站 · 本地计算","template":"免费素材 · 本地下载"},"title":{"nav":"简洁导航 - 精选网址导航 | netcn.org","ask":"科学问答 · 93 篇深度 Hub + 1,057 题 | ask.netcn.org","quiz":"头脑体操 - 1,166 道脑筋急转弯·猜字谜·猜谜语·智力测试","game":"游戏厅 · 48 款游戏 | netcn.org","sky":"火烧云 · 今晚晚霞、朝霞、星空、月亮观测指南","tools":"工具箱 · 度量衡、尺寸、汇率与日常计算 | tools.netcn.org","template":"素材库 · 简历、办公、学习模板免费下载 | res.netcn.org"},"themeDark":"切换为深色","themeLight":"切换为浅色","langToEn":"切换到英文","langToZh":"切换到中文","aHome":"返回首页","aNav":"netcn 站点导航","aSites":"netcn 站点","aSearch":"搜索","aTab":"站点切换","aMenu":"打开站群菜单","aClose":"关闭站群菜单","installTitle":"把 netcn 装到桌面，用起来更像 App","installBtn":"安装","installNo":"不用了"},"en":{"site":{"nav":"Nav","ask":"Science Q&A","quiz":"Brain Teasers","game":"Games","sky":"Sky Watch","chenhua":"Chenhua","xiqi":"Xiqiqi","chidu":"Chidu","tools":"Tools","template":"Resources"},"tab":{"nav":"Nav","ask":"Ask","quiz":"Quiz","game":"Games","sky":"Sky","chenhua":"Chenhua","xiqi":"Xiqiqi","chidu":"Chidu","tools":"Tools","template":"Resources"},"brand":{"nav":"Simple Nav","ask":"Science Q&A","quiz":"Brain Teasers","game":"Arcade","sky":"Sky Watch","tools":"Tools","template":"Resources"},"desc":{"nav":"Curated links & site directory","ask":"Science explained, clearly","quiz":"Brain teasers & practice","tools":"Calculators, converters & files","template":"Free templates & resources","sky":"Sunset, sunrise, stars & moon","game":"Instant browser games"},"ph":{"nav":"Search sites...","ask":"Search science questions, or just wander…","quiz":"Search 1,166 questions...","game":"Search games...","sky":"Search a city, e.g. Shanghai","tools":"Search tools, e.g. inch, shoe size, USD…","template":"Search templates, e.g. resume, invoice, planner…"},"footNote":"CC BY 4.0 · netcn.org","footSite":{"nav":"900+ sites","ask":"1,057 Q · 93 hubs","quiz":"1,166 puzzles","game":"48 games","sky":"518 cities · for reference","tools":"Tools · local processing","template":"Free resources · local downloads"},"title":{"nav":"Simple Nav - A clean start page | netcn.org","ask":"Science Q&A · 93 hubs, 1,057 questions | ask.netcn.org","quiz":"Brain Teasers · 1,166 Chinese wordplay & IQ puzzles | quiz.netcn.org","game":"Arcade · 48 games, play instantly | game.netcn.org","sky":"Sky Watch · Tonight's sunset, stars & moon outlook | sky.netcn.org","tools":"Tools · Units, Sizes, Rates & Everyday Calculators | tools.netcn.org","template":"Resources · Free resumes, office & study templates | res.netcn.org"},"themeDark":"Switch to dark","themeLight":"Switch to light","langToEn":"Switch to English","langToZh":"Switch to Chinese","aHome":"Home","aNav":"netcn site navigation","aSites":"netcn sites","aSearch":"Search","aTab":"Switch site","aMenu":"Open site menu","aClose":"Close site menu","installTitle":"Install netcn for an app-like experience","installBtn":"Install","installNo":"No thanks"}},"aria":{"返回首页":"aHome","Home":"aHome","netcn 站点导航":"aNav","netcn site navigation":"aNav","netcn 站点":"aSites","netcn sites":"aSites","搜索":"aSearch","Search":"aSearch","站点切换":"aTab","Switch site":"aTab"},"lkey":{"game":"arcade_lang"},"deflang":{"quiz":"zh"},"flags":{"nav":{"pwa":false,"langInUrl":false,"langAttrs":false},"ask":{"pwa":true,"langInUrl":true,"langAttrs":true},"quiz":{"pwa":false,"langInUrl":false,"langAttrs":false},"tools":{"pwa":false,"langInUrl":false,"langAttrs":false},"template":{"pwa":false,"langInUrl":false,"langAttrs":false},"sky":{"pwa":false,"langInUrl":false,"langAttrs":false},"game":{"pwa":false,"langInUrl":false,"langAttrs":false}}} 占位符）并分发到七站 shell/ 目录；
+   七站的 shell/shell.js 是生成物，不要手改。
    ------------------------------------------------------------
    七站共用一份：判站、明暗、中英字典、顶栏/页脚/菜单/搜索/无障碍文案、
    首页标题、移动端 App 底部 Tab、状态栏颜色、PWA 安装钩子。
@@ -8,141 +11,59 @@
    2026-12-07：七站统一入口（导航 / 问答 / 体操 / 工具 / 素材 / 火烧云 / 游戏）。
    桌面顶栏列全七站；≤1099 收为「菜单 + 底部导航」，不做横向滑动。
    事件契约不变：ncn:theme / ncn:lang 仍是唯一真源。
+
+   2026-12-11：统一内核批次 1——基础/tools/sky/ask 四变体归并为超集；
+   站点行为开关（pwa / langInUrl / langAttrs）由 sites.json 编译注入；
+   <html> 增加 data-nc-site 属性供站点级 CSS token 覆盖（当前仅 ask ink3）。
    ============================================================ */
 (function () {
   'use strict';
+  var REG = {"version":"20261211a1","order":["nav","ask","quiz","tools","template","sky","game"],"detect":[["ask.","ask"],["quiz.","quiz"],["tools.","tools"],["res.","template"],["sky.","sky"],["game.","game"]],"ports":[["8802","ask"],["8080","tools"],["8081","template"],["8803","sky"]],"pathKeys":["ask","quiz","tools","template","sky","game"],"urlLive":{"nav":"https://netcn.org/","ask":"https://ask.netcn.org/","quiz":"https://quiz.netcn.org/","tools":"https://tools.netcn.org/","template":"https://res.netcn.org/","sky":"https://sky.netcn.org/","game":"https://game.netcn.org/"},"urlLocal":{"nav":"http://127.0.0.1:8801/home/","ask":"http://127.0.0.1:8802/?nc=ask","quiz":"http://127.0.0.1:8801/quiz/","tools":"http://127.0.0.1:8080/","template":"http://127.0.0.1:8081/","sky":"http://127.0.0.1:8803/?nc=sky","game":"http://127.0.0.1:8801/game/"},"icon":{"nav":"🧭","ask":"🔬","quiz":"🧩","tools":"📐","template":"📄","sky":"🌇","game":"🕹️"},"i18n":{"zh":{"site":{"nav":"导航","ask":"科学问答","quiz":"头脑体操","game":"玩游戏","sky":"火烧云","chenhua":"出尘入画","xiqi":"稀奇奇","chidu":"尺度","tools":"工具箱","template":"素材库"},"tab":{"nav":"导航","ask":"问答","quiz":"脑力","game":"游戏","sky":"观天","chenhua":"尘画","xiqi":"稀奇","chidu":"尺度","tools":"工具","template":"素材"},"brand":{"nav":"简洁导航","ask":"科学问答","quiz":"头脑体操","game":"游戏厅","sky":"火烧云","tools":"工具","template":"素材库"},"desc":{"nav":"站群入口与精选外链","ask":"科学解释与知识库","quiz":"脑筋急转弯与练习","tools":"计算、换算、文件","template":"免费模板素材下载","sky":"晚霞、朝霞、星空","game":"打开即玩的小游戏"},"ph":{"nav":"搜索站点...","ask":"搜索科学问题，或随便逛逛…","quiz":"搜索 1,166 题…","game":"搜索游戏…（按 / 聚焦）","sky":"搜城市，如 上海 / 敦煌","tools":"搜索工具，如 英寸、鞋码、USD…","template":"搜索模板，如 简历、发票、计划表…"},"footNote":"CC BY 4.0 · netcn.org","footSite":{"nav":"900+ 站点","ask":"1,057 题 · 93 篇深度 Hub","quiz":"1,166 题","game":"48 款游戏","sky":"518 城 · 数据仅供参考","tools":"工具站 · 本地计算","template":"免费素材 · 本地下载"},"title":{"nav":"简洁导航 - 精选网址导航 | netcn.org","ask":"科学问答 · 93 篇深度 Hub + 1,057 题 | ask.netcn.org","quiz":"头脑体操 - 1,166 道脑筋急转弯·猜字谜·猜谜语·智力测试","game":"游戏厅 · 48 款游戏 | netcn.org","sky":"火烧云 · 今晚晚霞、朝霞、星空、月亮观测指南","tools":"工具箱 · 度量衡、尺寸、汇率与日常计算 | tools.netcn.org","template":"素材库 · 简历、办公、学习模板免费下载 | res.netcn.org"},"themeDark":"切换为深色","themeLight":"切换为浅色","langToEn":"切换到英文","langToZh":"切换到中文","aHome":"返回首页","aNav":"netcn 站点导航","aSites":"netcn 站点","aSearch":"搜索","aTab":"站点切换","aMenu":"打开站群菜单","aClose":"关闭站群菜单","installTitle":"把 netcn 装到桌面，用起来更像 App","installBtn":"安装","installNo":"不用了"},"en":{"site":{"nav":"Nav","ask":"Science Q&A","quiz":"Brain Teasers","game":"Games","sky":"Sky Watch","chenhua":"Chenhua","xiqi":"Xiqiqi","chidu":"Chidu","tools":"Tools","template":"Resources"},"tab":{"nav":"Nav","ask":"Ask","quiz":"Quiz","game":"Games","sky":"Sky","chenhua":"Chenhua","xiqi":"Xiqiqi","chidu":"Chidu","tools":"Tools","template":"Resources"},"brand":{"nav":"Simple Nav","ask":"Science Q&A","quiz":"Brain Teasers","game":"Arcade","sky":"Sky Watch","tools":"Tools","template":"Resources"},"desc":{"nav":"Curated links & site directory","ask":"Science explained, clearly","quiz":"Brain teasers & practice","tools":"Calculators, converters & files","template":"Free templates & resources","sky":"Sunset, sunrise, stars & moon","game":"Instant browser games"},"ph":{"nav":"Search sites...","ask":"Search science questions, or just wander…","quiz":"Search 1,166 questions...","game":"Search games...","sky":"Search a city, e.g. Shanghai","tools":"Search tools, e.g. inch, shoe size, USD…","template":"Search templates, e.g. resume, invoice, planner…"},"footNote":"CC BY 4.0 · netcn.org","footSite":{"nav":"900+ sites","ask":"1,057 Q · 93 hubs","quiz":"1,166 puzzles","game":"48 games","sky":"518 cities · for reference","tools":"Tools · local processing","template":"Free resources · local downloads"},"title":{"nav":"Simple Nav - A clean start page | netcn.org","ask":"Science Q&A · 93 hubs, 1,057 questions | ask.netcn.org","quiz":"Brain Teasers · 1,166 Chinese wordplay & IQ puzzles | quiz.netcn.org","game":"Arcade · 48 games, play instantly | game.netcn.org","sky":"Sky Watch · Tonight's sunset, stars & moon outlook | sky.netcn.org","tools":"Tools · Units, Sizes, Rates & Everyday Calculators | tools.netcn.org","template":"Resources · Free resumes, office & study templates | res.netcn.org"},"themeDark":"Switch to dark","themeLight":"Switch to light","langToEn":"Switch to English","langToZh":"Switch to Chinese","aHome":"Home","aNav":"netcn site navigation","aSites":"netcn sites","aSearch":"Search","aTab":"Switch site","aMenu":"Open site menu","aClose":"Close site menu","installTitle":"Install netcn for an app-like experience","installBtn":"Install","installNo":"No thanks"}},"aria":{"返回首页":"aHome","Home":"aHome","netcn 站点导航":"aNav","netcn site navigation":"aNav","netcn 站点":"aSites","netcn sites":"aSites","搜索":"aSearch","Search":"aSearch","站点切换":"aTab","Switch site":"aTab"},"lkey":{"game":"arcade_lang"},"deflang":{"quiz":"zh"},"flags":{"nav":{"pwa":false,"langInUrl":false,"langAttrs":false},"ask":{"pwa":true,"langInUrl":true,"langAttrs":true},"quiz":{"pwa":false,"langInUrl":false,"langAttrs":false},"tools":{"pwa":false,"langInUrl":false,"langAttrs":false},"template":{"pwa":false,"langInUrl":false,"langAttrs":false},"sky":{"pwa":false,"langInUrl":false,"langAttrs":false},"game":{"pwa":false,"langInUrl":false,"langAttrs":false}}};
   var d = document, r = d.documentElement;
   var host = (location.hostname || '').replace(/^www\./, '');
-  var key = /^ask\./.test(host) ? 'ask' : /^quiz\./.test(host) ? 'quiz'
-    : /^game\./.test(host) ? 'game' : /^sky\./.test(host) ? 'sky'
-    : /^res\./.test(host) ? 'template'
-    : /^tools\./.test(host) ? 'tools' : 'nav';
+  var key = 'nav';
+  for (var di = 0; di < REG.detect.length; di++) {
+    if (host.indexOf(REG.detect[di][0]) === 0) { key = REG.detect[di][1]; break; }
+  }
   var path = (location.pathname || '').split('/')[1] || '';
   var local = host === 'localhost' || host === '127.0.0.1';
   if (local) {
-    /* 8802/8803 是两站独立根服务，路径里没有站名前缀，按端口判站；
+    /* 8080/8081/8802/8803 是各站独立根服务，路径里没有站名前缀，按端口判站；
        否则 ask 内页 /topic/... 会被误判成 nav，品牌名渲染错站。 */
-    if (location.port === '8080') key = 'tools';
-    else if (location.port === '8802') key = 'ask';
-    else if (location.port === '8803') key = 'sky';
-    else if (path === 'quiz' || path === 'game' || path === 'ask' || path === 'sky' || path === 'tools' || path === 'template') key = path;
+    var portKey = '';
+    for (var pi = 0; pi < REG.ports.length; pi++) {
+      if (location.port === REG.ports[pi][0]) { portKey = REG.ports[pi][1]; break; }
+    }
+    if (portKey) key = portKey;
+    else if (REG.pathKeys.indexOf(path) >= 0) key = path;
     else if (path === 'home') key = 'nav';
   }
-  var force = (location.search.match(/[?&]nc=(nav|ask|quiz|game|sky|tools|template)/) || [])[1];
+  var force = (location.search.match(new RegExp('[?&]nc=(' + REG.order.join('|') + ')')) || [])[1];
   if (force) key = force;
+  /* 本地预览 8123 等未登记端口无法靠 host/端口判站；页面可显式声明（sky 城市页在用）。 */
+  var declared = (d.querySelector('meta[name="nc-site"]') || {}).content;
+  if (declared && REG.order.indexOf(declared) >= 0) key = declared;
+  /* 站点级 CSS 钩子：:root[data-nc-site="..."]（当前仅用于 ask 的 ink3 token 覆盖）。
+     head 同步脚本阶段即设置，早于首次绘制，无闪烁。 */
+  r.setAttribute('data-nc-site', key);
+  var cfg = REG.flags[key] || { pwa: false, langInUrl: false, langAttrs: false };
 
-  var SITES = ['nav', 'ask', 'quiz', 'tools', 'template', 'sky', 'game'];
-  var URL_LIVE = {
-    nav: 'https://netcn.org/', ask: 'https://ask.netcn.org/', quiz: 'https://quiz.netcn.org/',
-    game: 'https://game.netcn.org/', sky: 'https://sky.netcn.org/',
-    tools: 'https://tools.netcn.org/', template: 'https://res.netcn.org/'
-  };
+  var SITES = REG.order;
+  var URL_LIVE = REG.urlLive;
   /* 本地预览用四套静态服务（repo root / ask/www / sky / template），端口与验收脚本一致 */
-  var URL_LOCAL = {
-    nav: 'http://127.0.0.1:8801/home/', ask: 'http://127.0.0.1:8802/?nc=ask',
-    quiz: 'http://127.0.0.1:8801/quiz/', game: 'http://127.0.0.1:8801/game/',
-    sky: 'http://127.0.0.1:8803/?nc=sky',
-    tools: 'http://127.0.0.1:8080/', template: 'http://127.0.0.1:8081/'
-  };
+  var URL_LOCAL = REG.urlLocal;
   var URLS = local ? URL_LOCAL : URL_LIVE;
-  var ICON = { nav: '🧭', ask: '🔬', quiz: '🧩', game: '🕹️', sky: '🌇', tools: '📐', template: '📄' };
+  var ICON = REG.icon;
   /* 顶部 / 页脚 / 底部 Tab 统一为 netcn 六站；外站不再进导航。 */
   var EXTRA_TAB = [];
 
-  /* ---------- 1. 全站中英字典（唯一真源） ---------- */
-  var I18N = {
-    zh: {
-      site: { nav: '导航', ask: '科学问答', quiz: '头脑体操', game: '玩游戏', sky: '火烧云', chenhua: '出尘入画', xiqi: '稀奇奇', chidu: '尺度', tools: '工具箱', template: '素材库' },
-      tab: { nav: '导航', ask: '问答', quiz: '脑力', game: '游戏', sky: '观天', chenhua: '尘画', xiqi: '稀奇', chidu: '尺度', tools: '工具', template: '素材' },
-      brand: { nav: '简洁导航', ask: '科学问答', quiz: '头脑体操', game: '游戏厅', sky: '火烧云', tools: '工具', template: '素材库' },
-      desc: {
-        nav: '站群入口与精选外链', ask: '科学解释与知识库', quiz: '脑筋急转弯与练习',
-        tools: '计算、换算、文件', template: '免费模板素材下载',
-        sky: '晚霞、朝霞、星空', game: '打开即玩的小游戏'
-      },
-      ph: {
-        nav: '搜索站点...', ask: '搜索科学问题，或随便逛逛…', quiz: '搜索 1,166 题…',
-        game: '搜索游戏…（按 / 聚焦）', sky: '搜城市，如 上海 / 敦煌',
-        tools: '搜索工具，如 英寸、鞋码、USD…',
-        template: '搜索模板，如 简历、发票、计划表…'
-      },
-      footNote: 'CC BY 4.0 · netcn.org',
-      footSite: {
-        nav: '900+ 站点',
-        ask: '1,057 题 · 93 篇深度 Hub',
-        quiz: '1,166 题',
-        game: '48 款游戏',
-        sky: '518 城 · 数据仅供参考',
-        tools: '工具站 · 本地计算',
-        template: '免费素材 · 本地下载'
-      },
-      title: {
-        nav: '简洁导航 - 精选网址导航 | netcn.org',
-        ask: '科学问答 · 93 篇深度 Hub + 1,057 题 | ask.netcn.org',
-        quiz: '头脑体操 - 1,166 道脑筋急转弯·猜字谜·猜谜语·智力测试',
-        game: '游戏厅 · 48 款游戏 | netcn.org',
-        sky: '火烧云 · 今晚晚霞、朝霞、星空、月亮观测指南',
-        tools: '工具箱 · 度量衡、尺寸、汇率与日常计算 | tools.netcn.org',
-        template: '素材库 · 简历、办公、学习模板免费下载 | res.netcn.org'
-      },
-      themeDark: '切换为深色', themeLight: '切换为浅色',
-      langToEn: '切换到英文', langToZh: '切换到中文',
-      aHome: '返回首页', aNav: 'netcn 站点导航', aSites: 'netcn 站点',
-      aSearch: '搜索', aTab: '站点切换', aMenu: '打开站群菜单', aClose: '关闭站群菜单',
-      installTitle: '把 netcn 装到桌面，用起来更像 App', installBtn: '安装', installNo: '不用了'
-    },
-    en: {
-      site: { nav: 'Nav', ask: 'Science Q&A', quiz: 'Brain Teasers', game: 'Games', sky: 'Sky Watch', chenhua: 'Chenhua', xiqi: 'Xiqiqi', chidu: 'Chidu', tools: 'Tools', template: 'Resources' },
-      tab: { nav: 'Nav', ask: 'Ask', quiz: 'Quiz', game: 'Games', sky: 'Sky', chenhua: 'Chenhua', xiqi: 'Xiqiqi', chidu: 'Chidu', tools: 'Tools', template: 'Resources' },
-      brand: { nav: 'Simple Nav', ask: 'Science Q&A', quiz: 'Brain Teasers', game: 'Arcade', sky: 'Sky Watch', tools: 'Tools', template: 'Resources' },
-      desc: {
-        nav: 'Curated links & site directory', ask: 'Science explained, clearly', quiz: 'Brain teasers & practice',
-        tools: 'Calculators, converters & files', template: 'Free templates & resources',
-        sky: 'Sunset, sunrise, stars & moon', game: 'Instant browser games'
-      },
-      ph: {
-        nav: 'Search sites...', ask: 'Search science questions, or just wander…',
-        quiz: 'Search 1,166 questions...', game: 'Search games...', sky: 'Search a city, e.g. Shanghai',
-        tools: 'Search tools, e.g. inch, shoe size, USD…',
-        template: 'Search templates, e.g. resume, invoice, planner…'
-      },
-      footNote: 'CC BY 4.0 · netcn.org',
-      footSite: {
-        nav: '900+ sites',
-        ask: '1,057 Q · 93 hubs',
-        quiz: '1,166 puzzles',
-        game: '48 games',
-        sky: '518 cities · for reference',
-        tools: 'Tools · local processing',
-        template: 'Free resources · local downloads'
-      },
-      title: {
-        nav: 'Simple Nav - A clean start page | netcn.org',
-        ask: 'Science Q&A · 93 hubs, 1,057 questions | ask.netcn.org',
-        quiz: 'Brain Teasers · 1,166 Chinese wordplay & IQ puzzles | quiz.netcn.org',
-        game: 'Arcade · 48 games, play instantly | game.netcn.org',
-        sky: "Sky Watch · Tonight's sunset, stars & moon outlook | sky.netcn.org",
-        tools: 'Tools · Units, Sizes, Rates & Everyday Calculators | tools.netcn.org',
-        template: 'Resources · Free resumes, office & study templates | res.netcn.org'
-      },
-      themeDark: 'Switch to dark', themeLight: 'Switch to light',
-      langToEn: 'Switch to English', langToZh: 'Switch to Chinese',
-      aHome: 'Home', aNav: 'netcn site navigation', aSites: 'netcn sites',
-      aSearch: 'Search', aTab: 'Switch site', aMenu: 'Open site menu', aClose: 'Close site menu',
-      installTitle: 'Install netcn for an app-like experience', installBtn: 'Install', installNo: 'No thanks'
-    }
-  };
+  /* ---------- 1. 全站中英字典与无障碍映射（唯一真源：core/sites.json，构建时编译注入） ---------- */
+  var I18N = REG.i18n;
   /* 静态 HTML 里的中文 aria-label → 字典键（双向，保证切回中文也能还原） */
-  var ARIA = {
-    '返回首页': 'aHome', 'Home': 'aHome',
-    'netcn 站点导航': 'aNav', 'netcn site navigation': 'aNav',
-    'netcn 站点': 'aSites', 'netcn sites': 'aSites',
-    '搜索': 'aSearch', 'Search': 'aSearch',
-    '站点切换': 'aTab', 'Switch site': 'aTab'
-  };
+  var ARIA = REG.aria;
 
   /* ---------- 2. 跨子域状态 ---------- */
-  var LKEY = { game: 'arcade_lang' };
+  var LKEY = REG.lkey;
   var lkey = LKEY[key] || 'lang';
   /* 同名 cookie 可能并存：早期版本未设 Domain，留下了 host-only 版本；
      之后又写了 .netcn.org 版本。浏览器发送时两者都会带上，取第一个会
@@ -183,8 +104,13 @@
     if (c) return c;
     return sysDark() ? 'dark' : 'light';
   }
-  var DEFLANG = { quiz: 'zh' };
+  var DEFLANG = REG.deflang;
+  function queryLang() {
+    var m = (location.search || '').match(/[?&]lang=(en|zh)(?:&|$)/);
+    return m ? m[1] : '';
+  }
   function curLang() {
+    if (cfg.langInUrl) { var q = queryLang(); if (q) return q; }
     var s = null; try { s = localStorage.getItem(lkey); } catch (e) {}
     return s || DEFLANG[key] || (/^zh/.test((navigator.language || '').toLowerCase()) ? 'zh' : 'en');
   }
@@ -288,6 +214,7 @@
     if (lg) {
       lg.textContent = l === 'en' ? 'ZH' : 'EN';
       lg.setAttribute('aria-label', l === 'en' ? t.langToZh : t.langToEn);
+      lg.setAttribute('aria-pressed', l === 'en' ? 'true' : 'false');
     }
     /* 页脚 */
     [].slice.call(d.querySelectorAll('.nc-foot-note')).forEach(function (e) { e.textContent = t.footNote; });
@@ -304,8 +231,26 @@
     [].slice.call(d.querySelectorAll('.nc-foot-legal')).forEach(function (a) {
       a.textContent = l === 'en' ? 'Disclaimer' : '免责声明';
     });
-    /* 首页标题（内页标题保留，避免破坏 SEO） */
-    if (isHome() && t.title[key]) d.title = t.title[key];
+    /* 页面标题：静态双语页面优先用 data-zh/data-en；首页再回退到壳层字典 */
+    if (cfg.langAttrs) {
+      var titleEl = d.querySelector('title');
+      if (titleEl && titleEl.hasAttribute('data-zh') && titleEl.hasAttribute('data-en')) {
+        titleEl.textContent = l === 'en' ? titleEl.getAttribute('data-en') : titleEl.getAttribute('data-zh');
+      } else if (isHome() && t.title[key]) {
+        d.title = t.title[key];
+      }
+      /* 描述、社交卡片与图片 alt 的 data-zh/data-en */
+      [].slice.call(d.querySelectorAll('meta[data-zh][data-en]')).forEach(function (m) {
+        m.setAttribute('content', l === 'en' ? m.getAttribute('data-en') : m.getAttribute('data-zh'));
+      });
+      [].slice.call(d.querySelectorAll('img[data-alt-en]')).forEach(function (img) {
+        var zh = img.getAttribute('data-alt-zh') || img.getAttribute('alt') || '';
+        if (!img.getAttribute('data-alt-zh')) img.setAttribute('data-alt-zh', zh);
+        img.setAttribute('alt', l === 'en' ? (img.getAttribute('data-alt-en') || zh) : zh);
+      });
+    } else if (isHome() && t.title[key]) {
+      d.title = t.title[key];
+    }
     /* 站群菜单 */
     renderMenu(l);
     /* 底部 Tab */
@@ -344,6 +289,7 @@
     if (b) {
       b.textContent = t === 'dark' ? '☀' : '☾';
       b.setAttribute('aria-label', T(curLang())[t === 'dark' ? 'themeLight' : 'themeDark']);
+      b.setAttribute('aria-pressed', t === 'dark' ? 'true' : 'false');
     }
     if (!silent) {
       try { localStorage.setItem('theme', t); } catch (e) {}
@@ -358,6 +304,15 @@
     r.setAttribute('lang', l === 'en' ? 'en' : 'zh-CN');
     applyI18n(l);
     if (!silent) {
+      /* 让 ?lang=en 成为可分享、可被 hreflang 指向的英文 URL；保留 q 等参数（仅 ask，langInUrl 开关控制） */
+      if (cfg.langInUrl) {
+        try {
+          var u = new URL(location.href);
+          if (l === 'en') u.searchParams.set('lang', 'en');
+          else u.searchParams.delete('lang');
+          history.replaceState(null, '', u.toString());
+        } catch (e) {}
+      }
       try { d.dispatchEvent(new CustomEvent('ncn:lang', { detail: { lang: l } })); } catch (e) {}
     }
   }
@@ -489,6 +444,11 @@
     buildTab(curLang());
     applyI18n(curLang());
     initInstall();
+    /* Service Worker 注册：仅 pwa 开关打开的站注册（当前仅 ask）；
+       game 由 assets/js/pwa.js 注册，tools 由生成页内联脚本注册，home/quiz/sky/template 无注册路径。 */
+    if (cfg.pwa && 'serviceWorker' in navigator && location.protocol === 'https:') {
+      try { navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch(function () {}); } catch (e) {}
+    }
     /* 首次访问（用户从未手动选过）时跟随系统明暗；一旦点过切换，就以用户选择为准。 */
     try {
       var mq = window.matchMedia('(prefers-color-scheme: dark)');

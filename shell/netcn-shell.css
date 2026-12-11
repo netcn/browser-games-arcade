@@ -10,6 +10,8 @@
   --nc-ac:#2563eb; --nc-ac2:#7aa2ff;
   --nc-gap:8px; --nc-h:36px;
 }
+/* ask 站 ink3 微调：保留 ask 现值（批次 1 零视觉变化；data-nc-site 由 shell.js 在 head 阶段设置） */
+[data-nc-site="ask"] .nc-shell,[data-nc-site="ask"] .nc-inner,[data-nc-site="ask"] .nc-foot{--nc-ink3:#5f6775}
 /* 锚点跳转时给吸顶栏留出空间（问答文章目录、跳转链接等） */
 [id]{scroll-margin-top:64px}
 /* 深色态：显式标 data-nc-tone="dark"，或跟随页面根元素的 data-theme="dark" / class="dark" */
@@ -19,9 +21,11 @@
   --nc-ink:#e6eaf2; --nc-ink2:#9aa5b7; --nc-ink3:#6a7488;
   --nc-line:#2f3846; --nc-card:#171b22; --nc-field:rgba(255,255,255,.05);
 }
+[data-nc-site="ask"][data-theme="dark"] .nc-shell,[data-nc-site="ask"][data-theme="dark"] .nc-inner,[data-nc-site="ask"][data-theme="dark"] .nc-foot,
+[data-nc-site="ask"].dark .nc-shell,[data-nc-site="ask"].dark .nc-inner,[data-nc-site="ask"].dark .nc-foot{--nc-ink3:#8b95a8}
 /* 每站一支主色，深浅各一值，与各站正文 accent 取同一支 */
 [data-nc="nav"]{--nc-ac:#2563eb;--nc-ac2:#7aa2ff;--nc-soft:rgba(37,99,235,.09);--nc-glow:rgba(37,99,235,.30)}
-[data-nc="ask"]{--nc-ac:#0f9d8c;--nc-ac2:#5ee6c8;--nc-soft:rgba(15,157,140,.10);--nc-glow:rgba(15,157,140,.28)}
+[data-nc="ask"]{--nc-ac:#0b6f63;--nc-ac2:#5ee6c8;--nc-soft:rgba(15,157,140,.10);--nc-glow:rgba(15,157,140,.28)}
 [data-nc="quiz"]{--nc-ac:#c2410c;--nc-ac2:#ffb56b;--nc-soft:rgba(194,65,12,.09);--nc-glow:rgba(194,65,12,.26)}
 [data-nc="game"]{--nc-ac:#7c5cff;--nc-ac2:#00f0ff;--nc-soft:rgba(124,92,255,.14);--nc-glow:rgba(124,92,255,.30)}
 [data-nc="sky"]{--nc-ac:#d1432a;--nc-ac2:#ffb08a;--nc-soft:rgba(209,67,42,.10);--nc-glow:rgba(209,67,42,.26)}
