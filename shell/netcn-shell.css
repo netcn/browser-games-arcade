@@ -30,13 +30,13 @@
 [data-nc="game"]{--nc-ac:#7c5cff;--nc-ac2:#00f0ff;--nc-soft:rgba(124,92,255,.14);--nc-glow:rgba(124,92,255,.30)}
 [data-nc="sky"]{--nc-ac:#d1432a;--nc-ac2:#ffb08a;--nc-soft:rgba(209,67,42,.10);--nc-glow:rgba(209,67,42,.26)}
 [data-nc="tools"]{--nc-ac:#0e7490;--nc-ac2:#67e8f9;--nc-soft:rgba(14,116,144,.10);--nc-glow:rgba(14,116,144,.28)}
-[data-nc="template"]{--nc-ac:#b45309;--nc-ac2:#fbbf24;--nc-soft:rgba(180,83,9,.10);--nc-glow:rgba(180,83,9,.28)}
+[data-nc="res"]{--nc-ac:#b45309;--nc-ac2:#fbbf24;--nc-soft:rgba(180,83,9,.10);--nc-glow:rgba(180,83,9,.28)}
 [data-theme="dark"] [data-nc="nav"],.dark [data-nc="nav"],[data-nc-tone="dark"][data-nc="nav"]{--nc-ac:#60a5fa;--nc-soft:rgba(96,165,250,.14);--nc-glow:rgba(96,165,250,.30)}
 [data-theme="dark"] [data-nc="ask"],.dark [data-nc="ask"],[data-nc-tone="dark"][data-nc="ask"]{--nc-ac:#1fd6b6;--nc-soft:rgba(31,214,182,.14);--nc-glow:rgba(31,214,182,.30)}
 [data-theme="dark"] [data-nc="quiz"],.dark [data-nc="quiz"],[data-nc-tone="dark"][data-nc="quiz"]{--nc-ac:#fb923c;--nc-soft:rgba(251,146,60,.14);--nc-glow:rgba(251,146,60,.30)}
 [data-theme="dark"] [data-nc="sky"],.dark [data-nc="sky"],[data-nc-tone="dark"][data-nc="sky"]{--nc-ac:#ff7a55;--nc-soft:rgba(255,122,85,.14);--nc-glow:rgba(255,122,85,.28)}
 [data-theme="dark"] [data-nc="tools"],.dark [data-nc="tools"],[data-nc-tone="dark"][data-nc="tools"]{--nc-ac:#22d3ee;--nc-soft:rgba(34,211,238,.14);--nc-glow:rgba(34,211,238,.30)}
-[data-theme="dark"] [data-nc="template"],.dark [data-nc="template"],[data-nc-tone="dark"][data-nc="template"]{--nc-ac:#fbbf24;--nc-soft:rgba(251,191,36,.14);--nc-glow:rgba(251,191,36,.30)}
+[data-theme="dark"] [data-nc="res"],.dark [data-nc="res"],[data-nc-tone="dark"][data-nc="res"]{--nc-ac:#fbbf24;--nc-soft:rgba(251,191,36,.14);--nc-glow:rgba(251,191,36,.30)}
 
 /* ---------- 顶栏 ---------- */
 /* 各站全局 box-sizing 不同（部分站有 reset、部分没有），壳层统一固定，
@@ -59,7 +59,7 @@
 [data-nc="game"] .nc-mk,[data-nc="game"] .brand-ic{background-image:url("mk-game.png")}
 [data-nc="sky"] .nc-mk,[data-nc="sky"] .brand-ic{background-image:url("mk-sky.png")}
 [data-nc="tools"] .nc-mk,[data-nc="tools"] .brand-ic{background-image:url("mk-tools.png")}
-[data-nc="template"] .nc-mk{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='12' y='6' width='40' height='52' rx='5' fill='%23fbbf24'/%3E%3Cpath d='M20 18h24M20 26h24M20 34h16' stroke='%239a5b00' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M34 43l5 5 9-11' fill='none' stroke='%239a5b00' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+[data-nc="res"] .nc-mk{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='12' y='6' width='40' height='52' rx='5' fill='%23fbbf24'/%3E%3Cpath d='M20 18h24M20 26h24M20 34h16' stroke='%239a5b00' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M34 43l5 5 9-11' fill='none' stroke='%239a5b00' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
 [data-nc="game"] .brand-ic{background-repeat:no-repeat;background-position:center;
   background-size:contain}
 [data-nc="game"] .brand-ic>*{display:none}
