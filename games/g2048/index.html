@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">2048 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 2048：滑动合并相同数字，冲击 2048 神话！ 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/g2048/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="2048 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 2048：滑动合并相同数字，冲击 2048 神话！ 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/g2048/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2048 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 2048：滑动合并相同数字，冲击 2048 神话！ 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261218a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261218a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "2048",
+  "url": "https://game.netcn.org/games/g2048/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 2048：滑动合并相同数字，冲击 2048 神话！ 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261218a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261218a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261218a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261218a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261218a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261218a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261218a2">
+  <style>
+    .g2k-head { width: min(420px, 92vw); margin: 0 auto; text-align: center; }
+    .g2k-brand {
+      font-family: var(--font-pixel); font-size: 23px; letter-spacing: 5px;
+      background: linear-gradient(90deg, var(--neon-cyan), var(--neon-pink), var(--neon-yellow), var(--neon-cyan));
+      background-size: 220% 100%;
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      filter: drop-shadow(0 0 10px rgb(var(--nc-cyan-rgb) / 0.35));
+      animation: g2k-shimmer 7s linear infinite;
+    }
+    @keyframes g2k-shimmer {
+      0% { background-position: 0% 50%; }
+      100% { background-position: 220% 50%; }
+    }
+    .g2k-brand small {
+      display: block; margin-top: 5px; font-family: var(--font-body, sans-serif);
+      font-size: 11px; letter-spacing: 1px; color: var(--text-dim);
+      -webkit-text-fill-color: var(--text-dim);
+    }
+    .g2k-modes { display: flex; gap: 7px; justify-content: center; flex-wrap: wrap; margin-top: 11px; }
+    .g2k-mode {
+      flex: 0 1 calc(33.33% - 7px); min-width: 96px; min-height: 44px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+      font-family: var(--font-pixel); font-size: 11px; line-height: 1.3;
+      padding: 6px 6px; border-radius: 12px; cursor: pointer;
+      color: var(--text-dim); background: rgba(24,32,52,0.04);
+      border: 1px solid rgba(24,32,52,0.14);
+      transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+    }
+    .g2k-mode small { font-size: 10px; color: var(--text-dim); letter-spacing: 0.04em; }
+    .g2k-mode.active {
+      color: var(--neon-cyan); border-color: var(--neon-cyan);
+      background: rgb(var(--nc-cyan-rgb) / 0.1); box-shadow: var(--ui-shadow);
+    }
+    .g2k-mode.active small { color: var(--neon-cyan); }
+
+    .g2k-note {
+      width: min(420px, 92vw); margin: 10px auto 0; padding: 8px 10px;
+      border-radius: 10px; font-size: 11px; line-height: 1.5; letter-spacing: 0.02em;
+      color: var(--neon-yellow); background: rgb(var(--nc-yellow-rgb) / 0.07);
+      border: 1px dashed rgb(var(--nc-yellow-rgb) / 0.4);
+    }
+    .g2k-note.done { color: var(--neon-green); background: rgb(var(--nc-green-rgb) / 0.06); border-color: rgb(var(--nc-green-rgb) / 0.4); }
+
+    .g2k-hud {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;
+      width: min(420px, 92vw); margin: 12px auto 2px;
+    }
+    .g2k-stat {
+      position: relative; min-width: 0; padding: 7px 5px 8px; border-radius: 11px; text-align: center;
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      border: 1px solid rgba(24,32,52,0.08);
+      box-shadow: inset 0 1px 0 rgba(24,32,52,0.05);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .g2k-stat span {
+      display: block; font-size: 10px; letter-spacing: 0.08em; color: var(--text-dim);
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .g2k-stat b {
+      display: block; margin-top: 3px; font-family: var(--font-pixel); font-size: 14px;
+      font-weight: 400; color: var(--neon-cyan); text-shadow: 0 0 8px rgb(var(--nc-cyan-rgb) / 0.45);
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .g2k-stat b.small { font-size: 11px; letter-spacing: -0.02em; }
+    .g2k-best { border-color: rgb(var(--nc-yellow-rgb) / 0.24); }
+    .g2k-best b { color: var(--neon-yellow); text-shadow: 0 0 8px rgb(var(--nc-yellow-rgb) / 0.5); }
+    .g2k-max b { color: var(--neon-green); text-shadow: 0 0 8px rgb(var(--nc-green-rgb) / 0.4); }
+    .g2k-moves b { color: var(--neon-orange); text-shadow: 0 0 8px rgb(var(--nc-orange-rgb) / 0.5); }
+    .g2k-modecard b { color: var(--neon-purple); }
+    .g2k-goalcard b { color: var(--neon-pink); }
+    .g2k-stat.danger {
+      border-color: rgb(var(--nc-pink-rgb) / 0.75);
+      animation: g2k-danger 0.95s ease-in-out infinite;
+    }
+    .g2k-stat.danger b, .g2k-stat.danger span { color: var(--neon-pink); }
+    @keyframes g2k-danger {
+      0%, 100% { box-shadow: 0 0 6px rgb(var(--nc-pink-rgb) / 0.2), inset 0 1px 0 rgba(24,32,52,0.05); }
+      50% { box-shadow: 0 0 18px rgb(var(--nc-pink-rgb) / 0.55), inset 0 0 12px rgb(var(--nc-pink-rgb) / 0.18); }
+    }
+
+    .g2k-tools {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;
+      width: min(420px, 92vw); margin: 9px auto 0;
+    }
+    .g2k-prop {
+      position: relative; display: flex; align-items: center; justify-content: center; gap: 5px;
+      min-height: 46px; padding: 6px 6px; border-radius: 11px; cursor: pointer;
+      font-family: var(--font-body, sans-serif); font-size: 11px; color: var(--text-main);
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      border: 1px solid rgb(var(--nc-cyan-rgb) / 0.22);
+      box-shadow: inset 0 1px 0 rgba(24,32,52,0.05);
+      transition: opacity 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease, transform 0.1s ease;
+    }
+    .g2k-prop svg { width: 18px; height: 18px; flex: none; color: var(--neon-cyan); }
+    .g2k-prop-name { white-space: nowrap; }
+    .g2k-prop-count {
+      position: absolute; top: 3px; right: 6px; font-family: var(--font-pixel); font-size: 10px;
+      font-weight: 400; color: var(--neon-yellow);
+    }
+    .g2k-prop.empty { opacity: 0.4; filter: grayscale(1); }
+    .g2k-prop.armed {
+      border-color: var(--neon-orange); color: var(--neon-orange);
+      box-shadow: 0 0 14px rgb(var(--nc-orange-rgb) / 0.4), inset 0 0 10px rgb(var(--nc-orange-rgb) / 0.12);
+    }
+    .g2k-prop.armed svg { color: var(--neon-orange); }
+    .g2k-prop:active { transform: scale(0.96); }
+
+    .g2k-gain {
+      position: absolute; right: 6px; top: 3px; pointer-events: none;
+      font-family: var(--font-pixel); font-size: 11px; color: var(--neon-yellow);
+      text-shadow: 0 0 10px rgb(var(--nc-yellow-rgb) / 0.8); animation: g2k-float 0.9s ease-out forwards;
+    }
+    @keyframes g2k-float {
+      0% { opacity: 0; transform: translateY(4px) scale(0.8); }
+      25% { opacity: 1; transform: translateY(-2px) scale(1); }
+      100% { opacity: 0; transform: translateY(-22px) scale(1); }
+    }
+
+    .g2048-board {
+      --pad: 10px; --gap: 8px; --n: 4; --cell: 70px;
+      position: relative; width: min(400px, 90vw); aspect-ratio: 1; margin: 8px auto 0;
+      padding: var(--pad); box-sizing: border-box; border-radius: 18px;
+      touch-action: none; user-select: none; -webkit-user-select: none;
+      background:
+        radial-gradient(circle at 18% 0%, rgb(var(--nc-cyan-rgb) / 0.16), transparent 55%),
+        radial-gradient(circle at 84% 100%, rgb(var(--nc-pink-rgb) / 0.15), transparent 55%),
+        linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      border: 1px solid rgb(var(--nc-cyan-rgb) / 0.3);
+      box-shadow: var(--ui-shadow);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .g2048-board.danger {
+      border-color: rgb(var(--nc-pink-rgb) / 0.65);
+      animation: g2048-warn 1.15s ease-in-out infinite;
+    }
+    @keyframes g2048-warn {
+      0%, 100% { box-shadow: 0 18px 42px rgba(0, 0, 0, 0.55), 0 0 20px rgb(var(--nc-pink-rgb) / 0.16), inset 0 0 26px rgba(0, 0, 0, 0.5); }
+      50% { box-shadow: 0 18px 42px rgba(0, 0, 0, 0.55), 0 0 34px rgb(var(--nc-pink-rgb) / 0.42), inset 0 0 26px rgba(0, 0, 0, 0.5); }
+    }
+    .g2048-board.hammer-on {
+      cursor: crosshair;
+      border-color: rgb(var(--nc-orange-rgb) / 0.8);
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.55), 0 0 30px rgb(var(--nc-orange-rgb) / 0.35), inset 0 0 26px rgb(var(--nc-orange-rgb) / 0.1);
+    }
+    .g2048-board.hammer-on::after {
+      content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+      box-shadow: inset 0 0 40px rgb(var(--nc-orange-rgb) / 0.24);
+      animation: g2048-hammer-pulse 0.9s ease-in-out infinite;
+    }
+    @keyframes g2048-hammer-pulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    .g2048-grid {
+      position: absolute; inset: var(--pad);
+      display: grid; grid-template-columns: repeat(var(--n), 1fr); grid-template-rows: repeat(var(--n), 1fr);
+      gap: var(--gap);
+    }
+    .g2048-gcell {
+      border-radius: 9px;
+      background: linear-gradient(145deg, rgba(24,32,52,0.045), rgba(0, 0, 0, 0.18));
+      box-shadow:
+        inset 0 3px 8px rgba(0, 0, 0, 0.55),
+        inset 0 -1px 0 rgba(24,32,52,0.06);
+    }
+    .g2048-gcell.blocked {
+      border-radius: 9px;
+      border: 1px solid rgb(var(--nc-yellow-rgb) / 0.34);
+      background:
+        repeating-linear-gradient(45deg, rgb(var(--nc-yellow-rgb) / 0.12) 0 6px, rgba(0, 0, 0, 0.26) 6px 12px),
+        linear-gradient(145deg, #2a2410, #14120a);
+      background-size: 17px 17px, auto;
+      box-shadow: inset 0 0 14px rgba(0, 0, 0, 0.85), 0 0 8px rgb(var(--nc-yellow-rgb) / 0.1);
+      animation: g2048-hazard 3.2s linear infinite;
+    }
+    @keyframes g2048-hazard {
+      0% { background-position: 0 0, 0 0; }
+      100% { background-position: 17px 0, 0 0; }
+    }
+    .g2048-tiles { position: absolute; inset: var(--pad); }
+    .g2048-tile {
+      position: absolute; top: 0; left: 0;
+      width: var(--cell); height: var(--cell);
+      will-change: transform;
+      transition: transform 0.125s cubic-bezier(0.22, 0.72, 0.3, 1);
+    }
+    .g2048-tile.no-anim { transition: none !important; }
+    .g2048-tile-inner {
+      position: relative; width: 100%; height: 100%; border-radius: 9px;
+      display: flex; align-items: center; justify-content: center; overflow: hidden;
+      background: rgba(24,32,52,0.05);
+      box-shadow: inset 0 1px 0 rgba(24,32,52,0.08), 0 2px 6px rgba(0, 0, 0, 0.35);
+      transition: background 0.12s ease, box-shadow 0.12s ease;
+    }
+    .g2048-tile-inner span {
+      font-family: var(--font-pixel); font-size: calc(var(--cell) * 0.34);
+      line-height: 1; letter-spacing: -0.03em; max-width: 100%; overflow: hidden;
+      white-space: nowrap;
+    }
+    /* 数字块配色：低值冷色 → 高值暖金 → 2048+ 虹彩 */
+    .v2    { background: linear-gradient(145deg, #2b3a4d, #1b2436); color: #b7e9ff; }
+    .v4    { background: linear-gradient(145deg, #1d4a5e, #15303f); color: #7ff3ff; text-shadow: 0 0 8px rgb(var(--nc-cyan-rgb) / 0.5); }
+    .v8    { background: linear-gradient(145deg, #1c4d3a, #123126); color: #8dffb0; text-shadow: 0 0 8px rgb(var(--nc-green-rgb) / 0.55); }
+    .v16   { background: linear-gradient(145deg, #3d2c56, #241936); color: #d0a6ff; text-shadow: 0 0 8px rgb(var(--nc-purple-rgb) / 0.55); }
+    .v32   { background: linear-gradient(145deg, #5a2143, #36142a); color: #ff9ecb; text-shadow: 0 0 8px rgb(var(--nc-pink-rgb) / 0.6); }
+    .v64   { background: linear-gradient(145deg, #6b1e37, #3d1020); color: #ff7ab0; text-shadow: 0 0 10px rgb(var(--nc-pink-rgb) / 0.75); box-shadow: 0 0 16px rgb(var(--nc-pink-rgb) / 0.28); }
+    .v128  { background: linear-gradient(145deg, #5a3410, #3a1f07); color: #ffc46b; text-shadow: 0 0 10px rgb(var(--nc-orange-rgb) / 0.7); box-shadow: 0 0 16px rgb(var(--nc-orange-rgb) / 0.25); }
+    .v128 span  { font-size: calc(var(--cell) * 0.26); }
+    .v256  { background: linear-gradient(145deg, #6b4408, #452a03); color: #ffd98a; text-shadow: 0 0 12px rgb(var(--nc-orange-rgb) / 0.9); box-shadow: 0 0 20px rgb(var(--nc-orange-rgb) / 0.38); }
+    .v256 span  { font-size: calc(var(--cell) * 0.26); }
+    .v512  { background: linear-gradient(145deg, #6a5a00, #403400); color: #ffe96b; text-shadow: 0 0 12px rgb(var(--nc-yellow-rgb) / 0.9); box-shadow: 0 0 22px rgb(var(--nc-yellow-rgb) / 0.42); }
+    .v512 span  { font-size: calc(var(--cell) * 0.26); }
+    .v1024 { background: linear-gradient(145deg, #756400, #4d3f00); color: #fff0a0; text-shadow: 0 0 14px rgb(var(--nc-yellow-rgb) / 1); box-shadow: 0 0 26px rgb(var(--nc-yellow-rgb) / 0.55); }
+    .v1024 span { font-size: calc(var(--cell) * 0.225); }
+    .v2048 {
+      background: linear-gradient(145deg, #ffd93d, #ff9f1c 55%, #ff6a00);
+      box-shadow: 0 0 30px rgba(255, 200, 0, 0.8), inset 0 0 18px rgba(255, 255, 200, 0.35);
+      animation: g2048-gold 2.4s ease-in-out infinite;
+    }
+    .v2048 span {
+      font-size: calc(var(--cell) * 0.215);
+      background: linear-gradient(180deg, #2b1300, #7a3600);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      filter: drop-shadow(0 1px 0 rgba(24,32,52,0.35));
+    }
+    .vsuper {
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      background-size: 300% 300%;
+      box-shadow: var(--ui-shadow);
+      animation: g2048-rainbow 3s linear infinite;
+    }
+    .vsuper span {
+      font-size: calc(var(--cell) * 0.18);
+      background: linear-gradient(180deg, #12061c, #3d0a28);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      filter: drop-shadow(0 1px 0 rgba(24,32,52,0.4));
+    }
+    @keyframes g2048-gold {
+      0%, 100% { box-shadow: 0 0 24px rgba(255, 200, 0, 0.7), inset 0 0 18px rgba(255, 255, 200, 0.3); }
+      50% { box-shadow: 0 0 40px rgba(255, 220, 0, 1), inset 0 0 26px rgba(255, 255, 220, 0.5); }
+    }
+    @keyframes g2048-rainbow {
+      0% { background-position: 0% 50%; }
+      100% { background-position: 300% 50%; }
+    }
+    @keyframes g2048-pop {
+      0% { transform: scale(0.2); opacity: 0.35; }
+      60% { transform: scale(1.12); opacity: 1; }
+      100% { transform: scale(1); }
+    }
+    @keyframes g2048-merge {
+      0% { transform: scale(0.86); filter: brightness(1.8); }
+      48% { transform: scale(1.18); filter: brightness(1.25); }
+      100% { transform: scale(1); filter: brightness(1); }
+    }
+    @keyframes g2048-hammer {
+      0% { transform: scale(1); filter: brightness(1.7); }
+      55% { transform: scale(1.1) rotate(8deg); }
+      100% { transform: scale(0.2) rotate(24deg); opacity: 0; }
+    }
+    .g2048-tile-inner.tile-new { animation: g2048-pop 0.18s cubic-bezier(0.2, 1.4, 0.4, 1); }
+    .g2048-tile-inner.tile-merged {
+      animation: g2048-merge 0.24s cubic-bezier(0.2, 1.4, 0.4, 1);
+      box-shadow: 0 0 26px currentColor, inset 0 0 14px rgba(24,32,52,0.25);
+    }
+    .g2048-tile-inner.tile-hammer { animation: g2048-hammer 0.24s ease-in forwards; }
+
+    /* 结算面板 */
+    .g2k-layer {
+      position: fixed; inset: 0; z-index: 70; display: flex;
+      align-items: center; justify-content: center; padding: 20px;
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+      animation: g2k-fade 0.22s ease;
+    }
+    @keyframes g2k-fade { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes g2k-pop {
+      0% { transform: translateY(14px) scale(0.82); opacity: 0; }
+      100% { transform: translateY(0) scale(1); opacity: 1; }
+    }
+    .g2k-panel {
+      position: relative; width: min(360px, 92vw); max-height: 88vh; overflow-y: auto;
+      padding: 22px 18px 18px; border-radius: 18px; text-align: center;
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      border: 1px solid rgb(var(--nc-cyan-rgb) / 0.35);
+      box-shadow: var(--ui-shadow);
+      animation: g2k-pop 0.3s cubic-bezier(0.2, 1.5, 0.4, 1);
+    }
+    .g2k-layer.win .g2k-panel {
+      border-color: rgb(var(--nc-yellow-rgb) / 0.55);
+      box-shadow: 0 0 48px rgb(var(--nc-yellow-rgb) / 0.3), inset 0 0 30px rgb(var(--nc-orange-rgb) / 0.12);
+    }
+    .g2k-layer.lose .g2k-panel {
+      border-color: rgb(var(--nc-pink-rgb) / 0.5);
+      box-shadow: 0 0 44px rgb(var(--nc-pink-rgb) / 0.28), inset 0 0 30px rgb(var(--nc-pink-rgb) / 0.08);
+    }
+    .g2k-panel h2 {
+      margin: 0 0 8px; font-family: var(--font-pixel); font-size: 17px; line-height: 1.4;
+      background: linear-gradient(90deg, var(--neon-cyan), var(--neon-purple));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .g2k-layer.win .g2k-panel h2 {
+      background: linear-gradient(90deg, #fff3a0, #ff9f1c, #ffe600);
+      -webkit-background-clip: text; background-clip: text;
+    }
+    .g2k-layer.lose .g2k-panel h2 {
+      background: linear-gradient(90deg, #ff9ecb, var(--neon-pink));
+      -webkit-background-clip: text; background-clip: text;
+    }
+    .g2k-panel p { margin: 0 0 12px; font-size: 12px; line-height: 1.75; color: var(--text-dim); }
+    .g2k-badge {
+      display: inline-block; margin-bottom: 10px; padding: 5px 12px; border-radius: 999px;
+      font-family: var(--font-pixel); font-size: 11px;
+      color: var(--neon-yellow); border: 1px solid rgb(var(--nc-yellow-rgb) / 0.6);
+      background: rgb(var(--nc-yellow-rgb) / 0.1); box-shadow: 0 0 14px rgb(var(--nc-yellow-rgb) / 0.32);
+    }
+    .g2k-res-stats { display: flex; gap: 8px; margin: 4px 0 12px; }
+    .g2k-res-stats div {
+      flex: 1; min-width: 0; padding: 9px 4px; border-radius: 10px;
+      background: rgba(24,32,52,0.04); border: 1px solid rgba(24,32,52,0.08);
+    }
+    .g2k-res-stats span { display: block; font-size: 10px; color: var(--text-dim); }
+    .g2k-res-stats b {
+      display: block; margin-top: 3px; font-family: var(--font-pixel); font-size: 14px;
+      font-weight: 400; color: var(--neon-cyan); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .g2k-res-stats div:nth-child(2) b { color: var(--neon-yellow); }
+    .g2k-res-stats div:nth-child(3) b { color: var(--neon-green); }
+    .g2k-res-goal {
+      margin: -4px 0 12px; font-family: var(--font-pixel); font-size: 11px;
+      color: var(--neon-yellow); letter-spacing: 1px; text-shadow: 0 0 8px rgb(var(--nc-yellow-rgb) / 0.5);
+    }
+    .g2k-res-btns { display: flex; flex-direction: column; gap: 8px; }
+    .g2k-res-btns .btn { width: 100%; padding: 12px 10px; font-size: 12px; }
+
+    .g2k-level-panel { width: min(392px, 92vw); text-align: left; }
+    .g2k-level-panel h2, .g2k-level-panel > p { text-align: center; }
+    .g2k-level-list { display: flex; flex-direction: column; gap: 7px; margin: 10px 0 12px; }
+    .g2k-level {
+      display: grid; grid-template-columns: 34px 1fr auto; align-items: center; gap: 2px 8px;
+      min-height: 54px; padding: 8px 10px; border-radius: 11px; cursor: pointer; text-align: left;
+      font-family: var(--font-body, sans-serif); color: var(--text-main);
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      border: 1px solid rgba(24,32,52,0.12);
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .g2k-level .lv-no { font-family: var(--font-pixel); font-size: 14px; color: var(--neon-cyan); }
+    .g2k-level .lv-body { min-width: 0; }
+    .g2k-level .lv-target { display: block; font-family: var(--font-pixel); font-size: 14px; color: var(--neon-yellow); font-weight: 400; }
+    .g2k-level .lv-meta { display: block; margin-top: 2px; font-size: 11px; color: var(--text-dim); }
+    .g2k-level .lv-state { font-size: 11px; text-align: right; color: var(--text-dim); max-width: 96px; }
+    .g2k-level.cleared { border-color: rgb(var(--nc-green-rgb) / 0.34); }
+    .g2k-level.cleared .lv-state { color: var(--neon-green); }
+    .g2k-level.locked { opacity: 0.5; cursor: not-allowed; filter: grayscale(0.6); }
+    .g2k-level:not(.locked):active { transform: scale(0.985); }
+
+    .g2048-board.hammer-on .g2048-tile { cursor: crosshair; }
+
+    @media (max-width: 480px) {
+      .g2k-brand { font-size: 19px; letter-spacing: 3px; }
+      .g2k-mode { min-width: 88px; }
+      .g2k-stat b { font-size: 12px; }
+      .g2k-stat b.small { font-size: 10px; }
+      .g2048-tile-inner span { font-size: calc(var(--cell) * 0.32); }
+      .v128 span, .v256 span, .v512 span { font-size: calc(var(--cell) * 0.25); }
+      .v1024 span { font-size: calc(var(--cell) * 0.215); }
+      .v2048 span { font-size: calc(var(--cell) * 0.205); }
+      .vsuper span { font-size: calc(var(--cell) * 0.17); }
+      .g2k-panel h2 { font-size: 15px; }
+    }
+
+    /* 2026-11-18 移动端首屏重排：模式一行、HUD 一行、道具一行，棋盘进入首屏 */
+    @media (max-width: 640px) {
+      .g2k-head .g2k-brand { font-size: 18px; letter-spacing: 3px; padding-top: 1px; }
+      .g2k-brand small { margin-top: 2px; font-size: 11px; letter-spacing: .02em; }
+      .g2k-modes { flex-wrap: nowrap; gap: 6px; margin-top: 8px; }
+      .g2k-mode {
+        flex: 1 1 0; min-width: 0; min-height: 44px; padding: 4px 2px;
+        font-size: 9.5px; border-radius: 10px; gap: 1px;
+      }
+      .g2k-mode small { font-size: 8.5px; letter-spacing: 0; }
+      .g2k-hud { grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 8px auto 0; }
+      .g2k-stat { padding: 5px 4px 6px; border-radius: 9px; }
+      .g2k-stat span { font-size: 11px; letter-spacing: .02em; }
+      .g2k-stat b { margin-top: 1px; font-size: 12.5px; }
+      .g2k-stat.g2k-modecard, .g2k-stat.g2k-goalcard { display: none; }
+      .g2k-tools { gap: 6px; margin-top: 7px; }
+      .g2k-prop { min-height: 44px; padding: 4px 4px; border-radius: 9px; font-size: 11px; }
+      .g2k-prop svg { width: 16px; height: 16px; }
+      .g2k-prop-count { top: 1px; right: 5px; font-size: 8.5px; }
+      .game-message { margin: 3px 0 0; font-size: 11.5px; line-height: 1.35; }
+      .g2048-board { width: min(380px, 94vw); margin-top: 5px; border-radius: 16px; }
+      .game-controls { margin-top: 8px; gap: 8px; }
+      .game-controls .btn { min-height: 44px; padding: 8px 10px; font-size: 12.5px; }
+      .help-text { margin-top: 8px; font-size: 12px; line-height: 1.6; }
+      .g2k-note { margin-top: 6px; padding: 6px 9px; font-size: 11px; }
+    }
+
+    /* 浅色主题下的空格子：从灰块改成干净的凹槽 */
+    html[data-theme="light"] .g2048-gcell,
+    html:not([data-theme="dark"]) .g2048-gcell {
+      background: linear-gradient(150deg, #eef2f9, #e2e8f3);
+      box-shadow: inset 0 2px 5px rgba(24, 32, 52, .09), inset 0 -1px 0 rgba(255, 255, 255, .95);
+    }
+    html.dark .g2048-gcell {
+      background: linear-gradient(145deg, rgba(255, 255, 255, .05), rgba(0, 0, 0, .22));
+      box-shadow: inset 0 3px 8px rgba(0, 0, 0, .5);
+    }
+    /* 2026-11-18 手机端：副标题与棋盘上方提示重复，去掉顶上一行 */
+    @media (max-width: 640px) {
+      .g2k-brand small { display: none; }
+      .g2048-board { margin-top: 4px; }
+    }
+    @media (min-width: 641px) {
+      .g2048-board { width: min(440px, calc(100vw - 240px)); }
+    }
+    /* 1280 桌面：HUD 左栏 + 棋盘右栏，整块棋盘不再纵向超出首屏 */
+    @media (min-width: 1100px) {
+      main#game-root:has(.g2048-board) {
+        width: min(980px, calc(100% - 40px)) !important;
+        display: grid !important;
+        grid-template-columns: minmax(300px, 340px) minmax(0, 1fr);
+        grid-template-areas:
+          "head board"
+          "hud board"
+          "tools board"
+          "controls board"
+          "help board"
+          "msg board";
+        column-gap: 26px;
+        align-items: start !important;
+      }
+      .g2k-head { grid-area: head; width: 100%; }
+      .g2k-hud { grid-area: hud; width: 100%; margin-top: 6px; }
+      .g2k-tools { grid-area: tools; width: 100%; }
+      .game-controls { grid-area: controls; width: 100%; justify-content: stretch; }
+      .help-text { grid-area: help; width: 100%; }
+      .game-message { grid-area: msg; }
+      .g2048-board {
+        grid-area: board;
+        width: min(560px, 64vh) !important;
+        margin: 0 auto !important;
+        align-self: center;
+      }
+      .g2k-layer { grid-area: 1 / 1 / -1 / -1; }
+      .g2k-brand { text-align: left; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .g2k-brand, .g2048-board.danger, .g2048-gcell.blocked, .v2048, .vsuper, .g2k-stat.danger { animation: none !important; }
+    }
+    /* 浅色主题：棋盘不再是一片白，空槽改成有厚度的瓷白凹槽 */
+    html[data-theme="light"] .g2048-board,
+    html:not([data-theme="dark"]) .g2048-board {
+      background:
+        radial-gradient(circle at 18% 0%, rgba(59,130,246,.11), transparent 55%),
+        radial-gradient(circle at 84% 100%, rgba(236,72,153,.09), transparent 55%),
+        linear-gradient(160deg, #e8f0fa, #d5e1f0);
+      border-color: rgba(120,145,175,.55);
+      box-shadow: 0 18px 40px rgba(39,64,99,.16), inset 0 1px 0 #fff, inset 0 0 26px rgba(255,255,255,.35);
+    }
+    html[data-theme="light"] .g2048-gcell,
+    html:not([data-theme="dark"]) .g2048-gcell {
+      background: linear-gradient(150deg, #fbfcff, #e5edf7);
+      box-shadow:
+        inset 0 0 0 1px rgba(120,145,175,.22),
+        inset 0 2px 5px rgba(39,64,99,.13),
+        inset 0 -1px 0 #fff;
+    }
+    html[data-theme="light"] .g2048-grid,
+    html:not([data-theme="dark"]) .g2048-grid { background: rgba(120,145,175,.015); }
+    html[data-theme="light"] .g2048-tile-inner.v2,
+    html:not([data-theme="dark"]) .g2048-tile-inner.v2 {
+      background: linear-gradient(145deg, #55b6f0, #2368a8 62%, #174c7e);
+      color: #f2fdff;
+      box-shadow: inset 0 1px 0 rgba(220,248,255,.85), inset 0 -2px 3px rgba(6,40,70,.35), 0 5px 12px rgba(30,90,150,.22);
+    }
+    html[data-theme="light"] .g2048-tile-inner.v4,
+    html:not([data-theme="dark"]) .g2048-tile-inner.v4 {
+      background: linear-gradient(145deg, #4fd6c9, #1b8c84 62%, #12625f);
+      color: #effffc;
+      box-shadow: inset 0 1px 0 rgba(220,255,250,.85), inset 0 -2px 3px rgba(6,50,48,.35), 0 5px 12px rgba(20,120,110,.22);
+    }
+  </style>
+</head>
+<body data-game-id="g2048" data-game-title="2048" data-best-mode="max">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">2048</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">2048：滑动合并相同数字，冲击 2048 神话！ 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>目标</h3><p>滑动合并相同数字，凑出 2048 大块；每日与战役有专属目标</p></li><li><h3>操作</h3><p>方向键 / WASD，或在棋盘上滑动、鼠标拖拽；U 键使用一次撤销道具</p></li><li><h3>计分</h3><p>每次合并获得合并后数值的分数；限步耗尽或棋盘无路即结束</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../snake/">贪吃蛇</a></li><li><a href="../blocks/">四连方块</a></li><li><a href="../match3/">果冻三连</a></li><li><a href="../tank/">铁壁防线</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">2048 — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Objective</h3><p>Slide to merge matching tiles and build the 2048 tile; daily and campaign modes have their own goals</p></li><li><h3>Controls</h3><p>Arrow keys / WASD, or swipe the board and drag with a mouse; press U to use one undo booster</p></li><li><h3>Scoring</h3><p>Each merge scores the merged value; the run ends when moves run out or no move remains</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../snake/">贪吃蛇</a></li><li><a href="../blocks/">四连方块</a></li><li><a href="../match3/">果冻三连</a></li><li><a href="../tank/">铁壁防线</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261218a2"></script>
+  <script src="../../kit/game-storage.js?v=20261218a2"></script>
+  <script src="../../kit/game-input.js?v=20261218a2"></script>
+  <script src="../../kit/game-loop.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261218a2"></script>
+  <script src="g2048-i18n.js?v=20261218a2"></script>
+  <script src="../../games.js?v=20261218a2"></script>
+  <script src="../../kit/game-extras.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261218a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261218a2"></script>
+  <script src="../../kit/game-shell.js?v=20261218a2"></script>
+  <script src="g2048.js?v=20261218a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261218a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261218a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261218a2"></script>
+  <script src="../../shell/shell.js?v=20261218a2"></script>
+</body>
+</html>

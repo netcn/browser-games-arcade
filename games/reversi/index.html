@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">黑白棋 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 黑白棋：翻转棋盘攻城略地，可与电脑 AI 切磋。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/reversi/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="黑白棋 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 黑白棋：翻转棋盘攻城略地，可与电脑 AI 切磋。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/reversi/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="黑白棋 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 黑白棋：翻转棋盘攻城略地，可与电脑 AI 切磋。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261218a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261218a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "黑白棋",
+  "url": "https://game.netcn.org/games/reversi/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 黑白棋：翻转棋盘攻城略地，可与电脑 AI 切磋。 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261218a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261218a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261218a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261218a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261218a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261218a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261218a2">
+  <style>
+    /* ---------- 黑白棋 · 旗舰版 ---------- */
+    .rv-hud {
+      display: flex; align-items: center; gap: 8px;
+      width: 100%; max-width: 460px; margin: 2px 0 6px;
+    }
+    .rv-side {
+      display: flex; flex-direction: column; align-items: center; gap: 2px;
+      min-width: 58px; padding: 6px 10px; border-radius: 10px;
+      border: 1px solid rgba(24,32,52,0.18);
+      background: var(--nc-stage-2);
+      box-shadow: inset 0 0 12px rgba(0, 0, 0, 0.5);
+    }
+    .rv-side-black { border-color: rgb(var(--nc-cyan-rgb) / 0.45); box-shadow: var(--ui-shadow); }
+    .rv-side-white { border-color: rgb(var(--nc-pink-rgb) / 0.45); box-shadow: inset 0 0 12px rgba(0, 0, 0, 0.45), 0 0 10px rgb(var(--nc-pink-rgb) / 0.15); }
+    .rv-side-label { font-size: 11px; color: var(--text-dim); letter-spacing: 1px; }
+    .rv-side-count { font-family: var(--font-pixel); font-size: 20px; line-height: 1.1; }
+    .rv-side-black .rv-side-count { color: var(--neon-cyan); text-shadow: 0 0 10px rgb(var(--nc-cyan-rgb) / 0.55); }
+    .rv-side-white .rv-side-count { color: var(--text-main); text-shadow: 0 0 10px rgb(var(--nc-pink-rgb) / 0.55); }
+    .rv-mid { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+    .rv-bar {
+      height: 12px; border-radius: 999px; overflow: hidden; display: flex;
+      background: #10131f; border: 1px solid rgba(24,32,52,0.16);
+      box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.6);
+    }
+    .rv-bar-b { height: 100%; width: 50%; background: linear-gradient(90deg, rgb(var(--nc-cyan-rgb) / 0.35), var(--neon-cyan)); transition: width 0.5s cubic-bezier(0.2, 0.8, 0.2, 1); box-shadow: var(--ui-shadow); }
+    .rv-bar-w { height: 100%; width: 50%; background: linear-gradient(90deg, #fff, rgb(var(--nc-pink-rgb) / 0.55)); transition: width 0.5s cubic-bezier(0.2, 0.8, 0.2, 1); box-shadow: 0 0 10px rgb(var(--nc-pink-rgb) / 0.45); }
+    .rv-turn { text-align: center; font-size: 11px; letter-spacing: 0.5px; color: var(--text-dim); min-height: 14px; }
+    .rv-turn.black { color: var(--neon-cyan); }
+    .rv-turn.white, .rv-turn.ai { color: var(--neon-pink); }
+    .rv-turn.paused { color: var(--neon-yellow); }
+    .rv-meta {
+      display: flex; flex-wrap: wrap; gap: 6px 14px; justify-content: center;
+      width: 100%; max-width: 460px; margin-bottom: 4px;
+      font-size: 11px; color: var(--text-dim); letter-spacing: 0.5px;
+    }
+    .rv-meta-item { white-space: nowrap; }
+    #rv-streak { color: var(--neon-yellow); }
+    #rv-best { color: var(--neon-cyan); }
+    .rv-diff-label { color: var(--text-dim); }
+
+    .game-message.rv-msg, #msg { min-height: 18px; }
+
+    .rv-board-wrap {
+      position: relative; width: 100%; display: flex; justify-content: center;
+      padding: 2px 0 6px;
+    }
+    .rv-board {
+      --cell: min(58px, calc((100vw - 22px) / 8));
+      display: grid;
+      grid-template-columns: repeat(8, var(--cell));
+      padding: 5px; gap: 1px;
+      background: #061a15;
+      border: 2px solid rgba(0, 240, 255, .38);
+      border-radius: 12px;
+      box-shadow: 0 8px 18px rgba(0,0,0,.20), inset 0 0 0 1px rgba(255,215,130,.12), inset 0 0 22px rgba(0,0,0,.55);
+      outline: 1px solid rgba(255,215,130,.18); outline-offset: 4px;
+      width: fit-content; margin: 0 auto;
+      user-select: none; touch-action: manipulation;
+      transition: box-shadow 0.4s ease, border-color 0.4s ease;
+    }
+    .rv-cell {
+      width: var(--cell); height: var(--cell);
+      position: relative; display: flex; align-items: center; justify-content: center;
+      background: #0d3a2e;
+      border-radius: 2px;
+      box-shadow: inset 0 0 0 1px rgba(130,255,220,.07), inset 0 1px 0 rgba(255,255,255,.04), inset 0 -1px 0 rgba(0,0,0,.32);
+      cursor: default;
+    }
+    .rv-cell.alt { background: #104637; }
+    .rv-cell.rv-legal { cursor: pointer; }
+    .rv-cell.rv-legal:hover { box-shadow: inset 0 0 0 1px rgba(0,240,255,.55), 0 0 12px rgba(0,240,255,.28); }
+    .rv-cell.rv-cursor::after {
+      content: ''; position: absolute; inset: 2px; border: 2px dashed rgb(var(--nc-yellow-rgb) / 0.85);
+      border-radius: 4px; pointer-events: none; z-index: 3;
+    }
+    .rv-cell.rv-hint-best {
+      box-shadow: inset 0 0 0 2px var(--neon-yellow), 0 0 14px rgb(var(--nc-yellow-rgb) / 0.55);
+      animation: rvHintPulse 1.1s ease-in-out infinite;
+    }
+    @keyframes rvHintPulse {
+      0%, 100% { box-shadow: inset 0 0 0 2px rgb(var(--nc-yellow-rgb) / 0.9), 0 0 10px rgb(var(--nc-yellow-rgb) / 0.35); }
+      50% { box-shadow: inset 0 0 0 2px #fff7a8, 0 0 20px rgb(var(--nc-yellow-rgb) / 0.8); }
+    }
+    .rv-disc {
+      position: absolute; inset: 9%; border-radius: 50%;
+      animation: rvPlace 0.28s cubic-bezier(0.2, 1.4, 0.4, 1) both;
+      transform-style: preserve-3d; will-change: transform;
+    }
+    .rv-disc::before {
+      content: ''; position: absolute; left: 17%; top: 11%; width: 34%; height: 23%;
+      border-radius: 50%; background: rgba(24,32,52,0.34);
+      filter: blur(1px); transform: rotate(-18deg);
+    }
+    .rv-disc.black {
+      background: radial-gradient(circle at 34% 28%, #43557a 0%, #161d2e 38%, #05060b 100%);
+      border: 1px solid rgb(var(--nc-cyan-rgb) / 0.28);
+      box-shadow: var(--ui-shadow);
+    }
+    .rv-disc.white {
+      background: radial-gradient(circle at 34% 28%, #ffffff 0%, #eef2ff 42%, #b8c6df 100%);
+      border: 1px solid rgba(24,32,52,0.7);
+      box-shadow: 0 3px 5px rgba(0, 0, 0, 0.55), inset 0 -3px 6px rgba(120, 140, 180, 0.55),
+        inset 0 2px 5px #ffffff, 0 0 11px rgb(var(--nc-pink-rgb) / 0.38);
+    }
+    @keyframes rvPlace {
+      0% { transform: scale(0.35); opacity: 0.4; }
+      65% { transform: scale(1.14); opacity: 1; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    .rv-disc.rv-flip {
+      animation: rvFlip 0.46s cubic-bezier(0.3, 0.9, 0.3, 1.15) both;
+      animation-delay: var(--delay, 0ms);
+    }
+    .rv-disc.rv-flip.rv-pop { animation: rvFlipPop 0.5s cubic-bezier(0.3, 0.9, 0.3, 1.15) both, rvPlace 0.3s cubic-bezier(0.2, 1.4, 0.4, 1) both; }
+    @keyframes rvFlip {
+      0% { transform: perspective(360px) rotateY(0deg) scale(0.86); }
+      50% { transform: perspective(360px) rotateY(90deg) scale(0.96); }
+      100% { transform: perspective(360px) rotateY(180deg) scale(1); }
+    }
+    @keyframes rvFlipPop {
+      0% { transform: perspective(360px) rotateY(0deg) scale(0.5); }
+      65% { transform: perspective(360px) rotateY(100deg) scale(1.16); }
+      100% { transform: perspective(360px) rotateY(180deg) scale(1); }
+    }
+    .rv-legal-dot {
+      width: 26%; height: 26%; border-radius: 50%;
+      background: var(--neon-cyan);
+      box-shadow: var(--ui-shadow);
+      animation: rvBreathe 1.7s ease-in-out infinite;
+    }
+    .rv-hint-best .rv-legal-dot { background: var(--neon-yellow); box-shadow: 0 0 12px rgb(var(--nc-yellow-rgb) / 0.9); animation-duration: 0.9s; }
+    @keyframes rvBreathe {
+      0%, 100% { transform: scale(0.82); opacity: 0.65; }
+      50% { transform: scale(1.12); opacity: 1; }
+    }
+    .rv-last-ring {
+      position: absolute; inset: 5%; border-radius: 50%;
+      border: 2px solid rgb(var(--nc-yellow-rgb) / 0.95);
+      box-shadow: 0 0 9px rgb(var(--nc-yellow-rgb) / 0.65);
+      animation: rvLastPulse 1s ease-in-out infinite; pointer-events: none;
+    }
+    @keyframes rvLastPulse {
+      0%, 100% { opacity: 0.55; transform: scale(0.94); }
+      50% { opacity: 1; transform: scale(1); }
+    }
+    .rv-hint-badge {
+      position: absolute; right: 1px; top: 0; z-index: 4;
+      font-family: var(--font-pixel); font-size: 9.5px; line-height: 1.4;
+      padding: 1px 3px; border-radius: 4px;
+      color: #06120a; background: var(--neon-yellow);
+      box-shadow: 0 0 10px rgb(var(--nc-yellow-rgb) / 0.8);
+      animation: rvBadgeBob 1.1s ease-in-out infinite;
+    }
+    @keyframes rvBadgeBob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2px); } }
+
+    .rv-board.thinking { animation: rvThink 1.2s ease-in-out infinite; }
+    @keyframes rvThink {
+      50% { box-shadow: 0 0 32px rgb(var(--nc-pink-rgb) / 0.42), inset 0 0 26px rgba(0, 0, 0, 0.55); border-color: rgb(var(--nc-pink-rgb) / 0.6); }
+    }
+    .rv-board.finished { border-color: rgb(var(--nc-yellow-rgb) / 0.55); box-shadow: 0 0 28px rgb(var(--nc-yellow-rgb) / 0.28), inset 0 0 26px rgba(0, 0, 0, 0.55); }
+    .rv-board.paused { filter: saturate(0.5) brightness(0.8); }
+
+    .rv-pause-mask {
+      position: absolute; inset: 0; z-index: 6; display: flex; align-items: center; justify-content: center;
+      background: var(--nc-stage-2); backdrop-filter: blur(3px);
+      border-radius: 12px;
+    }
+    .rv-pause-mask.hidden { display: none; }
+    .rv-pause-card { text-align: center; padding: 14px 20px; border: 1px solid rgb(var(--nc-yellow-rgb) / 0.45); border-radius: 12px; background: var(--nc-stage-2); box-shadow: 0 0 22px rgb(var(--nc-yellow-rgb) / 0.2); }
+    .rv-pause-title { font-family: var(--font-pixel); font-size: 14px; color: var(--neon-yellow); margin-bottom: 6px; }
+    .rv-pause-sub { font-size: 11px; color: var(--text-dim); }
+
+    .rv-action-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; width: 100%; max-width: 460px; margin-top: 6px; }
+    .rv-act { position: relative; min-width: 44px; min-height: 48px; padding: 4px 3px; font-size: 11px; white-space: nowrap; }
+    .rv-act:disabled { opacity: 0.42; cursor: not-allowed; }
+    .rv-key {
+      position: absolute; top: 3px; right: 4px; font-size: 7px; line-height: 1;
+      padding: 1px 2px; border: 1px solid rgba(24,32,52,0.4);
+      border-radius: 3px; opacity: 0.7; pointer-events: none;
+    }
+    .rv-act.rv-cooling { overflow: hidden; }
+    .rv-act.rv-cooling::after {
+      content: ''; position: absolute; inset: 0; pointer-events: none; border-radius: inherit;
+      background: conic-gradient(rgb(var(--nc-cyan-rgb) / 0.28) var(--cd, 100%), transparent 0);
+    }
+    #mode-controls, #diff-controls { display: grid; width: 100%; max-width: 460px; gap: 8px; margin-top: 8px; }
+    #mode-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    #diff-controls { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .mode-btn { min-width: 44px; min-height: 44px; font-size: 11px; padding: 4px 6px; }
+    .mode-btn.active {
+      background: var(--neon-cyan); color: #04121a; text-shadow: none;
+      box-shadow: var(--ui-shadow);
+    }
+    .mode-btn.pink.active { background: var(--neon-pink); color: #1a0410; box-shadow: 0 0 16px rgb(var(--nc-pink-rgb) / 0.6); }
+    .mode-btn:disabled { opacity: .42; cursor: default; box-shadow: none; }
+    .rv-help { font-size: 11px; max-width: 460px; text-align: center; margin-top: 8px; }
+
+    .rv-overlay {
+      position: fixed; inset: 0; z-index: 60; display: flex; align-items: center; justify-content: center;
+      background: var(--nc-stage-2); backdrop-filter: blur(4px); padding: 16px;
+    }
+    .rv-overlay.hidden { display: none; }
+    .rv-ov-card {
+      width: min(360px, 92vw); max-height: 92vh; overflow: auto;
+      padding: 22px 20px; text-align: center;
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      border: 1px solid rgb(var(--nc-yellow-rgb) / 0.4); border-radius: 18px;
+      box-shadow: 0 0 40px rgb(var(--nc-yellow-rgb) / 0.2), inset 0 0 22px rgba(0, 0, 0, 0.6);
+      animation: rvCard 0.5s cubic-bezier(0.2, 1.4, 0.4, 1) both;
+    }
+    @keyframes rvCard { from { opacity: 0; transform: translateY(18px) scale(0.9); } to { opacity: 1; transform: none; } }
+    .rv-ov-title { font-family: var(--font-pixel); font-size: 16px; margin-bottom: 8px; color: var(--neon-yellow); text-shadow: 0 0 12px rgb(var(--nc-yellow-rgb) / 0.6); }
+    .rv-ov-title.win { color: var(--neon-yellow); }
+    .rv-ov-title.lose { color: var(--neon-pink); text-shadow: 0 0 12px rgb(var(--nc-pink-rgb) / 0.6); }
+    .rv-ov-title.draw { color: var(--neon-cyan); text-shadow: 0 0 12px rgb(var(--nc-cyan-rgb) / 0.6); }
+    .rv-ov-sub { font-size: 11px; color: var(--text-dim); line-height: 1.5; }
+    .rv-ov-score { display: flex; align-items: center; justify-content: center; gap: 16px; margin: 14px 0 6px; }
+    .rv-ov-side { font-size: 11px; color: var(--text-dim); }
+    .rv-ov-side b { display: block; font-family: var(--font-pixel); font-size: 24px; margin-top: 6px; }
+    .rv-ov-side.black b { color: var(--neon-cyan); text-shadow: 0 0 10px rgb(var(--nc-cyan-rgb) / 0.5); }
+    .rv-ov-side.white b { color: var(--text-main); text-shadow: 0 0 10px rgb(var(--nc-pink-rgb) / 0.55); }
+    .rv-ov-vs { font-family: var(--font-pixel); color: var(--text-dim); }
+    .rv-ov-rows { margin: 10px 0 4px; display: flex; flex-direction: column; gap: 6px; }
+    .rv-ov-row { display: flex; justify-content: space-between; align-items: center; font-size: 11px; color: var(--text-dim); border-bottom: 1px dashed rgba(24,32,52,0.12); padding: 4px 2px; }
+    .rv-ov-row b { font-family: var(--font-pixel); font-size: 13px; color: var(--neon-yellow); }
+    .rv-ov-btns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 12px; }
+    .rv-ov-btn { min-width: 44px; min-height: 44px; font-size: 11px; padding: 4px 6px; }
+
+    @media (max-width: 380px) {
+      .rv-hud { gap: 5px; }
+      .rv-side { min-width: 48px; padding: 5px 6px; }
+      .rv-side-count { font-size: 17px; }
+      .rv-act { font-size: 10px; }
+      .mode-btn { font-size: 10px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .rv-disc, .rv-legal-dot, .rv-last-ring, .rv-hint-badge, .rv-board.thinking,
+      .rv-cell.rv-hint-best, .rv-ov-card { animation: none !important; }
+    }
+  
+    /* 触屏点击兜底：消除双击缩放延迟，保留滚动；不加 !important 以免破坏滑动类游戏 */
+    button, [role="button"], .card, .cell, .tile, .piece { touch-action: manipulation; }
+
+    /* 2026-11-18 手机端：HUD 压薄 + 棋盘缩到 42px 格，模式/难度全进首屏 */
+    @media (max-width: 640px) {
+      .rv-hud { gap: 6px; padding: 6px; }
+      .rv-side { min-height: 52px; padding: 4px 8px; }
+      .rv-side-label { font-size: 10px; }
+      .rv-side-count { font-size: 17px; }
+      .rv-bar { height: 8px; }
+      .rv-turn { font-size: 10.5px; min-height: 14px; }
+      .rv-meta { font-size: 10.5px; margin-top: 2px; gap: 8px; }
+      .rv-board { --cell: min(42px, calc((100vw - 40px) / 8)); border-radius: 10px; }
+      .rv-board-wrap { padding: 1px 0 4px; }
+      .rv-action-row { gap: 5px; margin-top: 4px; }
+      .rv-act { min-height: 44px; font-size: 10.5px; }
+      #mode-controls, #diff-controls { gap: 5px; margin-top: 5px; }
+      .mode-btn { min-height: 44px; font-size: 10.5px; padding: 3px 4px; }
+      .rv-help { font-size: 10.5px; line-height: 1.55; margin-top: 4px; display: none; }
+    }
+    @media (min-width: 641px) {
+      .rv-board { --cell: min(68px, calc((100vw - 200px) / 8)); }
+      .rv-action-row, #mode-controls, #diff-controls, .rv-help { max-width: 600px; }
+    }
+    /* 1280 桌面：计分/操作左栏 + 棋盘右栏 */
+    @media (min-width: 1100px) {
+      main#game-root:has(.rv-board-wrap) {
+        width: min(980px, calc(100% - 40px)) !important;
+        display: grid !important;
+        grid-template-columns: minmax(280px, 320px) minmax(0, 1fr);
+        grid-template-areas:
+          "hud board"
+          "meta board"
+          "msg board"
+          "actions board"
+          "modes board"
+          "diff board"
+          "help board";
+        column-gap: 26px;
+        align-items: start;
+      }
+      .rv-hud { grid-area: hud; width: 100%; margin: 0; }
+      .rv-meta { grid-area: meta; width: 100%; }
+      #msg { grid-area: msg; width: 100%; }
+      .rv-action-row { grid-area: actions; width: 100%; max-width: 100%; margin-top: 10px; }
+      #mode-controls { grid-area: modes; width: 100%; max-width: 100%; margin-top: 8px; }
+      #diff-controls { grid-area: diff; width: 100%; max-width: 100%; margin-top: 8px; }
+      .rv-help { grid-area: help; width: 100%; max-width: 100%; }
+      .rv-board-wrap { grid-area: board; align-self: center; padding: 0; }
+      .rv-board { --cell: 64px; }
+      .rv-overlay { grid-area: 1 / 1 / -1 / -1; }
+    }
+</style>
+</head>
+<body data-game-id="reversi" data-game-title="黑白棋" data-best-mode="max">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">黑白棋</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">黑白棋：翻转棋盘攻城略地，可与电脑 AI 切磋。 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>目标</h3><p>终局子多者胜；落子必须夹住并翻转对方棋子</p></li><li><h3>操作</h3><p>点击高亮格落子；无棋可走自动跳过</p></li><li><h3>模式</h3><p>可双人对弈，或与 AI 人机对战</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../chess/">国际象棋</a></li><li><a href="../checkers/">跳棋</a></li><li><a href="../gomoku/">五子棋</a></li><li><a href="../fourline/">四子棋</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">Reversi — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Objective</h3><p>Most discs on the board at the end wins; a move must outflank and flip the opponent&#x27;s discs</p></li><li><h3>Controls</h3><p>Tap a highlighted square to place a disc; no legal moves means the turn is skipped automatically</p></li><li><h3>Modes</h3><p>Play two-player locally, or battle the AI</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../chess/">国际象棋</a></li><li><a href="../checkers/">跳棋</a></li><li><a href="../gomoku/">五子棋</a></li><li><a href="../fourline/">四子棋</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261218a2"></script>
+  <script src="../../kit/game-storage.js?v=20261218a2"></script>
+  <script src="../../kit/game-input.js?v=20261218a2"></script>
+  <script src="../../kit/game-loop.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261218a2"></script>
+  <script src="reversi-i18n.js?v=20261218a2"></script>
+  <script src="../../games.js?v=20261218a2"></script>
+  <script src="../../kit/game-extras.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261218a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261218a2"></script>
+  <script src="../../kit/game-shell.js?v=20261218a2"></script>
+  <script src="reversi.js?v=20261218a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261218a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261218a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261218a2"></script>
+  <script src="../../shell/shell.js?v=20261218a2"></script>
+</body>
+</html>

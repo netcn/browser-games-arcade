@@ -1,0 +1,30 @@
+{
+  "engine": "netcn-arcade",
+  "engineVersion": "20261214a",
+  "shell": {
+    "brand": "游戏厅",
+    "tagline": "44 款游戏",
+    "lang": "zh-CN",
+    "theme": "dark",
+    "domain": "https://game.netcn.org"
+  },
+  "nav": {
+    "source": "shell",
+    "note": "本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可",
+    "sites": [
+      { "to": "nav", "label": "导航", "url": "https://netcn.org/" },
+      { "to": "ask", "label": "科学问答", "url": "https://ask.netcn.org/" },
+      { "to": "quiz", "label": "头脑体操", "url": "https://quiz.netcn.org/" },
+      { "to": "soft", "label": "软件库", "url": "https://soft.netcn.org/" },
+      { "to": "tools", "label": "工具箱", "url": "https://tools.netcn.org/" },
+      { "to": "res", "label": "素材库", "url": "https://res.netcn.org/" },
+      { "to": "sky", "label": "火烧云", "url": "https://sky.netcn.org/" },
+      { "to": "game", "label": "玩游戏", "url": "https://game.netcn.org/" }
+    ],
+    "searchPlaceholder": "搜游戏（回车回大厅）",
+    "footLegal": "https://netcn.org/disclaimer/",
+    "footNote": "内容 CC BY 4.0 · 代码 MIT · netcn.org",
+    "footSite": "44 款游戏"
+  },
+  "assets": { "fonts": ["press-start-2p.woff2", "fusion-pixel-site.woff2"] }
+}

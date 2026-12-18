@@ -1,0 +1,108 @@
+/* Menu vignette: a small, self-contained gameplay poster for menu-only screens. */
+.nc-mv {
+  position: relative;
+  display: block;
+  width: min(360px, 100%);
+  aspect-ratio: 400 / 150;
+  flex: 0 0 auto;
+  margin: 0 auto 8px;
+  border-radius: 13px;
+  overflow: hidden;
+  border: 1px solid rgb(var(--nc-cyan-rgb) / .24);
+  background: var(--nc-stage-2);
+  box-shadow: 0 10px 24px rgba(18, 28, 46, .16), inset 0 1px 0 rgba(255, 255, 255, .06);
+  isolation: isolate;
+}
+.nc-mv svg { display: block; width: 100%; height: 100%; }
+.nc-mv::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  box-shadow: inset 0 0 24px rgba(4, 8, 16, .28), inset 0 0 0 1px rgba(255, 255, 255, .05);
+  background: linear-gradient(180deg, rgba(255, 255, 255, .05), transparent 40%, rgba(4, 8, 16, .1));
+}
+@media (max-width: 380px) {
+  .nc-mv { border-radius: 10px; margin-bottom: 6px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nc-mv { box-shadow: none; }
+}
+
+/* 空占位兜底：脚本未执行时不再露出灰白空框 */
+.nc-mv:empty { display: none; }
+
+/* 由 game-shell.js 注入的菜单封面卡：图标 + 标题 + 一句玩法简介 */
+.nc-mv.nc-mv-poster {
+  display: flex;
+  align-items: center;
+  padding: clamp(10px, 3.2vw, 15px) clamp(12px, 3.6vw, 18px);
+  box-sizing: border-box;
+  color: #fff;
+  background: linear-gradient(135deg, #4f35c9 0%, #7c5cff 52%, #22c1e8 135%);
+}
+.nc-mv-poster[data-tone="teal"] { background: linear-gradient(135deg, #0b5f58 0%, #0e9f92 55%, #0ea5e9 135%); }
+.nc-mv-poster[data-tone="blue"] { background: linear-gradient(135deg, #173f9e 0%, #2563eb 55%, #38bdf8 135%); }
+.nc-mv-poster[data-tone="rose"] { background: linear-gradient(135deg, #9f1239 0%, #e11d48 55%, #fb923c 135%); }
+.nc-mv-poster[data-tone="amber"] { background: linear-gradient(135deg, #7c3a0b 0%, #d97706 55%, #facc15 138%); }
+.nc-mv-poster[data-tone="plum"] { background: linear-gradient(135deg, #581c87 0%, #9333ea 55%, #ec4899 135%); }
+.nc-mv-poster[data-tone="green"] { background: linear-gradient(135deg, #14532d 0%, #16a34a 55%, #84cc16 135%); }
+.nc-mv-poster::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 86% 18%, rgba(255, 255, 255, .22), transparent 34%),
+    repeating-linear-gradient(115deg, rgba(255, 255, 255, .05) 0 1px, transparent 1px 14px);
+}
+.nc-mv-poster .nc-mv-card {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: clamp(9px, 2.8vw, 13px);
+  width: 100%;
+  min-width: 0;
+}
+.nc-mv-poster .nc-mv-ic {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: clamp(40px, 12.5vw, 52px);
+  height: clamp(40px, 12.5vw, 52px);
+  border-radius: 15px;
+  background: rgba(255, 255, 255, .18);
+  border: 1px solid rgba(255, 255, 255, .26);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .25);
+  font-size: clamp(22px, 6.4vw, 28px);
+  line-height: 1;
+}
+.nc-mv-poster .nc-mv-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+.nc-mv-poster .nc-mv-title {
+  font-size: clamp(15px, 4.2vw, 18px);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: .01em;
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, .22);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.nc-mv-poster .nc-mv-desc {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: clamp(11px, 3vw, 12.5px);
+  line-height: 1.45;
+  color: rgba(255, 255, 255, .9);
+  text-shadow: 0 1px 1px rgba(0, 0, 0, .16);
+}

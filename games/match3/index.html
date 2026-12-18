@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">果冻三连 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 果冻三连：交换相邻图案凑出三连，连锁消除一次比一次高分。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/match3/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="果冻三连 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 果冻三连：交换相邻图案凑出三连，连锁消除一次比一次高分。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/match3/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="果冻三连 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 果冻三连：交换相邻图案凑出三连，连锁消除一次比一次高分。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261218a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261218a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "果冻三连",
+  "url": "https://game.netcn.org/games/match3/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 果冻三连：交换相邻图案凑出三连，连锁消除一次比一次高分。 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261218a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261218a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261218a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261218a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261218a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261218a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261218a2">
+  <style>
+    .m3-stage { width: 100%; display: flex; flex-direction: column; align-items: center; }
+    .m3-board-wrap { position: relative; width: 100%; max-width: 540px; margin: 0 auto; }
+    .m3-canvas { display: block; width: 100%; height: auto; background: var(--nc-stage-2); border: 1px solid rgb(var(--nc-cyan-rgb) / 0.35); border-radius: 14px; box-shadow: var(--ui-shadow); touch-action: none; }
+    .m3-progress { width: min(540px, 100%); height: 6px; margin: 10px auto 2px; border-radius: 99px; overflow: hidden; background: rgba(24,32,52,0.07); border: 1px solid rgb(var(--nc-cyan-rgb) / 0.18); }
+    .m3-progress i { display: block; width: 0; height: 100%; background: linear-gradient(90deg, var(--neon-cyan), var(--neon-yellow)); box-shadow: var(--ui-shadow); transition: width 0.25s ease; }
+    .m3-hud { width: 100%; max-width: 540px; justify-content: center; flex-wrap: wrap; gap: 14px; margin: 10px 0; }
+    .m3-overlay { backdrop-filter: blur(4px); padding: 12px; box-sizing: border-box; }
+    .m3-card { width: min(92vw, 400px); max-width: calc(100vw - 24px); max-height: calc(100vh - 24px); overflow-y: auto; box-sizing: border-box; padding: 22px 20px; border-radius: 14px; border: 1px solid rgb(var(--nc-cyan-rgb) / 0.35); background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2)); box-shadow: var(--ui-shadow); }
+    .m3-kicker { margin-bottom: 8px; font-family: var(--font-pixel); font-size: 10px; letter-spacing: 3px; text-align: center; color: var(--neon-pink); text-shadow: 0 0 8px rgb(var(--nc-pink-rgb) / 0.6); }
+    .m3-title { margin: 0 0 8px; font-family: var(--font-pixel); font-size: 15px; line-height: 1.5; text-align: center; color: var(--neon-cyan); text-shadow: 0 0 12px rgb(var(--nc-cyan-rgb) / 0.55); }
+    .m3-title.win { color: var(--neon-green); text-shadow: 0 0 14px rgb(var(--nc-green-rgb) / 0.55); }
+    .m3-sub { margin: 0 0 12px; font-size: 12px; line-height: 1.8; text-align: center; color: var(--text-dim); }
+    .m3-diff-list { display: grid; gap: 10px; margin-top: 14px; }
+    .m3-diff-btn { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; width: 100%; padding: 12px 14px; text-align: left; border-radius: 10px; }
+    .m3-diff-btn span { font-family: var(--font-pixel); font-size: 12px; }
+    .m3-diff-btn small { font-family: inherit; font-size: 11px; letter-spacing: 0; color: var(--text-dim); }
+    .m3-diff-btn:hover small { color: #0a0a12; }
+    .m3-best-line { margin-top: 14px; font-family: var(--font-pixel); font-size: 10px; letter-spacing: 1px; text-align: center; color: var(--neon-yellow); text-shadow: 0 0 8px rgb(var(--nc-yellow-rgb) / 0.5); }
+    /* 每日关入口 */
+    .m3-daily { display: flex; align-items: center; gap: 10px; width: 100%; box-sizing: border-box; margin: 12px 0 4px; padding: 10px 12px; border-radius: 12px; border: 1px solid rgb(var(--nc-yellow-rgb) / 0.45); background: linear-gradient(135deg, rgb(var(--nc-yellow-rgb) / 0.11), rgb(var(--nc-pink-rgb) / 0.08)); box-shadow: 0 0 18px rgb(var(--nc-yellow-rgb) / 0.12), inset 0 0 18px rgba(0, 0, 0, 0.25); transition: transform 0.18s ease, box-shadow 0.22s ease; }
+    .m3-daily:hover { transform: translateY(-2px); box-shadow: 0 0 28px rgb(var(--nc-yellow-rgb) / 0.28), inset 0 0 18px rgba(0, 0, 0, 0.25); }
+    .m3-daily-art { position: relative; flex: 0 0 36px; width: 36px; height: 36px; border-radius: 50%; background: radial-gradient(circle, #fffbd0 0 16%, #ffe600 17% 34%, rgb(var(--nc-yellow-rgb) / 0.18) 35% 56%, transparent 57%); box-shadow: 0 0 16px rgb(var(--nc-yellow-rgb) / 0.55); animation: m3dailyPulse 2.4s ease-in-out infinite; }
+    .m3-daily-art::before { content: ''; position: absolute; inset: -4px; border-radius: 50%; border: 1px dashed rgb(var(--nc-yellow-rgb) / 0.55); animation: m3spin 10s linear infinite; }
+    .m3-daily-txt { min-width: 0; flex: 1 1 auto; text-align: left; }
+    .m3-daily-k { font-family: var(--font-pixel); font-size: 9.5px; letter-spacing: 1px; color: var(--neon-yellow); white-space: nowrap; }
+    .m3-daily-k b { color: var(--neon-cyan); font-weight: 400; }
+    .m3-daily-name { margin-top: 1px; font-family: var(--font-pixel); font-size: 12px; color: var(--neon-cyan); text-shadow: 0 0 10px rgb(var(--nc-cyan-rgb) / 0.45); }
+    .m3-daily-meta { margin-top: 2px; font-size: 11px; line-height: 1.45; color: var(--text-dim); overflow: hidden; }
+    .m3-daily-meta span { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .m3-daily-btn { flex: 0 0 auto; min-height: 44px; min-width: 64px; padding: 6px 12px; }
+    .m3-stars { display: inline-flex; align-items: center; justify-content: center; gap: 2px; line-height: 1; }
+    .m3-star { display: inline-block; width: 11px; height: 11px; background: rgba(24,32,52,0.16); clip-path: polygon(50% 0, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%); transition: background 0.2s ease; }
+    .m3-star.on { background: var(--neon-yellow); filter: drop-shadow(0 0 4px rgb(var(--nc-yellow-rgb) / 0.85)); animation: m3starIn 0.5s cubic-bezier(0.2, 1.6, 0.4, 1) both; }
+    .m3-stars-total { margin-top: 8px; font-family: var(--font-pixel); font-size: 10px; letter-spacing: 1px; text-align: center; color: var(--neon-yellow); text-shadow: 0 0 8px rgb(var(--nc-yellow-rgb) / 0.4); }
+    .m3-rv-stars { display: flex; justify-content: center; margin: 8px 0 2px; }
+    .m3-rv-stars .m3-star { width: 30px; height: 30px; }
+    .m3-rv-stars .m3-star.on { filter: drop-shadow(0 0 10px rgb(var(--nc-yellow-rgb) / 0.9)); }
+    @keyframes m3starIn { 0% { transform: scale(0.4) rotate(-30deg); opacity: 0.2; } 100% { transform: scale(1) rotate(0deg); opacity: 1; } }
+    @keyframes m3spin { to { transform: rotate(360deg); } }
+    @keyframes m3dailyPulse { 0%, 100% { box-shadow: 0 0 12px rgb(var(--nc-yellow-rgb) / 0.4); } 50% { box-shadow: 0 0 22px rgb(var(--nc-yellow-rgb) / 0.75); } }
+    .m3-result-grid { display: grid; grid-template-columns: 1fr auto; gap: 8px 16px; max-width: 270px; margin: 14px auto 0; font-size: 12px; text-align: left; color: var(--text-dim); }
+    .m3-result-grid b { font-family: var(--font-pixel); font-size: 11px; text-align: right; color: var(--neon-cyan); text-shadow: 0 0 8px rgb(var(--nc-cyan-rgb) / 0.5); }
+    .m3-new { margin-top: 12px; font-family: var(--font-pixel); font-size: 11px; text-align: center; color: var(--neon-yellow); text-shadow: 0 0 12px rgb(var(--nc-yellow-rgb) / 0.7); animation: m3pop 0.5s ease 2; }
+    @keyframes m3pop { 50% { transform: scale(1.12); } }
+    .m3-actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 16px; }
+    .m3-objbar { width: min(540px, 100%); display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px; min-height: 24px; margin: 2px 0 2px; font-size: 12px; color: var(--text); }
+    .m3-obj-k { font-size: 11px; letter-spacing: .08em; color: var(--text-dim); }
+    .m3-chip { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 999px; background: rgba(24,32,52,.07); border: 1px solid rgba(24,32,52,.1); font-size: 11px; }
+    .m3-chip i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+    .m3-boosters { width: 100%; max-width: 540px; display: flex; justify-content: center; gap: 8px; margin: 6px 0 2px; flex-wrap: wrap; }
+    .m3-boost { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 6px 12px; border-radius: 10px; border: 1px solid rgba(24,32,52,.18); background: rgba(24,32,52,.07); color: var(--text); cursor: pointer; transition: border-color .15s ease, box-shadow .2s ease, transform .12s ease; }
+    .m3-boost:hover { transform: translateY(-1px); }
+    .m3-boost.armed { border-color: var(--neon-yellow); box-shadow: 0 0 16px rgb(var(--nc-yellow-rgb) / .45); background: rgb(var(--nc-yellow-rgb) / .12); }
+    .m3-boost.empty { opacity: .35; cursor: not-allowed; }
+    .m3-boost b { font-family: var(--font-pixel); font-size: 11px; color: var(--neon-cyan); }
+    .m3-boost span { font-size: 11px; }
+    .m3-ic { width: 14px; height: 14px; display: inline-block; }
+    .ic-hammer { background: linear-gradient(135deg, #ffe600, #ff8a00); border-radius: 3px; transform: rotate(-28deg); box-shadow: 0 0 8px rgb(var(--nc-yellow-rgb) / .55); }
+    .ic-bomb { background: radial-gradient(circle at 35% 35%, #ff9cc7, #ff2d95); border-radius: 50%; box-shadow: 0 0 9px rgb(var(--nc-pink-rgb) / .7); }
+    .ic-shuffle { background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2)); border-radius: 50% 0 50% 0; box-shadow: var(--ui-shadow); }
+    .m3-map { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; max-height: 54vh; overflow-y: auto; padding: 2px; }
+    .m3-lv { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; min-height: 74px; padding: 4px 2px; border-radius: 11px; border: 1px solid rgb(var(--nc-cyan-rgb) / .35); background: rgb(var(--nc-cyan-rgb) / .07); color: var(--text); cursor: pointer; transition: transform .12s ease, box-shadow .18s ease; }
+    .m3-lv:hover { transform: translateY(-2px); box-shadow: var(--ui-shadow); }
+    .m3-lv b { font-family: var(--font-pixel); font-size: 14px; color: var(--neon-cyan); }
+    .m3-lv span { font-size: 10px; color: var(--text-dim); }
+    .m3-lv em { font-style: normal; font-size: 10px; color: var(--text-dim); }
+    .m3-lv.done { border-color: var(--neon-green); background: rgb(var(--nc-green-rgb) / .1); }
+    .m3-lv.done b { color: var(--neon-green); }
+    .m3-lv .m3-stars { margin: 1px 0; }
+    .m3-lv.locked { opacity: .4; cursor: not-allowed; }
+    .m3-map-legend { margin-top: 10px; font-size: 11px; line-height: 1.7; color: var(--text-dim); text-align: center; }
+    @media (max-width: 480px) {
+      .m3-hud { gap: 8px; font-size: 11px; }
+      .m3-card { padding: 18px 14px; }
+      .m3-title { font-size: 13px; }
+      .m3-diff-btn { padding: 11px 12px; }
+      .m3-daily { gap: 8px; padding: 9px 10px; }
+      .m3-daily-art { flex-basis: 30px; width: 30px; height: 30px; }
+      .m3-daily-name { font-size: 11px; }
+      .m3-daily-btn { min-width: 58px; padding: 5px 8px; font-size: 11px; }
+      .m3-lv { min-height: 70px; }
+      .m3-star { width: 10px; height: 10px; }
+    }
+  </style>
+</head>
+<body data-game-id="match3" data-game-title="果冻三连" data-best-mode="max">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">果冻三连</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">果冻三连：交换相邻图案凑出三连，连锁消除一次比一次高分。 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>目标</h3><p>在限定步数内达到目标分数，连锁与特殊宝石能大幅加分</p></li><li><h3>操作</h3><p>点选一颗糖果，再点相邻糖果交换</p></li><li><h3>消除</h3><p>三连消除；4 连生成直线炸弹，5 连生成彩虹宝石；连锁倍率逐层递增</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../snake/">贪吃蛇</a></li><li><a href="../g2048/">2048</a></li><li><a href="../blocks/">四连方块</a></li><li><a href="../tank/">铁壁防线</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">Match-3 — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Objective</h3><p>Reach the target score within the move limit — chains and special gems add big bonuses</p></li><li><h3>Controls</h3><p>Select a candy, then tap an adjacent one to swap</p></li><li><h3>Matching</h3><p>Match 3 to pop; 4 in a line makes a line bomb, 5 makes a rainbow gem; the chain multiplier grows with each cascade</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../snake/">贪吃蛇</a></li><li><a href="../g2048/">2048</a></li><li><a href="../blocks/">四连方块</a></li><li><a href="../tank/">铁壁防线</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261218a2"></script>
+  <script src="../../kit/game-storage.js?v=20261218a2"></script>
+  <script src="../../kit/game-input.js?v=20261218a2"></script>
+  <script src="../../kit/game-loop.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261218a2"></script>
+  <script src="match3-i18n.js?v=20261218a2"></script>
+  <script src="../../games.js?v=20261218a2"></script>
+  <script src="../../kit/game-extras.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261218a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261218a2"></script>
+  <script src="../../kit/game-shell.js?v=20261218a2"></script>
+  <script src="match3.js?v=20261218a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261218a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261218a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261218a2"></script>
+  <script src="../../shell/shell.js?v=20261218a2"></script>
+</body>
+</html>

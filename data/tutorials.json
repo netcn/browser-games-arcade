@@ -1,0 +1,1209 @@
+{
+  "v": 1,
+  "games": {
+    "snake": {
+      "nameEn": "Snake",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "控制蛇吃下粉色食物，每吃一个 +10 分并变长、加速",
+          "tEn": "Objective",
+          "bEn": "Guide the snake to eat pink food — +10 pts, a longer body and faster speed each time"
+        },
+        {
+          "tZh": "模式",
+          "bZh": "经典 / 穿墙 / 障碍 / 加速 / 冲刺 60s / 传送门 / 猎手 / 6 关地图 / 本地双人；难度影响速度、障碍与猎手数量",
+          "tEn": "Modes",
+          "bEn": "Classic / Wrap / Obstacles / Speed / Sprint 60s / Portals / Hunters / 6-map levels / local 2P; difficulty affects speed, obstacles and hunter count"
+        },
+        {
+          "tZh": "操作",
+          "bZh": "方向键 / WASD 或滑动转向；空格暂停；开局先选模式与难度",
+          "tEn": "Controls",
+          "bEn": "Arrow keys / WASD or swipe to steer; Space to pause; pick a mode and difficulty first"
+        }
+      ]
+    },
+    "g2048": {
+      "nameEn": "2048",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "滑动合并相同数字，凑出 2048 大块；每日与战役有专属目标",
+          "tEn": "Objective",
+          "bEn": "Slide to merge matching tiles and build the 2048 tile; daily and campaign modes have their own goals"
+        },
+        {
+          "tZh": "操作",
+          "bZh": "方向键 / WASD，或在棋盘上滑动、鼠标拖拽；U 键使用一次撤销道具",
+          "tEn": "Controls",
+          "bEn": "Arrow keys / WASD, or swipe the board and drag with a mouse; press U to use one undo booster"
+        },
+        {
+          "tZh": "计分",
+          "bZh": "每次合并获得合并后数值的分数；限步耗尽或棋盘无路即结束",
+          "tEn": "Scoring",
+          "bEn": "Each merge scores the merged value; the run ends when moves run out or no move remains"
+        }
+      ]
+    },
+    "blocks": {
+      "nameEn": "Quad Blocks",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "堆叠方块，消除完整的一行即得分，别堆到顶部",
+          "tEn": "Objective",
+          "bEn": "Stack the pieces and clear full lines to score — don't let them reach the top"
+        },
+        {
+          "tZh": "操作",
+          "bZh": "←→ 移动（长按 170ms 后连发）· ↑ 旋转 · ↓ 软降 · 空格 硬降 · C 暂存 · P 暂停；触屏可按住下方按钮",
+          "tEn": "Controls",
+          "bEn": "←→ move (hold 170ms for auto-repeat) · ↑ rotate · ↓ soft drop · Space hard drop · C hold · P pause; on touch, hold the on-screen buttons"
+        },
+        {
+          "tZh": "模式",
+          "bZh": "经典无尽冲高分；对战 AI 用消行向对手发送垃圾行；战役 8 关各自目标，达标进入下一关",
+          "tEn": "Modes",
+          "bEn": "Classic endless for high scores; VS AI sends garbage by clearing lines; 8 campaign levels each with a goal"
+        }
+      ]
+    },
+    "match3": {
+      "nameEn": "Match-3",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "在限定步数内达到目标分数，连锁与特殊宝石能大幅加分",
+          "tEn": "Objective",
+          "bEn": "Reach the target score within the move limit — chains and special gems add big bonuses"
+        },
+        {
+          "tZh": "操作",
+          "bZh": "点选一颗糖果，再点相邻糖果交换",
+          "tEn": "Controls",
+          "bEn": "Select a candy, then tap an adjacent one to swap"
+        },
+        {
+          "tZh": "消除",
+          "bZh": "三连消除；4 连生成直线炸弹，5 连生成彩虹宝石；连锁倍率逐层递增",
+          "tEn": "Matching",
+          "bEn": "Match 3 to pop; 4 in a line makes a line bomb, 5 makes a rainbow gem; the chain multiplier grows with each cascade"
+        }
+      ]
+    },
+    "tank": {
+      "nameEn": "",
+      "steps": [
+        {
+          "tZh": "任务",
+          "bZh": "敌军坦克进攻基地——守住基地，清剿全部波次。基地被炸或 3 条命用完即败。",
+          "tEn": "Mission",
+          "bEn": "Enemy tanks attack the base - hold it and clear every wave. Lose if the base falls or you run out of 3 lives."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "单人：方向键或 WASD 移动、空格开火；双人：P1 方向键 + 空格，P2 用 WASD + F。按 P 或暂停按钮暂停。",
+          "tEn": "Controls",
+          "bEn": "Solo: arrows or WASD to move, Space to fire. Co-op: P1 arrows + Space, P2 WASD + F. Press P or the pause button to pause."
+        },
+        {
+          "tZh": "敌情",
+          "bZh": "普通、快速、装甲、狙击四类敌兵按权重混编：粉色普通、黄色快速、橙色装甲、紫色狙击。每 3 波与最终波出现 BOSS，三连发弹幕与顶部血条。",
+          "tEn": "Threats",
+          "bEn": "Four enemy types are mixed by weight: pink normal, yellow fast, orange armor, purple sniper. Every 3rd and final wave adds a BOSS with triple-shot barrages and a top health bar."
+        },
+        {
+          "tZh": "升级",
+          "bZh": "每波结束与 BOSS 击破后三选一强化：穿透弹、射速、护盾、基地修复、移速、双发。升级整局累计，键盘 1/2/3 或触控选择。",
+          "tEn": "Upgrades",
+          "bEn": "After each wave and every BOSS kill, pick 1 of 3 upgrades: piercing shells, fire rate, shield, base repair, speed, twin barrels. Upgrades stack for the whole run; choose with keys 1/2/3 or touch."
+        }
+      ]
+    },
+    "ballpop": {
+      "nameEn": "Ball Pop",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "发射彩球与同色球三连即可消除，悬空球会整片脱落；达成每关目标（清空球数、目标分或击破 Boss）即可过关，球阵触底或步数耗尽则失败。",
+          "tEn": "Objective",
+          "bEn": "Fire balls to line up 3+ of the same color; loose bubbles drop off. Complete each stage goal (clear count, score target or Boss defeat) to advance — if bubbles touch the bottom or you run out of shots, you lose."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "鼠标移动瞄准（虚线显示反弹与传送），点击发射；←→ 调角度，空格/回车发射；触屏拖动瞄准、松手发射。",
+          "tEn": "Controls",
+          "bEn": "Move the mouse to aim (dashed line shows bounces and portals), click to fire; ←→ adjusts angle, Space/Enter fires; on touch, drag to aim and release to fire."
+        },
+        {
+          "tZh": "连锁",
+          "bZh": "连续几发都消除会累积连击倍率；消除后悬空球脱落额外加分——利用连锁拿高分。",
+          "tEn": "Chain reaction",
+          "bEn": "Consecutive clearing shots build a combo multiplier; after a clear, loose bubbles drop for bonus points — chain them for big scores."
+        },
+        {
+          "tZh": "计分",
+          "bZh": "每球 +10，连击加倍，掉落球加分，过关有奖励分；炸弹与闪电对 Boss 造成额外伤害。",
+          "tEn": "Scoring",
+          "bEn": "+10 per ball, combo multiplies, dropped balls add bonuses, stage clears pay a bonus; bombs and lightning deal extra Boss damage."
+        },
+        {
+          "tZh": "特殊球",
+          "bZh": "每 5 发必出一颗特殊球：炸弹以命中点爆裂清场；闪电沿横竖十字连锁，可继续引爆特殊球；减速让球阵推进速度减半 7 秒。",
+          "tEn": "Special orbs",
+          "bEn": "Every 5th shot is a special orb: bombs blast a radius at the impact point; lightning chains across rows and columns and can trigger more specials; slow halves the board advance for 7 seconds."
+        },
+        {
+          "tZh": "Boss 与传送门",
+          "bZh": "第 5/8/12 关是 Boss 战：每消除 1 球扣 2 点血，炸弹 ×3、闪电 ×2，Boss 护盾期间伤害降至 25%；成对传送门连通弹球与落球，传送带冷却与次数上限，不会无限循环。",
+          "tEn": "Boss & portals",
+          "bEn": "Stages 5/8/12 are Boss fights: each cleared bubble deals 2 damage, bombs ×3 and lightning ×2, and its shield cuts damage to 25%. Paired portals warp shots and falling bubbles with cooldowns and a use limit — no infinite loops."
+        }
+      ]
+    },
+    "asteroidf": {
+      "nameEn": "Asteroid Field",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "击碎所有小行星并击落 UFO，撑过全部波次。最后一波会出现巨型陨石。",
+          "tEn": "Objective",
+          "bEn": "Shatter every asteroid and down the UFOs to survive all waves. The final wave brings a giant asteroid."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "键盘：←→ / A D 转向，↑ / W 推进，↓ / S 刹车或反向，空格开火，Shift 护盾，E 冲刺，P 暂停。触屏：左摇杆控制转向与推进，右侧 FIRE 开火、SHIELD 护盾、DASH 冲刺。",
+          "tEn": "Controls",
+          "bEn": "Keyboard: ←→ / A D turn, ↑ / W thrust, ↓ / S brake or reverse, Space fire, Shift shield, E dash, P pause. Touch: left stick steers and thrusts; right FIRE / SHIELD / DASH buttons."
+        },
+        {
+          "tZh": "技巧",
+          "bZh": "大行星裂成中行星，中行星再裂成小行星；装甲陨石要多次命中，冰晶陨石会炸出高速冰碎片。护盾能量吸收伤害，也可主动爆发换取短暂无敌。",
+          "tEn": "Tips",
+          "bEn": "Large asteroids split into medium, medium split into small; armored rocks need several hits, ice crystals burst into fast shards. Shield energy absorbs hits and can burst for brief invulnerability."
+        },
+        {
+          "tZh": "计分",
+          "bZh": "大 20 / 中 40 / 小 60，装甲 90，冰晶 70，冰碎片 25，UFO 150，巨型陨石 400。击毁 UFO 必掉道具。",
+          "tEn": "Scoring",
+          "bEn": "Large 20 / medium 40 / small 60, armored 90, ice 70, shard 25, UFO 150, giant 400. UFOs always drop a power-up."
+        }
+      ]
+    },
+    "pixeldino": {
+      "nameEn": "Dune Runner",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "一路向右奔跑：跳过仙人掌、躲开低飞鸟，跑得越远分越高；沿途金币记得带上。",
+          "tEn": "Objective",
+          "bEn": "Run right, jump cacti, duck under low birds, and grab coins along the way — the farther you go, the higher your score!"
+        },
+        {
+          "tZh": "操作",
+          "bZh": "空格 / ↑ / 点击 = 跳跃（空中再按二段跳）；↓ / 长按下蹲躲飞鸟；P 暂停。",
+          "tEn": "Controls",
+          "bEn": "Space / ↑ / tap = jump (press again mid-air to double jump); ↓ / hold to duck under birds; P pause."
+        },
+        {
+          "tZh": "道具与首领",
+          "bZh": "磁铁吸金币、护盾抵挡一次撞击、时缓让世界变慢；每隔一段距离暴龙首领从后方追赶并吐火球，躲过火球削减它的血量。",
+          "tEn": "Power-ups & Boss",
+          "bEn": "Magnet pulls coins, shield blocks one hit, slow-motion eases the pace. Every so often the boss charges from behind and spits fireballs — dodge them to wear it down."
+        },
+        {
+          "tZh": "计分",
+          "bZh": "分数 = 距离 + 金币 ×10 + 任务/首领奖励；每局随机 3 个任务，最高分保存在本地。",
+          "tEn": "Scoring",
+          "bEn": "Score = distance + coins ×10 + mission/boss bonuses. Three random missions each run; best score saved locally."
+        }
+      ]
+    },
+    "fruitmerge": {
+      "nameEn": "Orchard Merge",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "投下水果，两个同级水果相碰会合成更大一级。挑战合成终极西瓜！",
+          "tEn": "Objective",
+          "bEn": "Drop fruits; two identical fruits that touch merge into the next size. Chase the ultimate watermelon!"
+        },
+        {
+          "tZh": "操作",
+          "bZh": "鼠标 / 触摸左右瞄准，点击或按空格投放；← → 移动，P 暂停。",
+          "tEn": "Controls",
+          "bEn": "Aim with mouse/touch, click or press Space to drop; ← → to move, P to pause."
+        },
+        {
+          "tZh": "规则",
+          "bZh": "已落定的水果顶部一旦触及红色警戒线立即判负；「下一个」在已解锁等级内加权随机，也会出现炸弹果与彩虹果。",
+          "tEn": "Rules",
+          "bEn": "A landed fruit loses the run the moment its top touches the red line. The next fruit is weighted-random within unlocked ranks, and bomb/rainbow fruits can appear."
+        },
+        {
+          "tZh": "计分",
+          "bZh": "每次合成按新等级计分；快速连续合成叠加最高 x8 连击倍率，炸弹果引爆与彩虹果合成另有奖励。",
+          "tEn": "Scoring",
+          "bEn": "Each merge scores by new rank; fast consecutive merges stack up to an x8 combo multiplier, while bombs and rainbow merges pay bonus points."
+        }
+      ]
+    },
+    "pixelbird": {
+      "nameEn": "Sky Hopper",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "穿过 20 对管道即通关；吃金币、完成 3 个任务、坚持更久都能拿分。",
+          "tEn": "Objective",
+          "bEn": "Clear 20 pipe pairs to win; coins, 3 missions and survival time all add score."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "点击 / 空格 / 触屏点按让小鸟拍翼，P 或暂停按钮可暂停。",
+          "tEn": "Controls",
+          "bEn": "Tap, Space or touch to flap. P or the pause button pauses."
+        },
+        {
+          "tZh": "道具与敌人",
+          "bZh": "护盾抵挡一次敌人撞击，磁铁吸金币，减速让管道变慢。无人机、追踪鸟、投弹机出现前会有红色预警。",
+          "tEn": "Items & Enemies",
+          "bEn": "Shield blocks one enemy hit, magnet pulls coins, slow reduces speed. Drones, chasers and bombers show a red warning before entering."
+        },
+        {
+          "tZh": "每日挑战",
+          "bZh": "每局随机 3 个任务，完成立刻加 40 分；每日挑战按日期轮换，完成计入连胜。",
+          "tEn": "Daily Challenge",
+          "bEn": "Each run assigns 3 missions worth +40 each; the daily challenge rotates by date and counts toward your streak."
+        }
+      ]
+    },
+    "catch": {
+      "nameEn": "Catch & Collect",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "在限时内接住下落好物，先达到目标分即获胜",
+          "tEn": "Objective",
+          "bEn": "Catch falling goodies before time runs out — reach the target score to win"
+        },
+        {
+          "tZh": "操作",
+          "bZh": "←→ / AD 移动篮子，也可拖动篮子或按左右大按钮；P 或 Esc 暂停",
+          "tEn": "Controls",
+          "bEn": "Move with ←→ / AD, drag the basket or tap the big arrows; P or Esc to pause"
+        },
+        {
+          "tZh": "注意",
+          "bZh": "金币 +10、宝石 +30、时钟 +20 并加 2 秒；连续接住有连击加成。接到炸弹或漏接好物会掉一条命",
+          "tEn": "Watch Out",
+          "bEn": "Coin +10, gem +30, clock +20 & +2s; consecutive catches build a combo. A bomb or a missed goodie costs a life"
+        },
+        {
+          "tZh": "增益与 Boss",
+          "bZh": "接住磁铁（5 秒吸附）、冻结（4 秒减速）、双倍（8 秒得分翻倍）。每 3 级出现 Boss 波，用接到的关键道具削减它的血量，撑住或击破都有大额奖励；每局还有 3 个随机任务可拿额外分。",
+          "tEn": "Power-ups & Boss",
+          "bEn": "Catch Magnet (5s pull), Freeze (4s slow) and Double (8s score x2). Every 3 levels a Boss wave appears — catch key items to drain its HP; surviving or defeating it pays a big bonus. Each run also rolls 3 missions for extra points."
+        }
+      ]
+    },
+    "bullethell": {
+      "nameEn": "Bullet Hell",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "操控战机在弹幕中生存并击破敌机，最终击败关底 Boss。",
+          "tEn": "Objective",
+          "bEn": "Pilot your ship through the bullet storm, destroy enemies, and defeat the end-of-level Boss."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "方向键/WASD 移动，触屏拖拽；第二根手指按下即集中减速，或按住「集中」/Shift；Z/X 或 1/2/3 切换武器，自动开火，P/Esc 暂停。",
+          "tEn": "Controls",
+          "bEn": "Arrow keys / WASD to move, drag on touch; press a second finger for focus/slow, or hold FOCUS/Shift. Z/X or 1/2/3 switches weapons; auto-fire stays on; P/Esc pauses."
+        },
+        {
+          "tZh": "擦弹",
+          "bZh": "贴近弹幕但不被命中 = 擦弹，每次擦到加分且连击上涨；白色核心就是唯一判定点（不同机体 2.4–3.8px），敢于贴脸才能高分。",
+          "tEn": "Graze",
+          "bEn": "Passing close to bullets without being hit is a graze: points plus a rising combo. The white core is the only hitbox (2.4–3.8px by ship) — dare to get close."
+        },
+        {
+          "tZh": "计分",
+          "bZh": "共 12 波：第 6 波中 Boss、第 12 波三阶段最终 Boss。击破敌机 +100 起、中 Boss +1200、最终 Boss +5000，擦弹 +2 且连击越高奖励越多。",
+          "tEn": "Scoring",
+          "bEn": "12 waves: a mid-boss at wave 6 and a three-phase final boss at wave 12. Enemies from +100, mid-boss +1200, final boss +5000, plus graze bonuses that scale with your combo."
+        }
+      ]
+    },
+    "platformer": {
+      "nameEn": "Platformer",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "穿越平台收集金币，抵达关卡尽头的旗帜；首领关需先击破首领。",
+          "tEn": "Objective",
+          "bEn": "Cross the platforms, collect coins and reach the flag; boss stages must be won first."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "← → 移动，↑ / 空格 / 点击 跳跃；P 暂停。触屏可用下方四个按钮。",
+          "tEn": "Controls",
+          "bEn": "← → move, ↑ / Space / tap to jump; P pauses. Touch players use the four buttons below."
+        },
+        {
+          "tZh": "冲刺与蹬墙",
+          "bZh": "Shift / 双击方向 / 触屏冲刺键冲刺，可跨越大缺口；贴墙下落时按跳跃可蹬墙跳。",
+          "tEn": "Dash & Wall Jump",
+          "bEn": "Shift / double-tap a direction / touch dash to cross wide gaps; press jump while sliding on a wall to wall-jump."
+        },
+        {
+          "tZh": "检查点与首领",
+          "bZh": "中段发光信标是检查点，死亡后从那里复活；每关末尾的首领需踩踏顶部弱点。",
+          "tEn": "Checkpoints & Bosses",
+          "bEn": "The glowing beacon mid-stage is a checkpoint — respawn there after death. Stomp the boss weak point to win."
+        }
+      ]
+    },
+    "spaceshooter": {
+      "nameEn": "Space Shooter",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "战役模式穿过 10 波敌军并击败 Boss 即可通关；无尽模式则会不断刷新波次与词缀，直到生命归零。",
+          "tEn": "Objective",
+          "bEn": "Campaign mode: survive 10 waves and beat the Boss to win. Endless mode keeps stacking waves and affixes until your lives run out."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "方向键 / WASD 移动，自动开火；P 或 Esc 暂停；空格 / B 释放炸弹，L 切换僚机编队。触屏拖拽移动，下方按钮同样可用。",
+          "tEn": "Controls",
+          "bEn": "Arrows / WASD move with auto-fire; P or Esc pauses; Space / B fires a bomb; L switches wing formation. On touch, drag the playfield and use the on-screen buttons."
+        },
+        {
+          "tZh": "护盾",
+          "bZh": "护盾优先抵挡伤害。盾被打空后会进入 6~8 秒冷却，HUD 显示倒计时，之后逐段充能，不会瞬间回满。",
+          "tEn": "Shields",
+          "bEn": "Shields absorb hits first. When depleted they enter a 6-8 second cooldown shown on the HUD, then recharge one segment at a time; they never refill instantly."
+        },
+        {
+          "tZh": "僚机与词缀",
+          "bZh": "击落精英或 Boss 阶段转换会掉落僚机，最多两架。无尽模式每 5 波叠加 1 条词缀，真实改变敌速、弹幕、计分与恢复。",
+          "tEn": "Wings & Affixes",
+          "bEn": "Elites and Boss phase shifts drop wingmen (max two). Endless mode adds one affix every 5 waves, actually changing enemy speed, density, scoring and recovery."
+        }
+      ]
+    },
+    "rhythm": {
+      "nameEn": "Pulse Tap",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "音符下落到判定线时精准击打，连击不断分数越高，准确率决定 S / A / B / C / D 评级。",
+          "tEn": "Objective",
+          "bEn": "Hit notes exactly on the judgment line; longer combos score higher, and accuracy decides your S / A / B / C / D grade."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "D / F / J / K 或 ← ↓ ↑ → 对应四条轨道；长按音符要按住到尾段，菱形滑动音符要朝箭头方向滑；触屏可直接点按四轨热区。空格 / P 暂停。",
+          "tEn": "Controls",
+          "bEn": "D / F / J / K or ← ↓ ↑ → map to the four lanes; hold notes must be held to the tail, diamond notes need a swipe matching the arrow; touch the four lane pads on mobile. Space / P pauses."
+        },
+        {
+          "tZh": "计分",
+          "bZh": "判定为 完美 / 很棒 / 不错 / 漏击，连击与长按持续加分；结算显示分项、准确率与评级，并写入最高分。可在选曲页做 ±300ms 音频偏移校准。",
+          "tEn": "Scoring",
+          "bEn": "Grades are PERFECT / GREAT / GOOD / MISS; combos and sustained holds add points. Results show the breakdown, accuracy and grade, and save your best. Audio offset can be calibrated ±300ms on the song menu."
+        }
+      ]
+    },
+    "railshooter": {
+      "nameEn": "Rail Shooter",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "6 波敌人（冲锋 / 远程 / 飞行 / 护盾）从地平线逼近，最终波是双阶段 BOSS。击破敌人与 BOSS 弱点，守住生命值完成任务。",
+          "tEn": "Objective",
+          "bEn": "Six waves of enemies (rushers / gunners / drones / shield guards) close in from the horizon, ending with a two-phase BOSS. Break their weak points and survive."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "鼠标 / 触控瞄准，点击或按住连射；WASD 移动闪避，空格射击，R 换弹，P 暂停。触屏按钮均不小于 44px。",
+          "tEn": "Controls",
+          "bEn": "Aim with mouse / touch, tap or hold to fire; WASD to dodge, Space to shoot, R to reload, P to pause. On-screen buttons are at least 44px."
+        },
+        {
+          "tZh": "换弹",
+          "bZh": "弹匣 12 发，打空自动换弹（1.2 秒），也可提前按 R 战术换弹。换弹中无法射击；受到伤害会打断换弹，进度清零需重新换弹。",
+          "tEn": "Reloading",
+          "bEn": "12-round magazine, auto reload when empty (1.2s), or press R early for a tactical reload. You cannot fire while reloading; taking damage interrupts the reload and progress is lost."
+        },
+        {
+          "tZh": "计分",
+          "bZh": "命中累积连击，弱点 / 爆头额外 +12；误伤平民 -60 分并清空连击。生命归零即失败，击破 BOSS 即胜利，结算给出命中率 / 得分 / 用时 / 评级。",
+          "tEn": "Scoring",
+          "bEn": "Hits build combo, weak-point / head hits add +12; hitting civilians costs 60 points and resets combo. Reach 0 HP to fail, defeat the BOSS to win; results show accuracy / score / time / rating."
+        }
+      ]
+    },
+    "dungeon": {
+      "nameEn": "Dungeon Crawl",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "深入 5 层随机地牢，在第 3 层击败守层者，在第 5 层击败最终 Boss。越深敌人越强，最终 Boss 有两个阶段。",
+          "tEn": "Objective",
+          "bEn": "Descend 5 randomly generated floors, defeat the Floor Warden on floor 3 and the final Boss on floor 5. Deeper floors are deadlier, and the final Boss has two phases."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "方向键 / WASD 移动，撞上敌人即攻击。Q 释放职业技能，E 释放通用技能（第 2 层解锁），P 或 Esc 暂停。触屏可用方向键、滑动或点击格子；技能按钮带冷却遮罩。",
+          "tEn": "Controls",
+          "bEn": "Arrow keys / WASD to move; bump into enemies to attack. Q casts your class skill, E casts the universal skill (unlocked on floor 2), P or Esc pauses. On touch use the d-pad, swipe, or tap a cell; skill buttons show cooldown masks."
+        },
+        {
+          "tZh": "探索 · 装备 · 陷阱",
+          "bZh": "墙体遮挡视线：只有半径 6 内的区域明亮可见，探索过的区域以暗色记忆显示。拾取武器 / 护甲 / 饰品可对比并替换，装备会改变 ATK / DEF / HP / 技能强度。踩中尖刺、毒雾、传送或箭矢陷阱会受到伤害、中毒或位移。击杀加 10 分（Boss 更高）、金币 +5、每下一层 +25、通关 +100。",
+          "tEn": "Explore · Gear · Traps",
+          "bEn": "Walls block sight: only tiles within radius 6 are brightly lit, while explored areas are remembered dimly. Pick up weapons, armor and trinkets to compare and replace them; gear changes ATK / DEF / HP / skill power. Spikes, poison mist, teleporters and arrow traps hurt, poison or displace you. Kills +10 (bosses more), coins +5, each floor +25, finishing +100."
+        }
+      ]
+    },
+    "minesweeper": {
+      "nameEn": "Minesweeper",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "翻开所有非雷格子即胜利",
+          "tEn": "Objective",
+          "bEn": "Reveal every cell without a mine to win"
+        },
+        {
+          "tZh": "操作",
+          "bZh": "左键翻开 · 右键 / 模式键插旗；数字表示周围 8 格的雷数",
+          "tEn": "Controls",
+          "bEn": "Left-click to reveal · right-click or the mode button to flag; the number shows mines in the 8 surrounding cells"
+        },
+        {
+          "tZh": "首点",
+          "bZh": "首次点击必定安全，可放心开局",
+          "tEn": "First Click",
+          "bEn": "The first click is always safe — start with confidence"
+        },
+        {
+          "tZh": "进阶",
+          "bZh": "双击已翻开的数字可快速展开周围；触屏长按 0.35 秒插旗",
+          "tEn": "Advanced",
+          "bEn": "Double-click a revealed number to chord its neighbors; long-press 0.35s to flag on touch"
+        }
+      ]
+    },
+    "shikaku": {
+      "nameEn": "Shikaku",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "把网格分割成若干矩形，每块矩形恰好包含一个数字，且矩形面积=该数字。",
+          "tEn": "Objective",
+          "bEn": "Divide the grid into rectangles, each containing exactly one number, with the rectangle’s area equal to that number."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "拖到对角即可画出矩形；也可以先点一格、再点它的对角格。Ctrl+Z 撤销，空格暂停，H 提示。右键 / 双击 / Esc 取消。",
+          "tEn": "Controls",
+          "bEn": "Drag to the opposite corner to draw a rectangle; or tap one cell then its opposite corner. Ctrl+Z undoes, Space pauses, H hints. Right-click / double-click / Esc cancels."
+        },
+        {
+          "tZh": "技巧",
+          "bZh": "数字 1 是单格，点一下该格即可落下；先确定大数字的边界，再用小数字填缝。每个数字只能被一个矩形包含。",
+          "tEn": "Tips",
+          "bEn": "A 1 is a single cell — tap that cell to place it; fix the borders of large-number regions first, then fill the gaps with small numbers. Each number belongs to exactly one rectangle."
+        },
+        {
+          "tZh": "计分与模式",
+          "bZh": "四档尺寸 5×5 / 7×7 / 9×9 / 11×11，全部保证唯一解；用时越短越好（得分=秒，每次提示 +20s，暂停冻结计时）；每日挑战独立结算，不计入战役 BEST。",
+          "tEn": "Scoring & Modes",
+          "bEn": "Four sizes 5×5 / 7×7 / 9×9 / 11×11, all guaranteed unique; faster is better (score = seconds, each hint adds 20s, pausing freezes the clock). Daily challenges settle separately and never affect the campaign BEST."
+        }
+      ]
+    },
+    "fillomino": {
+      "nameEn": "Fillomino",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "把每个空格填上数字：数字表示它所在的连通区域一共有多少格（上下左右相连），区域面积必须等于该数字。",
+          "tEn": "Objective",
+          "bEn": "Fill every cell with a number: the number is the size of its orthogonally connected region, and the region area must equal that number."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "点格选中，按数字键或屏幕数字盘填入；方向键移动光标，Backspace 清除，U 撤销，R 重开本关。",
+          "tEn": "Controls",
+          "bEn": "Tap a cell, then use the number row or on-screen pad. Arrow keys move, Backspace clears, U undoes, R restarts this puzzle."
+        },
+        {
+          "tZh": "检查与提示",
+          "bZh": "填错会立刻抖动并说明具体原因；点「检查」会逐区域诊断并高亮问题区域。「提示」从唯一解中给出一个正确数字。",
+          "tEn": "Check & Hints",
+          "bEn": "A bad entry shakes and explains why. Check diagnoses every region and highlights problems; Hint reveals a correct number from the unique solution."
+        },
+        {
+          "tZh": "难度与每日题",
+          "bZh": "简单 5×5、中等 6×6、困难 7×7、专家 8×8，每题都用求解器验证唯一解；每日题按日期生成，与闯关最佳独立。",
+          "tEn": "Levels & Daily",
+          "bEn": "Easy 5×5, Medium 6×6, Hard 7×7, Expert 8×8; every puzzle is verified to have a unique solution. The daily puzzle is date-seeded and has its own record."
+        }
+      ]
+    },
+    "game24": {
+      "nameEn": "24 Game",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "用给出的 4 个数字各一次，通过加减乘除算出 24",
+          "tEn": "Objective",
+          "bEn": "Use each of the 4 given numbers once with + − × ÷ to make 24"
+        },
+        {
+          "tZh": "操作",
+          "bZh": "点数字牌或直接用屏幕/电脑键盘输入数字、运算符和括号，Backspace 删除，Enter 提交",
+          "tEn": "Controls",
+          "bEn": "Tap cards or type digits, operators and parentheses on screen or keyboard; Backspace deletes, Enter submits"
+        },
+        {
+          "tZh": "难度与提示",
+          "bZh": "简单/标准/大师按求解器指标分级（是否必须分数中间值、可用解数量），并改变时限与得分倍率；简单给完整解法，标准只给第一步，大师无提示",
+          "tEn": "Difficulty & Hints",
+          "bEn": "Easy / Standard / Master are graded by solver metrics (fractional intermediates needed, number of solutions) and change the time limit and score multiplier; Easy reveals the full solution, Standard only the first step, Master gives no hints"
+        },
+        {
+          "tZh": "计分",
+          "bZh": "答对得分 = （基础分 + 剩余时间奖励 + 连对加成）× 难度倍率；答错或超时连对清零。每日题首解记录连胜，竞速榜记录各档最快 5 次；对战三局两胜或五局三胜，先答对者得分。",
+          "tEn": "Scoring",
+          "bEn": "Correct score = (base + time bonus + streak bonus) × difficulty multiplier; a wrong answer or timeout resets the streak. The daily puzzle records your first clear and streak; the speed board keeps the fastest 5 per tier; versus is best of 3 or 5, first correct answer takes the round."
+        }
+      ]
+    },
+    "llk": {
+      "nameEn": "Pattern Link",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "找出两个相同符号，若能用 0~2 个拐弯的线连通（可绕棋盘外沿），即可消除。",
+          "tEn": "Objective",
+          "bEn": "Find two identical symbols connectable with 0–2 turns (outside the board allowed) to clear them."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "点选两张同符号牌消除；触控为整格热区。方向键移动光标、空格选择/消除。",
+          "tEn": "Controls",
+          "bEn": "Tap two identical tiles to clear them; the whole tile is a touch target. Arrow keys move the cursor, Space selects/clears."
+        },
+        {
+          "tZh": "可解发牌",
+          "bZh": "发牌器逆向放置并逐对验证，保证存在一条完整消除序列；若操作走入死局，可重排剩余牌（次数有限）。",
+          "tEn": "Solvable Deal",
+          "bEn": "The dealer places pairs in reverse and verifies each pair, guaranteeing a full clearing sequence. If you deadlock, reshuffle the remaining tiles (limited uses)."
+        },
+        {
+          "tZh": "模式与计分",
+          "bZh": "闯关 3 关；可选标准 / 限时 90·120·150 秒 / 限步 40·60（限时与限步按每关独立计算，进入下一关重置）。成绩 = 总用时秒 + 总步数，只在通关时提交 BEST。提示每次 +4 秒惩罚。",
+          "tEn": "Modes & Scoring",
+          "bEn": "3 challenge levels; Standard / Timed 90·120·150s / Moves 40·60 (time & move limits reset each level). Score = total seconds + total moves, submitted only on completion. Each hint adds a 4s penalty."
+        }
+      ]
+    },
+    "sheep": {
+      "nameEn": "Pasture Stack",
+      "steps": [
+        {
+          "tZh": "规则",
+          "bZh": "交换相邻两只绵羊，横向或纵向凑齐 3 只同色即可消除得分。",
+          "tEn": "Rules",
+          "bEn": "Swap two adjacent sheep to line up 3 of the same colour horizontally or vertically and clear them for points."
+        },
+        {
+          "tZh": "目标",
+          "bZh": "12 关草原委托：每关都有目标分、清除数量，部分关卡还有颜色收集或限步。全部达成即通关。",
+          "tEn": "Goal",
+          "bEn": "Twelve pasture commissions: each level has a score target and a clear count; some also require collecting specific colours or a move limit. Finish every objective to win."
+        },
+        {
+          "tZh": "特殊羊",
+          "bZh": "一次消 4 只生成直线羊（爆破整行/整列）；一次消 5 只生成彩虹羊（与任意羊交换即清除该颜色的全部羊）。",
+          "tEn": "Special Sheep",
+          "bEn": "Match 4 to create a line sheep (clears a whole row/column); match 5 to create a rainbow sheep (swap it with any sheep to clear every sheep of that colour)."
+        },
+        {
+          "tZh": "道具与连锁",
+          "bZh": "锤子、洗牌、加时、彩虹炮四种道具各有次数；消除后羊群下落再凑三连会触发连锁倍率。",
+          "tEn": "Tools & Chains",
+          "bEn": "Four tools — hammer, shuffle, extra time and rainbow shot — each with limited uses. After a clear the flock falls and may match again, triggering a chain multiplier."
+        }
+      ]
+    },
+    "sudoku": {
+      "nameEn": "Sudoku",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "在 9×9 格内填满 1-9，使每行、每列、每宫都含 1-9 不重复。",
+          "tEn": "Goal",
+          "bEn": "Fill the 9×9 grid with 1-9 so every row, column and box contains 1-9 exactly once."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "点空格选中，再点数字键盘填入；固定数字不可改。",
+          "tEn": "Controls",
+          "bEn": "Tap an empty cell to select it, then tap the number pad to fill it; fixed numbers cannot be changed."
+        },
+        {
+          "tZh": "计分",
+          "bZh": "用时越少越好（难度越高挖空越多）；成绩=完成秒数+错误次数×5 秒+提示次数×15 秒。",
+          "tEn": "Scoring",
+          "bEn": "Less time is better (higher difficulty means more empty cells); score = seconds + 5s per error + 15s per hint."
+        },
+        {
+          "tZh": "变体",
+          "bZh": "「自动候选」一键标出所有空格的可填数字；「X 对角线」变体额外要求两条对角线也不重复。",
+          "tEn": "Variants",
+          "bEn": "Auto Notes marks every legal candidate; X variant also requires both diagonals to contain 1-9 once."
+        }
+      ]
+    },
+    "nonogram": {
+      "nameEn": "",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "根据行列提示的数字，在网格中涂出隐藏图案；五档棋盘 5×5 / 8×8 / 10×10 / 12×12 / 15×15，全部保证唯一解。",
+          "tEn": "Goal",
+          "bEn": "Use the row/column numbers to reveal the hidden picture — five board sizes: 5×5 / 8×8 / 10×10 / 12×12 / 15×15, all with a unique solution."
+        },
+        {
+          "tZh": "提示",
+          "bZh": "每行/列上的数字表示连续亮格的段长（如「2 1」=先 2 格亮、再 1 格亮）。行/列线索变绿表示该线已与答案完全一致。",
+          "tEn": "Clues",
+          "bEn": "Each number is the length of a consecutive run of filled cells (e.g. \"2 1\" = 2 cells, then 1). A clue turns green when that line matches the answer exactly."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "左键涂色，右键或「叉标」模式标记空格；方向键移动、空格涂色、X 叉标。提示每局 3 次，检查错误格会加罚时。",
+          "tEn": "Controls",
+          "bEn": "Click to fill, right-click or Mark mode to cross out. Arrows move, Space fills, X marks. You have 3 hints per game; failed checks add a time penalty."
+        },
+        {
+          "tZh": "每日 / 计分",
+          "bZh": "每日挑战用当天日期作 seed 固定一题，完成会记录连续天数。分数 = 用时 + 棋盘系数 + 失误×15 + 提示×25；用时越短越好。",
+          "tEn": "Daily / Scoring",
+          "bEn": "The daily challenge picks a fixed puzzle from the date seed and records your streak. Score = time + board factor + 15 per failed check + 25 per hint; faster is better."
+        }
+      ]
+    },
+    "slitherlink": {
+      "nameEn": "",
+      "steps": [
+        {
+          "tZh": "规则",
+          "bZh": "把格点连成一个闭合环。格子里的数字表示它周围四条边中有几条属于环，0 表示周围没有环线。",
+          "tEn": "Rules",
+          "bEn": "Connect the dots into one closed loop. Each digit tells you how many of its four edges belong to the loop; 0 means none around it."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "点击两点之间的边：画线 → ✕ 排除 → 取消，循环切换。所有线最终必须连成一条环，不能有分支或断头。",
+          "tEn": "Controls",
+          "bEn": "Click an edge between two dots to cycle: draw → ✕ cross out → clear. All lines must form a single loop — no branches or loose ends."
+        },
+        {
+          "tZh": "技巧",
+          "bZh": "数字 0 周围四边必无环线；数字 3 周围必有 3 条。角上格点若已有 2 条线相连，其余相邻边可排除。",
+          "tEn": "Tips",
+          "bEn": "Around a 0 no edges are drawn; around a 3 exactly three are. Once a corner dot has 2 lines, cross out its remaining edges."
+        }
+      ]
+    },
+    "hashi": {
+      "nameEn": "",
+      "steps": [
+        {
+          "tZh": "规则",
+          "bZh": "用桥把带数字的岛屿全部连起来。每座桥只能水平或垂直连接两个岛，桥不能交叉，同一对岛之间最多 2 座桥。",
+          "tEn": "Rules",
+          "bEn": "Bridge all numbered islands together. Every bridge runs horizontally or vertically between two islands, bridges may not cross, and at most 2 bridges connect the same pair."
+        },
+        {
+          "tZh": "数字",
+          "bZh": "每个岛周围的桥总数必须等于它上面写的数字。比如数字 3 的岛必须连出恰好 3 座桥（双桥算 2）。",
+          "tEn": "Numbers",
+          "bEn": "The total bridges around each island must equal its digit. E.g. an island with 3 needs exactly 3 bridges (a double bridge counts as 2)."
+        },
+        {
+          "tZh": "技巧",
+          "bZh": "数字 8 的岛要和四周 4 个方向都连双桥；数字 1 的角落岛只连 1 座。先找「必连」的岛，再推其余。",
+          "tEn": "Tips",
+          "bEn": "An 8 island needs double bridges in all four directions; a 1 island in a corner takes just one. Find the \"must-bridge\" islands first, then deduce the rest."
+        }
+      ]
+    },
+    "circuit": {
+      "nameEn": "Circuit",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "旋转铜色导线，把左侧电源的电流送到右侧全部灯泡。带锁标记的电源与灯泡固定不可移动。",
+          "tEn": "Objective",
+          "bEn": "Rotate the copper traces to send power from the source to every bulb. Locked source and bulb cells cannot move."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "点按管道旋转；从一格拖到另一格可交换两段管道；方向键移动光标、空格旋转；P 键暂停。触屏同样有效。",
+          "tEn": "Controls",
+          "bEn": "Tap a pipe to rotate; drag one cell onto another to swap two pieces; arrow keys move the cursor, Space rotates, P pauses. Touch works too."
+        },
+        {
+          "tZh": "限步与特殊管道",
+          "bZh": "每关有固定步数预算：旋转或交换各计一步，耗尽即失败。带箭头的单向管只能顺着箭头导通；十字交叉管让横竖两条线互不连通。通关步数越少，全场纪录越好。",
+          "tEn": "Budget & Special Pipes",
+          "bEn": "Each level has a fixed move budget: a rotation or a swap costs one move, and running out means failure. Arrow-marked one-way pipes conduct only in the arrow direction; cross pipes let horizontal and vertical lines pass without connecting. Fewer moves is a better site record."
+        }
+      ]
+    },
+    "curling": {
+      "nameEn": "Curling",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "把壶投进中心圈：每局结束后距圆心最近的一方壶得分（比对方最近壶更近的每壶 +1）。",
+          "tEn": "Objective",
+          "bEn": "Get your rocks into the house: when an end ends, the side with a rock closest to the center scores (+1 for each rock closer than the opponent’s closest rock)."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "在冰面拖动瞄准：拖动方向=出手方向，拖动距离=力度，松手投壶；键盘 ←→ 调角度、↑↓ 调力度、空格投出；滑行时点「刷冰」短暂加速（每端 3 次）。",
+          "tEn": "Controls",
+          "bEn": "Drag on the ice to aim: drag direction = throw direction, drag length = power, release to throw; use ←→ for angle, ↑↓ for power, Space to throw; tap Sweep while sliding to speed up (3 per end)."
+        },
+        {
+          "tZh": "策略",
+          "bZh": "点旋转按钮切换左旋 / 右旋，壶会沿弧线滑行；撞击能把对方的壶撞出大本营，也能把自己的壶撞近圆心。",
+          "tEn": "Strategy",
+          "bEn": "Tap the curl button to switch left/right spin and curve your shot; collisions can knock opponents out of the house or push your rocks closer to the button."
+        },
+        {
+          "tZh": "计分",
+          "bZh": "标准赛共 8 端，每端双方各投 4 壶；只给最靠近圆心的一方计分，8 端后总分高者胜，成绩=总分。",
+          "tEn": "Scoring",
+          "bEn": "Eight ends in standard play, four rocks each per end; only the side closest to the button scores. Highest total after 8 ends wins; your score is the total."
+        },
+        {
+          "tZh": "8 端与混双",
+          "bZh": "一场比赛共 8 端，每端结算后交换先手。切换到「混双」赛制时每端先在营内各预置一壶，再各投 2 壶，节奏更快、每一投都更关键。",
+          "tEn": "8 Ends & Mixed Doubles",
+          "bEn": "A match lasts 8 ends, with the hammer alternating each end. In Mixed Doubles each side starts with one stone already in the house and throws only 2 more — faster, and every throw matters."
+        },
+        {
+          "tZh": "冰面变化",
+          "bZh": "每端冰面可能不同：快冰滑得更远、糙冰更快停住、旋冰弧度更大。瞄准虚线会按当前冰面实时预测，开投前先看状态栏的冰面标签。",
+          "tEn": "Ice Conditions",
+          "bEn": "Ice changes every end: fast ice slides farther, rough ice stops sooner, curl ice bends more. The dotted aim preview already accounts for the current ice — check the ice tag in the status bar."
+        }
+      ]
+    },
+    "sokoban": {
+      "nameEn": "Sokoban",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "把全部箱子推到发光的目标点上，100 个关卡分 10 章逐步变难。",
+          "tEn": "Objective",
+          "bEn": "Push every box onto a glowing target. 100 levels across 10 chapters get progressively harder."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "方向键 / WASD 移动，屏幕方向键、滑动与鼠标点击画布同样有效；Z 或 U 撤销一步（可一直撤到开局）。",
+          "tEn": "Controls",
+          "bEn": "Arrows / WASD to move; the on-screen pad, swipes and clicking the board work too. Z or U undoes a step (all the way back to the start)."
+        },
+        {
+          "tZh": "规则",
+          "bZh": "箱子只能推不能拉。R 重来本关，N 进入下一关，P 暂停；检测到无解会弹出提示，可撤销或重来。",
+          "tEn": "Rules",
+          "bEn": "Boxes can only be pushed, never pulled. R restarts the level, N goes to the next one, P pauses. A deadlock warning lets you undo or restart."
+        },
+        {
+          "tZh": "计分",
+          "bZh": "每关记录最佳步数；只有 100 关全部通关后，才以「各关最佳步数之和」提交排行榜，越少越好。",
+          "tEn": "Scoring",
+          "bEn": "Each level tracks its best moves. Only after clearing all 100 levels is the sum of per-level bests submitted to the leaderboard — lower is better."
+        }
+      ]
+    },
+    "maze": {
+      "nameEn": "Maze",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "远征固定 8 层、无尽无限层，或每日固定种子挑战；每层收集宝石与钥匙、避开陷阱和游荡幽灵，抵达旋转传送门。",
+          "tEn": "Objective",
+          "bEn": "Run the 8-floor Expedition, endless floors, or the fixed-seed Daily. Each floor: collect gems and keys, avoid traps and roaming ghosts, and reach the spinning portal."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "方向键 / WASD / 屏幕方向键可连续移动；也可滑动棋盘或轻点某个方向走一步。撞墙会有轻微反馈。",
+          "tEn": "Controls",
+          "bEn": "Hold arrow keys / WASD / the on-screen pad to move; swipe the board or tap a direction for a single step. Walls give a soft bump."
+        },
+        {
+          "tZh": "计分",
+          "bZh": "宝石、钥匙、剩余时间与步数效率都计入总分；陷阱扣时间，幽灵会扣生命与时间，生命耗尽即失败。高层会出现追猎者，它会循路逼近，关门可阻挡它。",
+          "tEn": "Scoring",
+          "bEn": "Gems, keys, remaining time and step efficiency all score. Traps cost time; ghosts cost HP and time — losing all HP ends the run. On higher floors hunters track you down; closed doors block them."
+        }
+      ]
+    },
+    "pipe": {
+      "nameEn": "Pipe Connect",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "旋转金属管道，把左侧水阀接到右侧所有出水口。水阀与出水口带锁标记，固定不可旋转。",
+          "tEn": "Objective",
+          "bEn": "Rotate metal pipes to connect the left valve to every outlet. Locked valve/outlet cells cannot rotate."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "轻点一格旋转一次；一次手势最多转一格，跨格拖动不会旋转。方向键移动光标、空格旋转；P 键暂停。",
+          "tEn": "Controls",
+          "bEn": "Tap a cell to rotate once; one gesture rotates at most one cell, and dragging across cells rotates nothing. Arrow keys move the cursor, Space rotates, P pauses."
+        },
+        {
+          "tZh": "计分",
+          "bZh": "经典 / 专家两本关卡包各 12 关。整轮按顺序连通 12 关后，累计步数 + 累计秒数（越低越好）才计入 BEST；中途跳关本轮作废。",
+          "tEn": "Scoring",
+          "bEn": "Classic and Expert packs, 12 levels each. Finish all 12 in order; total moves + total seconds (lower is better) only then counts toward BEST. Skipping levels voids the run."
+        }
+      ]
+    },
+    "roperescue": {
+      "nameEn": "Rope Rescue",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "救援舱被霓虹绳索吊在梁上。切断绳索，让它摆落进底部的安全救援网。",
+          "tEn": "Objective",
+          "bEn": "Rescue pods hang from neon ropes. Cut them loose and swing them into the rescue net at the bottom."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "按住并划过绳索即可切线；也可点按绳段。方向键移动准星，空格切断准星附近绳索。",
+          "tEn": "Controls",
+          "bEn": "Press and drag across a rope to cut it, or tap a rope segment. Arrow keys move the reticle; Space cuts the nearest rope."
+        },
+        {
+          "tZh": "工具",
+          "bZh": "切割有次数上限；冻结可短暂减速机关；挂钩能把坠落中的目标临时吊住。数字键 1/2/3 切换。",
+          "tEn": "Tools",
+          "bEn": "Cuts are limited. Freeze slows hazards briefly. Hook suspends a falling pod for a moment. Keys 1/2/3 switch tools."
+        },
+        {
+          "tZh": "计分",
+          "bZh": "共 60 个手写关卡，之后 61 起进入程序化无限章（每 20 关提升难度，种子固定可复现），另有每日挑战。救下全部目标即过关，剩余切绳与时间会转化为分数，累计总分计入排行榜。",
+          "tEn": "Scoring",
+          "bEn": "60 handcrafted levels followed by procedural endless chapters from 61 (difficulty rises every 20 levels with a fixed reproducible seed), plus a daily challenge. Rescue every pod to clear; spare cuts and time become score, added to your career total."
+        }
+      ]
+    },
+    "bridge": {
+      "nameEn": "Bridge Builder",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "用有限预算在峡谷上搭一座真实桁架桥，让卡车从左岸安全驶到右岸。后面跨度更大、车更重、预算更紧。",
+          "tEn": "Objective",
+          "bEn": "Build a real truss bridge across the canyon on a limited budget so the truck can drive from the left bank to the right. Later levels stretch the span, add weight and tighten the budget."
+        },
+        {
+          "tZh": "建造",
+          "bZh": "空白处拖拽放置节点（自动吸附网格）；从一个节点拖到另一个节点架梁。删除模式可移除节点或梁，撤销可回退一步。超出预算的梁会被拒绝。",
+          "tEn": "Building",
+          "bEn": "Drag on empty ground to place a grid-snapped node; drag node→node to raise a beam. Delete mode removes nodes or beams and undo steps back. Beams that exceed the budget are rejected."
+        },
+        {
+          "tZh": "材料与受力",
+          "bZh": "木、钢、缆索的价格、强度、重量与刚度都不同：木便宜但弱，钢强但贵，缆索只能受拉。每个节点和杆件都进入二维刚度矩阵求解，长度、斜撑与车重都会改变轴力和挠度。杆件颜色由绿到黄到红代表应力比，超过 100% 即断裂；挠度超限同样失败。",
+          "tEn": "Materials & Stress",
+          "bEn": "Wood, steel and cable differ in cost, strength, weight and stiffness: wood is cheap but weak, steel is strong but pricey, cable carries tension only. Nodes and members go into a 2D stiffness matrix; span, bracing and truck weight all change axial force and deflection. Beam colour runs green → yellow → red as the stress ratio rises; past 100% it snaps, and excess deflection also fails."
+        },
+        {
+          "tZh": "计分与编辑器",
+          "bZh": "通关结算显示用时、材料消耗、梁数、材质构成、最大挠度与安全率；材料越省越好，每关单独记录最佳。编辑器里可自由搭桥、试跑，并把自建关卡保存在本地（arcade_bridge_editor_custom）。",
+          "tEn": "Scoring & Editor",
+          "bEn": "Results show time, material used, beam count, material mix, max deflection and safety ratio; spending less is better and each level keeps its own best. The editor lets you build and test freely and saves your custom level locally (arcade_bridge_editor_custom)."
+        }
+      ]
+    },
+    "chess": {
+      "nameEn": "Chess",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "把 AI 的王将死（无法避开被吃）。吃光对方棋子或逼和也算优势。",
+          "tEn": "Objective",
+          "bEn": "Checkmate the AI's king (so it can't escape capture). Capturing all its pieces or forcing a stalemate also counts as an advantage."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "点己方棋子高亮可走格，再点目标格落子；点已选棋子可取消。键盘：方向键移光标、Enter 选子/落子、U 悔棋、H 提示、R 重开；升变时按 Q/R/B/N 直接选择。",
+          "tEn": "Controls",
+          "bEn": "Tap a piece to highlight its legal moves, then tap a target square; tap the selected piece again to cancel. Keyboard: arrows move the cursor, Enter selects/moves, U undo, H hint, R restart; press Q/R/B/N to pick a promotion piece."
+        },
+        {
+          "tZh": "规则",
+          "bZh": "完整国际象棋：兵斜吃直走、马走日、象走斜、车走直、后全向、王一步。支持王车易位、吃过路兵；兵到底线可升变为后 / 车 / 象 / 马。三次重复局面、子力不足、50 回合无进展均判和棋。",
+          "tEn": "Rules",
+          "bEn": "Full chess rules: pawns capture diagonally, knights leap in an L, bishops slide, rooks run straight, queens go anywhere, kings one step. Castling and en passant are supported, and a pawn reaching the last rank can promote to queen, rook, bishop or knight. Threefold repetition, insufficient material and fifty moves without progress are draws."
+        },
+        {
+          "tZh": "计分",
+          "bZh": "吃子按兵 1 / 马 3 / 象 3 / 车 5 / 后 9 计分，将死再 +10。四档 AI：简单随机 / 中等 2 层 / 困难 4 层 / 大师 5 层（alpha-beta + 静态搜索 + 时间预算）。双方各有时钟，超时判负。",
+          "tEn": "Scoring",
+          "bEn": "Captures score pawn 1 / knight 3 / bishop 3 / rook 5 / queen 9, plus 10 for checkmate. Four AI tiers: Easy random / Normal 2 ply / Hard 4 ply / Master 5 ply (alpha-beta + quiescence + time budget). Each side has a clock — flag falls, you lose."
+        }
+      ]
+    },
+    "checkers": {
+      "nameEn": "Checkers",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "人机 8×8 与双人同屏 8×8 遵循英式跳棋；国际跳棋 10×10 使用飞王规则。吃掉对方全部棋子，或让对方无子可走，即可获胜。",
+          "tEn": "Objective",
+          "bEn": "AI 8×8 and local 8×8 follow English draughts; international 10×10 uses flying kings. Capture every enemy piece, or leave the opponent with no legal move, to win."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "点选己方棋子，再点目标格。方向键移动光标，Enter 选中/落子，Esc 取消选择，U 悔棋，R 重开，D 求和。模式切换会立即重开。",
+          "tEn": "Controls",
+          "bEn": "Tap one of your pieces, then tap a target square. Arrow keys move the cursor, Enter selects or moves, Esc clears the selection, U undoes, R restarts, D offers a draw. Switching modes restarts at once."
+        },
+        {
+          "tZh": "规则",
+          "bZh": "英式：兵斜进一步，只能前进；跳吃可向前或向后，有跳必跳；跳吃链全部结束后才在底线升王，王四向各走一步。国际 10×10：兵斜进且可后退吃；升王后王可任意距离滑行与飞吃；有跳必跳。",
+          "tEn": "Rules",
+          "bEn": "English: men step one square diagonally forward; captures go forwards or backwards and are mandatory; promotion happens only after the whole jump chain ends, and kings move one square in any diagonal direction. International 10×10: men step forward and may capture backwards; kings slide and capture at any distance; jumps are mandatory."
+        },
+        {
+          "tZh": "计分与残局",
+          "bZh": "每吃一子 +1，升王 +2，获胜 +5。连续 50 手无吃子判和。求和时 AI 领先会拒绝、落后或均势会接受；均势且久无吃子时 AI 也可能主动提议和棋。残局题库红先 2–4 步必胜，答对自动记录进度。",
+          "tEn": "Scoring & Puzzles",
+          "bEn": "+1 per capture, +2 per crowning, +5 for a win. Fifty moves without a capture is a draw. When you offer a draw, the AI declines while ahead and accepts when behind or level; when level and quiet for long, the AI may also offer one. Puzzle studies are red-to-move wins in 2–4 moves, and progress is saved automatically."
+        }
+      ]
+    },
+    "gomoku": {
+      "nameEn": "Gomoku",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "黑白双方轮流落子，先连成五子者胜；开启禁手后，黑棋长连、双四、双三会直接判负",
+          "tEn": "Objective",
+          "bEn": "Take turns placing stones; the first to make five in a row wins. With the foul rule on, black loses instantly on an overline, double four, or double three"
+        },
+        {
+          "tZh": "操作",
+          "bZh": "点击或轻触交叉点落子；方向键移动光标，Enter/Space 落子，U 悔棋，R 重开，Esc 取消",
+          "tEn": "Controls",
+          "bEn": "Tap an intersection to place a stone. Arrow keys move the cursor, Enter/Space places, U undoes, R restarts, Esc cancels"
+        },
+        {
+          "tZh": "模式",
+          "bZh": "人机三档（简单/中等/困难）会按棋型搜索应手；残局挑战收录十二道黑先三手内必胜题",
+          "tEn": "Modes",
+          "bEn": "Three AI levels (Easy/Medium/Hard) search real patterns. Puzzle mode has twelve black-to-move wins within three moves"
+        }
+      ]
+    },
+    "reversi": {
+      "nameEn": "Reversi",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "终局子多者胜；落子必须夹住并翻转对方棋子",
+          "tEn": "Objective",
+          "bEn": "Most discs on the board at the end wins; a move must outflank and flip the opponent's discs"
+        },
+        {
+          "tZh": "操作",
+          "bZh": "点击高亮格落子；无棋可走自动跳过",
+          "tEn": "Controls",
+          "bEn": "Tap a highlighted square to place a disc; no legal moves means the turn is skipped automatically"
+        },
+        {
+          "tZh": "模式",
+          "bZh": "可双人对弈，或与 AI 人机对战",
+          "tEn": "Modes",
+          "bEn": "Play two-player locally, or battle the AI"
+        }
+      ]
+    },
+    "fourline": {
+      "nameEn": "Four in a Row",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "率先让自己的棋子在横、竖或斜方向连成 4 子。先手首回合只能落中间三列。",
+          "tEn": "Objective",
+          "bEn": "Be the first to line up four in a row, column or diagonal. On the opening move, the first player may only drop in the middle three columns."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "点击或触屏选列落子；←/→ 选列，空格/回车落子，R 重开，Esc 暂停。窄屏每列命中区仍不小于 44px。",
+          "tEn": "Controls",
+          "bEn": "Click or tap a column to drop. ←/→ picks a column, Space/Enter drops, R restarts, Esc pauses. Each column keeps a 44px+ hit area on narrow screens."
+        },
+        {
+          "tZh": "模式与计分",
+          "bZh": "四档 AI：简单、中等、困难、专家（限时迭代深搜）。AI 与双人每局交替先手；双人对战不计入排行榜；每日残局按日期确定性出题，限手数解出并记录连续天数。",
+          "tEn": "Modes & Scoring",
+          "bEn": "Four AI levels: Easy, Normal, Hard and Expert (time-budgeted iterative deepening). AI and local duel alternate the first player each round. Local duel never enters the leaderboard. The daily puzzle is date-deterministic and records solved days and streaks."
+        }
+      ]
+    },
+    "sectorsiege": {
+      "nameEn": "",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "选仙子或修士入世。按住己方据点拖向相邻地块派弟子，到达时兵力强者占领。全图共有 144 个据点、九大片区分步解锁，打通九区后开启全域会战。",
+          "tEn": "Goal",
+          "bEn": "Choose a cultivator and drag from your own post to a neighbour to send disciples — the stronger force takes it. There are 144 posts across nine regions; clear all nine to unlock the Grand Campaign."
+        },
+        {
+          "tZh": "山河与地形",
+          "bZh": "森林连片成秘境（产出低、防御高）；山岭难以攻克，只有关隘可穿越；河流阻断两岸，仅渡口可渡。地形还影响产兵与行军速度。",
+          "tEn": "Terrain & Rivers",
+          "bEn": "Forests form hidden realms (low yield, high defence); mountains are hard to take and only passable at mountain gates; rivers block movement except at fords. Terrain also changes production and marching speed."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "按住己方据点拖向相邻地块即全军出击，拖拽时实时显示「可占领 / 兵力不足」预估；空白处拖动平移，双指捏合或双击缩放，右下角 ＋ − ⊙ 也可缩放复位。顶部可暂停，切到后台会自动暂停；手机开战自动进入全屏，点顶部「退出」返回。",
+          "tEn": "Controls",
+          "bEn": "Drag from your post to a neighbouring cell to send ALL disciples — a live estimate shows whether you will capture it. Drag empty land to pan, pinch or double-tap to zoom, or use ＋ − ⊙ at bottom-right. Tap the top bar to pause; leaving the tab pauses automatically. Battles go fullscreen on mobile — tap Exit at the top to leave."
+        },
+        {
+          "tZh": "宗门",
+          "bZh": "青云宗对血魔教、万妖谷、天机阁、散修盟、昆仑派、碧游宫。占领全部敌方据点即胜。",
+          "tEn": "Factions",
+          "bEn": "Azure Cloud Sect against Blood Demon, Ten Thousand Beasts, Heavenly Mechanism, Rogue Cultivators, Kunlun and Biyou Palace. Capture every enemy post to win."
+        }
+      ]
+    },
+    "towerdefense": {
+      "nameEn": "Tower Defense",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "敌人沿着路径从起点走向基地，建造防御塔消灭它们，守住 30 波；第 10/20/30 波是 Boss 波。",
+          "tEn": "Objective",
+          "bEn": "Enemies march from the path start toward your base. Build towers to stop them and survive 30 waves; waves 10/20/30 are boss waves."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "点下方塔类型选中，再点路径旁空格建塔；点已有塔可升级/选择分支/出售。键盘 1-6 选塔、方向键移动光标、Enter 放置、U 升级、S 出售、空格开始/暂停。",
+          "tEn": "Controls",
+          "bEn": "Pick a tower type, then tap an empty cell to build; tap a tower to upgrade/choose a branch/sell. Keys 1-6 select, arrows move the cursor, Enter places, U upgrades, S sells, Space starts/pauses."
+        },
+        {
+          "tZh": "塔种",
+          "bZh": "电塔近距高频 · 狙击塔远射重击 · 冰塔减速 40% · 毒塔叠层持续伤害 · 炮塔范围溅射 · 聚能塔慢速重炮。每种塔 3 级，2 级后可选择两条分支。",
+          "tEn": "Towers",
+          "bEn": "Tesla: fast close-range · Sniper: long-range heavy · Ice: 40% slow · Poison: stacking damage over time · Cannon: splash · Battery: slow heavy cannon. Each tower has 3 levels; at level 2 choose one of two branches."
+        },
+        {
+          "tZh": "敌人",
+          "bZh": "新增疾行者、重甲车、护盾兵、治疗者、分裂体与精英卫士；Boss 拥有护甲、护盾、召唤或减速免疫等机制。",
+          "tEn": "Enemies",
+          "bEn": "New runners, juggernauts, shield troopers, medics, splitters and elite guards; bosses bring armor, shields, summons or slow immunity."
+        },
+        {
+          "tZh": "计分",
+          "bZh": "击杀 +10 分（Boss +150），每守住一波 +100 分，通关额外 +500；最高分与最高波次会存档。",
+          "tEn": "Scoring",
+          "bEn": "Kills +10 (boss +150), each wave cleared +100, victory bonus +500; best score and best wave are saved."
+        }
+      ]
+    },
+    "tactics": {
+      "nameEn": "Tactics",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "回合制战棋：指挥你的小队，歼灭敌方全部单位。3 章 9 关，第 6、9 关有 Boss。每回合每个单位只能移动一次 + 行动一次，移动后不可再次移动。",
+          "tEn": "Objective",
+          "bEn": "Turn-based tactics: wipe out every enemy unit. 3 chapters, 9 levels; bosses at levels 6 and 9. Each unit moves once and acts once per turn — no second move after moving."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "点击己方单位(青)选中 → 蓝色格可移动、红色格可攻击。先点蓝格移动，再点敌人攻击；同一单位一回合只能移动一次，移动后不能取消再移动。点「结束回合」让全部敌人依次行动。键盘：方向键移光标、回车选择、Esc 取消、空格结束回合。",
+          "tEn": "Controls",
+          "bEn": "Tap a friendly unit (cyan) → blue cells move, red cells attack. Move first, then attack; each unit moves only once per turn and cannot move again after cancelling. End Turn lets every enemy act in sequence. Keyboard: arrows move the cursor, Enter selects, Esc cancels, Space ends the turn."
+        },
+        {
+          "tZh": "兵种与地形",
+          "bZh": "剑士 近战/残血狂暴 · 弓箭手 射程3 · 法师 射程2 · 骑兵 坦克/冲锋 · 火枪手 射程3穿甲。克制：剑士克弓、弓克法、法克剑(+2)。高地(▲)攻击+1、远程+1射程；森林(❖)减伤2并更难命中。攻击有命中率、伤害浮动与暴击，近战可反击。",
+          "tEn": "Units & Terrain",
+          "bEn": "Sword: melee/berserk when low · Archer: range 3 · Mage: range 2 · Knight: tank/charge · Gunner: range 3 + armor-piercing. Counters: Sword > Archer, Archer > Mage, Mage > Sword (+2). High ground (▲): +1 ATK and +1 range for ranged; Forest (❖): -2 damage and harder to hit. Attacks have hit chance, damage variance and crits; melee units may counter."
+        }
+      ]
+    },
+    "bowling": {
+      "nameEn": "Bowling",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "10 帧标准保龄球：每帧最多两次投球，一次击倒 10 瓶为 Strike，两投清瓶为 Spare，第 10 帧追加投球。单局冲最高分，锦标赛连打 3 局累计系列分。",
+          "tEn": "Objective",
+          "bEn": "Standard 10-frame bowling: two throws per frame, all 10 pins on the first throw is a Strike, clearing them in two throws is a Spare, and the 10th frame grants bonus throws. Play a single game for BEST, or a 3-game tournament for series total."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "按住球道或按钮蓄力，左右拖动调整角度，松开发球。键盘 ← → 调角度、↑ ↓ 调旋转，按住空格蓄力、松开投出，P 暂停；数字 1/2/3 换球、4/5/6 换油道。",
+          "tEn": "Controls",
+          "bEn": "Hold the lane or button to charge, drag left/right to aim, release to throw. Keys: ← → aim, ↑ ↓ spin, hold Space to charge and release to throw, P pauses. Keys 1/2/3 switch balls, 4/5/6 switch oil patterns."
+        },
+        {
+          "tZh": "计分",
+          "bZh": "Strike = 10 + 下两投，Spare = 10 + 下一投；每局逐帧累计，第 10 帧按规则补球。球重影响质量、球速、旋转与碰撞偏转；油道影响油量、速度衰减与钩球，10 帧内油面会逐渐破坏、后段更易起钩。",
+          "tEn": "Scoring",
+          "bEn": "Strike = 10 + next two throws, Spare = 10 + next throw. Frames accumulate as you play, and the 10th frame follows bonus-throw rules. Ball weight changes mass, speed, revs and collision deflection; oil patterns change oil volume, speed decay and hook, while lane oil breaks down across the 10 frames and hooks more late."
+        }
+      ]
+    },
+    "billiards": {
+      "nameEn": "Billiards",
+      "steps": [
+        {
+          "tZh": "目标",
+          "bZh": "标准 8 球：开球后先合法进球者确定分组（全色 1–7 或花色 9–15），清空己方组后打进 8 号球获胜；8 号提前落袋判负。",
+          "tEn": "Objective",
+          "bEn": "Eight-ball: the first legal pot after the break sets the groups (solids 1–7 or stripes 9–15). Clear your group, then sink the 8 to win; an early 8 loses the rack."
+        },
+        {
+          "tZh": "操作",
+          "bZh": "拖动球桌瞄准，按住击球键蓄力后松开发射；方向键微调，空格击球，S 切换加塞。",
+          "tEn": "Controls",
+          "bEn": "Drag the table to aim, hold the shoot button to charge and release to fire. Arrows fine-tune, Space shoots, S cycles spin."
+        },
+        {
+          "tZh": "计分",
+          "bZh": "每颗目标球 +1 分，清空己方花色 +5，打进 8 号 +3；犯规 -1 且对手获得自由球。单人模式结算提交最高分。",
+          "tEn": "Scoring",
+          "bEn": "+1 per object ball, +5 for clearing your group, +3 for the 8. A foul costs -1 and gives ball in hand. Solo runs submit the score."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">桥梁搭建 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 桥梁搭建：用有限的木板搭出能承重的桥，让小球稳稳滚到对岸。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/bridge/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="桥梁搭建 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 桥梁搭建：用有限的木板搭出能承重的桥，让小球稳稳滚到对岸。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/bridge/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="桥梁搭建 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 桥梁搭建：用有限的木板搭出能承重的桥，让小球稳稳滚到对岸。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261218a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261218a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "桥梁搭建",
+  "url": "https://game.netcn.org/games/bridge/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 桥梁搭建：用有限的木板搭出能承重的桥，让小球稳稳滚到对岸。 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261218a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261218a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261218a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261218a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261218a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261218a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261218a2">
+  <style>
+    .br-wrap { padding: 12px 10px 20px; width: min(620px, 100%); text-align: center; }
+    .br-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 8px; }
+    .br-tab { font-family: inherit; font-size: 11px; padding: 7px 11px; border-radius: 7px; border: 1px solid rgba(24,32,52,0.16); background: rgba(24,32,52,0.05); color: var(--text-dim); cursor: pointer; }
+    .br-tab.active { color: var(--neon-cyan); border-color: rgb(var(--nc-cyan-rgb) / 0.6); background: rgb(var(--nc-cyan-rgb) / 0.1); box-shadow: var(--ui-shadow); }
+    .br-tab:disabled { opacity: 0.4; }
+    .br-hud { flex: 1 1 240px; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 3px 9px; font-size: 11px; color: var(--text-dim); }
+    .br-hud b { color: var(--neon-cyan); font-family: var(--font-pixel); font-size: 11px; }
+    .br-hud .bad b { color: var(--neon-pink); }
+    .br-matbar { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
+    .br-mat { flex: 1 1 92px; display: flex; align-items: center; gap: 6px; padding: 6px 8px; border-radius: 8px;
+      border: 1px solid rgba(24,32,52,0.15); background: rgba(24,32,52,0.045); color: var(--text); cursor: pointer;
+      font-family: inherit; text-align: left; }
+    .br-mat i { width: 9px; height: 9px; border-radius: 50%; flex: 0 0 9px; box-shadow: 0 0 8px currentColor; }
+    .br-mat span { font-size: 11px; }
+    .br-mat em { margin-left: auto; font-size: 10px; font-style: normal; color: var(--text-dim); white-space: nowrap; }
+    .br-mat.active { border-color: rgb(var(--nc-cyan-rgb) / 0.65); background: rgb(var(--nc-cyan-rgb) / 0.12); box-shadow: var(--ui-shadow); }
+    .br-editorbar { display: none; gap: 6px; flex-wrap: wrap; }
+    .br-res-stats .br-tip { font-size: 11px; color: var(--neon-yellow); }
+    .br-lv.done { border-color: rgb(var(--nc-green-rgb) / 0.5); }
+    .br-canvas { display: block; width: 100% !important; max-width: 600px; height: auto !important; margin: 0 auto; border-radius: 12px; background: #040816; touch-action: none; box-shadow: var(--ui-shadow); }
+    .br-msg { min-height: 18px; font-size: 12px; color: var(--neon-green); margin: 6px 0 2px; line-height: 1.5; }
+    .br-actions { display: flex; flex-wrap: wrap; gap: 7px; justify-content: center; margin-top: 6px; }
+    .br-btn { font-family: inherit; font-size: 11px; padding: 8px 12px; border-radius: 7px; border: 1px solid rgba(24,32,52,0.20); background: rgba(24,32,52,0.05); color: var(--text); cursor: pointer; }
+    .br-btn:hover { border-color: var(--neon-cyan); box-shadow: var(--ui-shadow); }
+    .br-btn.green { color: var(--neon-green); border-color: rgb(var(--nc-green-rgb) / 0.55); }
+    .br-btn:disabled { opacity: 0.45; }
+    .br-overlay { z-index: 9800; }
+    .br-overlay .br-panel { background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2)); border: 1px solid rgb(var(--nc-cyan-rgb) / 0.3); border-radius: 16px; padding: 22px 18px; width: min(430px, 94vw); box-shadow: var(--ui-shadow); }
+    .br-title { font-family: var(--font-pixel); font-size: 15px; line-height: 1.6; color: var(--neon-cyan); margin-bottom: 14px; letter-spacing: 1px; }
+    .br-title.win { color: var(--neon-green); text-shadow: 0 0 14px rgb(var(--nc-green-rgb) / 0.55); }
+    .br-title.fail { color: var(--neon-pink); text-shadow: 0 0 14px rgb(var(--nc-pink-rgb) / 0.5); }
+    .br-res-stats { display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: var(--text-dim); margin-bottom: 16px; line-height: 1.6; }
+    .br-res-stats b { color: var(--neon-yellow); font-family: var(--font-pixel); font-size: 13px; }
+    .br-res-btns { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+    .br-lv-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 16px; }
+    .br-lv { position: relative; padding: 12px 4px; border-radius: 9px; border: 1px solid rgb(var(--nc-cyan-rgb) / 0.28); background: rgb(var(--nc-cyan-rgb) / 0.05); color: var(--text); cursor: pointer; font-family: inherit; display: flex; flex-direction: column; gap: 4px; align-items: center; }
+    .br-lv.cur { box-shadow: 0 0 0 2px var(--neon-cyan); }
+    .br-lv.locked { opacity: 0.45; cursor: not-allowed; }
+    .br-lv-n { font-family: var(--font-pixel); font-size: 12px; color: var(--neon-cyan); }
+    .br-lv-m { font-size: 10px; color: var(--text-dim); }
+    .br-lv-l { font-size: 11px; color: var(--text-dim); }
+    .br-tab { min-height: 44px; }
+    .br-btn { min-height: 44px; }
+    .br-mat { min-height: 44px; }
+    @media (max-width: 480px) {
+      .br-wrap { padding-left: 6px; padding-right: 6px; }
+      .br-hud { flex: 1 1 100%; justify-content: center; font-size: 9.5px; }
+      .br-bar { gap: 5px; }
+      .br-tab, .br-btn { font-size: 11px; padding: 9px 11px; min-height: 44px; min-width: 44px; }
+      .br-actions { gap: 5px; }
+      .br-mat { min-height: 44px; flex-wrap: wrap; }
+      .br-mat em { display: block; margin-left: 0; width: 100%; font-size: 9.5px; }
+      .br-lv { min-height: 62px; }
+    }
+  </style>
+</head>
+<body data-game-id="bridge" data-game-title="桥梁搭建" data-best-mode="min">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">桥梁搭建</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">桥梁搭建：用有限的木板搭出能承重的桥，让小球稳稳滚到对岸。 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>目标</h3><p>用有限预算在峡谷上搭一座真实桁架桥，让卡车从左岸安全驶到右岸。后面跨度更大、车更重、预算更紧。</p></li><li><h3>建造</h3><p>空白处拖拽放置节点（自动吸附网格）；从一个节点拖到另一个节点架梁。删除模式可移除节点或梁，撤销可回退一步。超出预算的梁会被拒绝。</p></li><li><h3>材料与受力</h3><p>木、钢、缆索的价格、强度、重量与刚度都不同：木便宜但弱，钢强但贵，缆索只能受拉。每个节点和杆件都进入二维刚度矩阵求解，长度、斜撑与车重都会改变轴力和挠度。杆件颜色由绿到黄到红代表应力比，超过 100% 即断裂；挠度超限同样失败。</p></li><li><h3>计分与编辑器</h3><p>通关结算显示用时、材料消耗、梁数、材质构成、最大挠度与安全率；材料越省越好，每关单独记录最佳。编辑器里可自由搭桥、试跑，并把自建关卡保存在本地（arcade_bridge_editor_custom）。</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../circuit/">电路连接</a></li><li><a href="../curling/">冰壶</a></li><li><a href="../sokoban/">推箱子</a></li><li><a href="../maze/">迷宫</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">Bridge Builder — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Objective</h3><p>Build a real truss bridge across the canyon on a limited budget so the truck can drive from the left bank to the right. Later levels stretch the span, add weight and tighten the budget.</p></li><li><h3>Building</h3><p>Drag on empty ground to place a grid-snapped node; drag node→node to raise a beam. Delete mode removes nodes or beams and undo steps back. Beams that exceed the budget are rejected.</p></li><li><h3>Materials &amp; Stress</h3><p>Wood, steel and cable differ in cost, strength, weight and stiffness: wood is cheap but weak, steel is strong but pricey, cable carries tension only. Nodes and members go into a 2D stiffness matrix; span, bracing and truck weight all change axial force and deflection. Beam colour runs green → yellow → red as the stress ratio rises; past 100% it snaps, and excess deflection also fails.</p></li><li><h3>Scoring &amp; Editor</h3><p>Results show time, material used, beam count, material mix, max deflection and safety ratio; spending less is better and each level keeps its own best. The editor lets you build and test freely and saves your custom level locally (arcade_bridge_editor_custom).</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../circuit/">电路连接</a></li><li><a href="../curling/">冰壶</a></li><li><a href="../sokoban/">推箱子</a></li><li><a href="../maze/">迷宫</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261218a2"></script>
+  <script src="../../kit/game-storage.js?v=20261218a2"></script>
+  <script src="../../kit/game-input.js?v=20261218a2"></script>
+  <script src="../../kit/game-loop.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261218a2"></script>
+  <script src="bridge-i18n.js?v=20261218a2"></script>
+  <script src="../../games.js?v=20261218a2"></script>
+  <script src="../../kit/game-extras.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261218a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261218a2"></script>
+  <script src="../../kit/game-shell.js?v=20261218a2"></script>
+  <script src="bridge-physics.js?v=20261218a2"></script>
+  <script src="bridge.js?v=20261218a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261218a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261218a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261218a2"></script>
+  <script src="../../shell/shell.js?v=20261218a2"></script>
+</body>
+</html>

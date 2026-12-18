@@ -1,0 +1,131 @@
+/* ============================================================
+   kit/pageskin.css — 皮肤层（唯一主题出口）
+   ------------------------------------------------------------
+   职责（迁移契约 §4.4）：
+   1) 定义全部可换视觉的 --skin-* 变量（霓虹色/纸感色/字体栈/圆角/边框）。
+   2) 把游戏页共享的硬编码色值映射到 --skin-* 变量，
+      默认皮肤 = 现状（霓虹暗黑）；换站 = 复制本文件改一组变量。
+   3) kit.css 的组件层只消费 --skin-*，不出现裸色值。
+   ------------------------------------------------------------
+   命名约定：--skin-<角色>（不写死色相），组件层通过 var(--skin-*) 引用。
+   色值来源：assets/css/theme.css 霓虹暗黑 tokens（现状默认）。
+   ============================================================ */
+
+:root {
+  /* ---------- 背景 ---------- */
+  --skin-bg-deep: #0a0a12;
+  --skin-bg-panel: #12121f;
+  --skin-bg-panel-2: #181830;
+
+  /* ---------- 霓虹主色（6 支） ---------- */
+  --skin-neon-cyan: #00f0ff;
+  --skin-neon-pink: #ff2d95;
+  --skin-neon-green: #39ff14;
+  --skin-neon-yellow: #ffe600;
+  --skin-neon-purple: #b967ff;
+  --skin-neon-orange: #ff9f1c;
+
+  /* ---------- 文字 ---------- */
+  --skin-text-main: #e8e8f0;
+  --skin-text-dim: #8a8aa0;
+
+  /* ---------- 强调色（与 neon-cyan 同源，组件层主强调） ---------- */
+  --skin-accent: var(--skin-neon-cyan);
+  --skin-on-accent: #04121a;
+
+  /* ---------- 边框 / 舞台 ---------- */
+  --skin-border: rgba(0, 240, 255, 0.25);
+  --skin-border-soft: rgba(0, 240, 255, 0.12);
+  --skin-stage: #ffffff;
+  --skin-stage-2: #f4f6fa;
+  --skin-stage-line: rgba(24, 32, 52, 0.12);
+
+  /* ---------- 字体栈 ---------- */
+  --skin-font-pixel: 'Netcn Arcade', 'Fusion Pixel', 'Microsoft YaHei', 'PingFang SC', monospace;
+  --skin-font-body: 'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif;
+
+  /* ---------- 圆角 ---------- */
+  --skin-radius: 10px;
+  --skin-radius-sm: 6px;
+  --skin-radius-card: 12px;
+  --skin-radius-lg: 14px;
+  --skin-radius-pill: 999px;
+
+  /* ---------- 阴影（纸感/发光可换） ---------- */
+  --skin-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+  --skin-shadow-up: 0 6px 18px rgba(16, 24, 40, 0.09);
+  --skin-glow: 0 0 8px rgba(0, 240, 255, 0.25);
+
+  /* ---------- RGB 三元组（alpha 变体用） ---------- */
+  --skin-cyan-rgb: 0 240 255;
+  --skin-purple-rgb: 185 103 255;
+  --skin-pink-rgb: 255 45 149;
+  --skin-green-rgb: 57 255 20;
+  --skin-yellow-rgb: 255 230 0;
+  --skin-orange-rgb: 255 159 28;
+}
+
+/* ---------- 亮色皮肤（现状纸感：html.theme-daylight / data-theme=light 由壳层驱动） ----------
+   组件层只消费 --skin-*，壳层切主题时变量整体翻转，无需改组件 CSS。 */
+html.theme-daylight {
+  --skin-bg-deep: #f2ead8;
+  --skin-bg-panel: #fdf8ec;
+  --skin-bg-panel-2: #f0e6cd;
+  --skin-neon-cyan: #155e96;
+  --skin-neon-pink: #b04355;
+  --skin-neon-green: #2b7249;
+  --skin-neon-yellow: #9e6f0e;
+  --skin-neon-purple: #6f50ab;
+  --skin-neon-orange: #b45309;
+  --skin-text-main: #3a332b;
+  --skin-text-dim: #6e6454;
+  --skin-accent: #2d7dd2;
+  --skin-on-accent: #ffffff;
+  --skin-border: rgba(122, 91, 184, 0.28);
+  --skin-border-soft: rgba(122, 91, 184, 0.12);
+  --skin-stage: #ffffff;
+  --skin-stage-2: #f4f6fa;
+  --skin-stage-line: rgba(24, 32, 52, 0.12);
+  --skin-cyan-rgb: 21 94 150;
+  --skin-purple-rgb: 111 80 171;
+  --skin-pink-rgb: 176 67 85;
+  --skin-green-rgb: 43 114 73;
+  --skin-yellow-rgb: 158 111 14;
+  --skin-orange-rgb: 180 83 9;
+}
+
+/* ---------- 深色态（家族壳层 data-theme=dark / .dark 驱动；与现状一致） ----------
+   深色下舞台为深灰卡片，霓虹色提亮。 */
+html[data-theme="dark"],
+html.dark,
+.dark {
+  --skin-bg-deep: #121821;
+  --skin-bg-panel: #232c3e;
+  --skin-bg-panel-2: #2b3549;
+  --skin-neon-cyan: #c0a8ff;
+  --skin-neon-pink: #f7a8c6;
+  --skin-neon-green: #86e3bb;
+  --skin-neon-yellow: #f0cc7c;
+  --skin-neon-purple: #cbb8ff;
+  --skin-neon-orange: #f7b884;
+  --skin-text-main: #eef1f7;
+  --skin-text-dim: #b2bdd0;
+  --skin-accent: var(--skin-neon-cyan);
+  --skin-on-accent: #12041a;
+  --skin-border: rgba(255, 255, 255, 0.14);
+  --skin-border-soft: rgba(255, 255, 255, 0.08);
+  --skin-stage: #1b2130;
+  --skin-stage-2: #232c3e;
+  --skin-stage-line: rgba(255, 255, 255, 0.12);
+  --skin-cyan-rgb: 192 168 255;
+  --skin-purple-rgb: 203 184 255;
+  --skin-pink-rgb: 247 168 198;
+  --skin-green-rgb: 134 227 187;
+  --skin-yellow-rgb: 240 204 124;
+  --skin-orange-rgb: 247 184 132;
+}
+
+/* ---------- 英文界面字体栈（纯拉丁不触发中文像素字体下载） ---------- */
+html[lang="en"] {
+  --skin-font-pixel: 'Netcn Arcade', 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', monospace;
+}

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">四连方块 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 四连方块：七种方块轮流落下，填满一整行就消除，越往后掉得越快。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/blocks/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="四连方块 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 四连方块：七种方块轮流落下，填满一整行就消除，越往后掉得越快。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/blocks/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="四连方块 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 四连方块：七种方块轮流落下，填满一整行就消除，越往后掉得越快。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261218a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261218a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "四连方块",
+  "url": "https://game.netcn.org/games/blocks/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 四连方块：七种方块轮流落下，填满一整行就消除，越往后掉得越快。 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261218a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261218a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261218a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261218a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261218a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261218a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261218a2">
+  <style>
+    .blocks-wrap { position: relative; width: min(360px, 100%); margin: 0 auto; }
+    .blocks-tabs { display: flex; gap: 6px; justify-content: center; margin: 6px 0; }
+    .blocks-tab {
+      flex: 1 1 0; min-height: 44px; min-width: 0; padding: 6px 4px;
+      font-family: var(--font-pixel); font-size: 11px; line-height: 1.5;
+      color: var(--text-dim); background: rgba(24,32,52,.035);
+      border: 1px solid rgba(24,32,52,.14); border-radius: 8px;
+      cursor: pointer; touch-action: manipulation;
+    }
+    .blocks-tab.active {
+      color: var(--neon-cyan); border-color: var(--neon-cyan);
+      background: rgb(var(--nc-cyan-rgb) / .10); box-shadow: var(--ui-shadow);
+    }
+    .blocks-hud {
+      display: flex; gap: 4px; justify-content: space-between;
+      font-size: 11px; color: var(--text-dim); margin: 2px 0 4px;
+    }
+    .blocks-hud span { white-space: nowrap; }
+    .blocks-hud b { font-family: var(--font-pixel); font-size: 12px; color: var(--neon-cyan); text-shadow: 0 0 6px rgb(var(--nc-cyan-rgb) / .5); }
+    .blocks-obj {
+      font-size: 11px; color: var(--neon-yellow); text-align: center;
+      min-height: 16px; line-height: 1.5; margin-bottom: 4px;
+      font-variant-numeric: tabular-nums;
+    }
+    .blocks-layout { display: flex; gap: 6px; justify-content: center; align-items: flex-start; }
+    .blocks-stage { width: min(198px, 52.5vw); min-width: 0; }
+    .blocks-board {
+      display: block; width: 100%; height: auto; aspect-ratio: 1 / 2;
+      background: var(--nc-stage-2); border: 1px solid rgb(var(--nc-cyan-rgb) / .3);
+      border-radius: 8px; box-shadow: var(--ui-shadow);
+      touch-action: none;
+    }
+    .blocks-vs { display: none; width: 70px; flex-direction: column; align-items: center; gap: 2px; }
+    .blocks-layout.vs .blocks-vs { display: flex; }
+    .blocks-vs canvas {
+      display: block; width: 100%; height: auto; aspect-ratio: 1 / 2;
+      background: var(--nc-stage-2); border: 1px solid rgb(var(--nc-pink-rgb) / .35);
+      border-radius: 6px; box-shadow: 0 0 14px rgb(var(--nc-pink-rgb) / .16);
+    }
+    .blocks-side { width: 58px; display: flex; flex-direction: column; align-items: center; gap: 3px; }
+    @media (min-width: 641px) {
+      .blocks-stage { width: min(280px, calc(100vw - 240px)); }
+      .blocks-side { width: 70px; }
+      .blocks-touch { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; max-width: 520px !important; gap: 8px; }
+      .blocks-touch .btn { min-height: 44px; font-size: 12px; }
+    }
+    @media (min-width: 1100px) {
+      main#game-root:has(.blocks-stage) { width: min(860px, calc(100% - 40px)) !important; }
+      .blocks-wrap { width: min(520px, 100%); }
+      .blocks-stage { width: 340px; }
+      .blocks-side { width: 80px; }
+    }
+    .blocks-side canvas {
+      display: block; width: 100%; height: auto; background: var(--nc-stage-2);
+      border: 1px solid rgb(var(--nc-purple-rgb) / .4); border-radius: 6px;
+      box-shadow: 0 0 12px rgb(var(--nc-purple-rgb) / .14);
+    }
+    .blocks-next-label {
+      font-family: var(--font-pixel); font-size: 9.5px; color: var(--neon-purple);
+      text-shadow: 0 0 6px rgb(var(--nc-purple-rgb) / .6);
+    }
+    .blocks-vs-label { font-family: var(--font-pixel); font-size: 9.5px; color: var(--neon-pink); }
+    .blocks-ai-lines { font-size: 10px; color: var(--text-dim); }
+    .blocks-banner {
+      position: absolute; left: 50%; top: 30%; z-index: 4; pointer-events: none;
+      transform: translate(-50%, 8px) scale(.82); opacity: 0;
+      font-family: var(--font-pixel); font-size: 12px; white-space: nowrap;
+      color: var(--neon-yellow); text-shadow: none;
+      padding: 7px 11px; border-radius: 999px;
+      background: var(--nc-stage-2); border: 1px solid currentColor;
+      box-shadow: 0 0 18px currentColor;
+      transition: transform .3s cubic-bezier(.2,1.5,.4,1), opacity .25s ease;
+    }
+    .blocks-banner.show { transform: translate(-50%, 0) scale(1); opacity: 1; }
+    .blocks-quick { display: flex; gap: 8px; justify-content: center; margin: 6px 0; }
+    .blocks-quick .btn { min-height: 44px; min-width: 96px; font-size: 11px; }
+    .blocks-touch {
+      display: none; grid-template-columns: 1fr 1fr; gap: 7px;
+      max-width: 340px; margin: 0 auto;
+    }
+    .blocks-touch .btn {
+      width: 100%; min-height: 46px; font-size: 13px; padding: 6px 0;
+      touch-action: none; user-select: none; -webkit-user-select: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .blocks-touch .btn:active, .blocks-touch .btn.held {
+      background: currentColor; color: #05050c; box-shadow: 0 0 16px currentColor;
+      transform: scale(.97);
+    }
+    .blocks-screen {
+      position: absolute; inset: 0; z-index: 5;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 10px; box-sizing: border-box; overflow-y: auto;
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      border: 1px solid rgb(var(--nc-cyan-rgb) / .24); border-radius: 12px;
+      text-align: center;
+    }
+    .blocks-screen.hidden { display: none; }
+    .blocks-screen-title {
+      font-family: var(--font-pixel); font-size: 15px; line-height: 1.5;
+      color: var(--neon-pink); text-shadow: 0 0 10px rgb(var(--nc-pink-rgb) / .6);
+    }
+    .blocks-screen-sub { font-size: 11px; line-height: 1.6; color: var(--text-dim); max-width: 300px; }
+    .blocks-screen-stats { font-size: 11px; line-height: 1.8; color: var(--text-dim); }
+    .blocks-screen-stats b { color: var(--neon-yellow); font-family: var(--font-pixel); font-size: 11px; }
+    .blocks-btnrow { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+    .blocks-btnrow .btn { min-height: 44px; min-width: 104px; font-size: 11px; }
+    .blocks-levels { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; width: 100%; max-height: 300px; overflow-y: auto; }
+    .blocks-lv {
+      min-height: 52px; padding: 5px 4px; border-radius: 8px;
+      background: rgba(24,32,52,.04); border: 1px solid rgba(24,32,52,.14);
+      color: var(--text-dim); font-family: inherit; font-size: 10px; line-height: 1.5;
+      cursor: pointer; touch-action: manipulation;
+    }
+    .blocks-lv b { display: block; font-family: var(--font-pixel); font-size: 10px; color: var(--neon-cyan); margin-bottom: 2px; }
+    .blocks-lv.done { border-color: rgb(var(--nc-green-rgb) / .55); background: rgb(var(--nc-green-rgb) / .08); }
+    .blocks-lv.done b { color: var(--neon-green); }
+    .blocks-lv.locked { opacity: .42; }
+    @media (max-width: 640px) {
+      .blocks-stage { width: min(224px, 57.5vw); }
+      .blocks-side { width: 54px; }
+      .blocks-layout.vs .blocks-stage { width: min(190px, 49vw); }
+      .blocks-layout.vs .blocks-vs { width: 62px; }
+      #objective { display: none; }
+      .blocks-touch { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; }
+      .blocks-touch .btn { min-height: 44px; padding: 3px 0; font-size: 10px; }
+    }
+
+    @media (max-width: 350px) {
+      .blocks-stage { width: 48vw; }
+      .blocks-vs { width: 64px; }
+      .blocks-side { width: 54px; }
+    }
+  </style>
+</head>
+<body data-game-id="blocks" data-game-title="四连方块" data-best-mode="max">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">四连方块</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">四连方块：七种方块轮流落下，填满一整行就消除，越往后掉得越快。 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>目标</h3><p>堆叠方块，消除完整的一行即得分，别堆到顶部</p></li><li><h3>操作</h3><p>←→ 移动（长按 170ms 后连发）· ↑ 旋转 · ↓ 软降 · 空格 硬降 · C 暂存 · P 暂停；触屏可按住下方按钮</p></li><li><h3>模式</h3><p>经典无尽冲高分；对战 AI 用消行向对手发送垃圾行；战役 8 关各自目标，达标进入下一关</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../snake/">贪吃蛇</a></li><li><a href="../g2048/">2048</a></li><li><a href="../match3/">果冻三连</a></li><li><a href="../tank/">铁壁防线</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">Quad Blocks — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Objective</h3><p>Stack the pieces and clear full lines to score — don&#x27;t let them reach the top</p></li><li><h3>Controls</h3><p>←→ move (hold 170ms for auto-repeat) · ↑ rotate · ↓ soft drop · Space hard drop · C hold · P pause; on touch, hold the on-screen buttons</p></li><li><h3>Modes</h3><p>Classic endless for high scores; VS AI sends garbage by clearing lines; 8 campaign levels each with a goal</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../snake/">贪吃蛇</a></li><li><a href="../g2048/">2048</a></li><li><a href="../match3/">果冻三连</a></li><li><a href="../tank/">铁壁防线</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261218a2"></script>
+  <script src="../../kit/game-storage.js?v=20261218a2"></script>
+  <script src="../../kit/game-input.js?v=20261218a2"></script>
+  <script src="../../kit/game-loop.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261218a2"></script>
+  <script src="blocks-i18n.js?v=20261218a2"></script>
+  <script src="../../games.js?v=20261218a2"></script>
+  <script src="../../kit/game-extras.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261218a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261218a2"></script>
+  <script src="../../kit/game-shell.js?v=20261218a2"></script>
+  <script src="blocks.js?v=20261218a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261218a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261218a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261218a2"></script>
+  <script src="../../shell/shell.js?v=20261218a2"></script>
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">果园合并 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 果园合并：从上方投下水果，相同的两颗碰到就合成更大的一颗。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/fruitmerge/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="果园合并 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 果园合并：从上方投下水果，相同的两颗碰到就合成更大的一颗。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/fruitmerge/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="果园合并 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 果园合并：从上方投下水果，相同的两颗碰到就合成更大的一颗。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261218a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261218a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "果园合并",
+  "url": "https://game.netcn.org/games/fruitmerge/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 果园合并：从上方投下水果，相同的两颗碰到就合成更大的一颗。 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261218a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261218a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261218a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261218a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261218a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261218a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261218a2">
+  <style>
+    .fm-wrap { padding: 12px; width: min(440px, 100%); text-align: center; }
+    .fm-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 10px;
+      font-size: 12px; color: var(--text-dim); margin: 0 2px 4px; }
+    .fm-top b { color: var(--neon-yellow); font-family: var(--font-mono); }
+    .fm-nextlabel { display: inline-flex; align-items: center; gap: 4px; }
+    #fm-next { width: 28px; height: 28px; vertical-align: middle; }
+    .fm-mode { min-height: 0; font-size: 11px; line-height: 1.5; color: var(--neon-cyan); letter-spacing: .3px; margin: 0 2px 6px; }
+    .fm-mode.on { color: var(--neon-cyan); text-shadow: 0 0 8px rgb(var(--nc-cyan-rgb) / .35); }
+    .fm-stage { position: relative; border-radius: 12px; overflow: hidden;
+      box-shadow: 0 0 22px rgb(var(--nc-yellow-rgb) / 0.14), 0 10px 26px rgba(0,0,0,0.4); }
+    .fm-menu {
+      position: absolute; inset: 0; z-index: 5; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 10px; padding: 18px;
+      background: radial-gradient(ellipse at 50% 8%, rgba(47,26,78,.94), rgba(6,8,18,.98));
+      backdrop-filter: blur(3px);
+    }
+    .fm-menu.hidden { display: none; }
+    .fm-menu .nc-mv { width: min(290px, 100%); margin: 0; }
+    .fm-menu-title { font-family: var(--font-pixel); font-size: 13px; line-height: 1.7; color: #ffd8ef; text-align: center; text-shadow: 0 0 12px rgba(255,77,109,.55); }
+    .fm-menu-sub { max-width: 300px; font-size: 11px; line-height: 1.75; color: #cbd8ee; text-align: center; }
+    .fm-menu-start { min-width: 180px; min-height: 46px; margin-top: 2px; }
+    @media (min-width: 641px) {
+      .fm-wrap { width: min(460px, 100%); }
+      .fm-menu .nc-mv { width: min(320px, 100%); }
+    }
+    .fm-canvas { display: block; width: 100%; height: auto; background: #0a0f1e; touch-action: none; max-width: 100%; }
+    .fm-over { position: absolute; inset: 0; display: none; align-items: center; justify-content: center; padding: 18px;
+      background: var(--nc-stage-2); backdrop-filter: blur(4px); }
+    .fm-over.show { display: flex; animation: fmFade .25s ease both; }
+    @keyframes fmFade { from { opacity: 0; } to { opacity: 1; } }
+    .fm-over-box { width: min(300px, 100%); padding: 22px 16px; border-radius: 14px;
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2)); border: 1px solid rgb(var(--nc-pink-rgb) / 0.35);
+      box-shadow: 0 14px 40px rgba(0,0,0,0.6); }
+    .fm-over-title { font-family: var(--font-pixel); font-size: 15px; color: var(--neon-pink); line-height: 1.6; margin-bottom: 10px; }
+    .fm-over-score { font-family: var(--font-mono); font-size: 15px; color: var(--neon-yellow); margin-bottom: 6px; }
+    .fm-over-sub { font-size: 12px; color: var(--text-dim); line-height: 1.7; margin-bottom: 14px; }
+    .fm-over-btns { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+    .fm-over-btns .btn { min-height: 44px; }
+    .fm-controls { display: flex; justify-content: center; gap: 10px; margin: 10px 0 4px; flex-wrap: wrap; }
+    .fm-controls .btn { min-height: 44px; padding: 10px 16px; font-size: 13px; }
+    .fm-msg { min-height: 18px; font-size: 12px; color: var(--neon-green); margin: 6px 0; line-height: 1.5; }
+    .fm-help { font-size: 12px; color: var(--text-dim); line-height: 1.8; margin-top: 10px; text-align: left;
+      background: rgba(24,32,52,0.04); border-radius: 8px; padding: 10px 12px; }
+    @media (max-width: 400px) {
+      .fm-top { font-size: 11px; }
+      .fm-controls .btn { padding: 8px 12px; font-size: 12px; }
+    }
+
+    /* 2026-11-18 手机端：果园合并的罐子改为“按高度定宽”，整罐连底部一起进首屏 */
+    @media (max-width: 640px) {
+      .fm-wrap { padding: 2px 2px 8px; }
+      .fm-top { font-size: 11px; gap: 2px 6px; margin-bottom: 4px; }
+      #fm-next { width: 24px; height: 24px; }
+      .fm-stage {
+        display: flex; align-items: flex-end; justify-content: center;
+        background:
+          radial-gradient(120% 70% at 50% 0%, rgb(var(--nc-purple-rgb) / .16), transparent 60%),
+          linear-gradient(180deg, #0b1020, #070a14);
+        border: 1px solid rgba(255,255,255,.10);
+        box-shadow: inset 0 0 0 1px rgba(0,0,0,.5), 0 10px 26px rgba(0,0,0,.28);
+      }
+      .fm-canvas { width: 100%; height: auto; aspect-ratio: 400 / 560; max-width: 100%; border-radius: 10px; }
+      .fm-controls { margin: 6px 0 2px; gap: 6px; }
+      .fm-controls .btn { min-height: 44px; padding: 7px 12px; font-size: 11.5px; }
+      .fm-msg { min-height: 14px; margin: 3px 0; font-size: 11px; }
+      .fm-help { margin-top: 4px; font-size: 10.5px; line-height: 1.6; }
+    }
+  </style>
+</head>
+<body data-game-id="fruitmerge" data-game-title="果园合并" data-best-mode="max">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">果园合并</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">果园合并：从上方投下水果，相同的两颗碰到就合成更大的一颗。 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>目标</h3><p>投下水果，两个同级水果相碰会合成更大一级。挑战合成终极西瓜！</p></li><li><h3>操作</h3><p>鼠标 / 触摸左右瞄准，点击或按空格投放；← → 移动，P 暂停。</p></li><li><h3>规则</h3><p>已落定的水果顶部一旦触及红色警戒线立即判负；「下一个」在已解锁等级内加权随机，也会出现炸弹果与彩虹果。</p></li><li><h3>计分</h3><p>每次合成按新等级计分；快速连续合成叠加最高 x8 连击倍率，炸弹果引爆与彩虹果合成另有奖励。</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../snake/">贪吃蛇</a></li><li><a href="../g2048/">2048</a></li><li><a href="../blocks/">四连方块</a></li><li><a href="../match3/">果冻三连</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">Orchard Merge — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Objective</h3><p>Drop fruits; two identical fruits that touch merge into the next size. Chase the ultimate watermelon!</p></li><li><h3>Controls</h3><p>Aim with mouse/touch, click or press Space to drop; ← → to move, P to pause.</p></li><li><h3>Rules</h3><p>A landed fruit loses the run the moment its top touches the red line. The next fruit is weighted-random within unlocked ranks, and bomb/rainbow fruits can appear.</p></li><li><h3>Scoring</h3><p>Each merge scores by new rank; fast consecutive merges stack up to an x8 combo multiplier, while bombs and rainbow merges pay bonus points.</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../snake/">贪吃蛇</a></li><li><a href="../g2048/">2048</a></li><li><a href="../blocks/">四连方块</a></li><li><a href="../match3/">果冻三连</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261218a2"></script>
+  <script src="../../kit/game-storage.js?v=20261218a2"></script>
+  <script src="../../kit/game-input.js?v=20261218a2"></script>
+  <script src="../../kit/game-loop.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261218a2"></script>
+  <script src="fruitmerge-i18n.js?v=20261218a2"></script>
+  <script src="../../games.js?v=20261218a2"></script>
+  <script src="../../kit/game-extras.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261218a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261218a2"></script>
+  <script src="../../kit/game-shell.js?v=20261218a2"></script>
+  <script src="fruitmerge.js?v=20261218a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261218a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261218a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261218a2"></script>
+  <script src="../../shell/shell.js?v=20261218a2"></script>
+</body>
+</html>

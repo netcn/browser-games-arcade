@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">推箱子 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 推箱子：把箱子推到目标点，一旦卡进墙角就只能重来。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/sokoban/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="推箱子 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 推箱子：把箱子推到目标点，一旦卡进墙角就只能重来。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/sokoban/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="推箱子 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 推箱子：把箱子推到目标点，一旦卡进墙角就只能重来。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261218a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261218a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "推箱子",
+  "url": "https://game.netcn.org/games/sokoban/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 推箱子：把箱子推到目标点，一旦卡进墙角就只能重来。 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261218a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261218a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261218a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261218a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261218a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261218a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261218a2">
+  <style>
+    .sk-wrap { padding: 14px 12px 22px; width: min(480px, 100%); text-align: center; }
+    .sk-bar { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+    .sk-hud { flex: 1; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 10px; font-size: 11px; color: var(--text-dim); }
+    .sk-hud b { color: var(--neon-cyan); font-family: var(--font-pixel); font-size: 11px; }
+    .sk-btn { font-size: 11px; padding: 7px 10px; border-radius: 7px; background: rgba(24,32,52,0.06); border: 1px solid rgb(var(--nc-cyan-rgb) / 0.28); color: var(--text); cursor: pointer; font-family: inherit; white-space: nowrap; min-height: 44px; min-width: 44px; }
+    .sk-btn:hover { border-color: var(--neon-cyan); box-shadow: var(--ui-shadow); }
+    .sk-btn.tall { height: 44px; min-width: 62px; }
+    .sk-canvas { display: block; width: 100% !important; max-width: 460px; height: auto !important; margin: 0 auto; border-radius: 14px; background: #070b16; box-shadow: var(--ui-shadow); touch-action: none; cursor: pointer; }
+    .sk-msg { min-height: 18px; font-size: 12px; line-height: 1.5; color: var(--neon-pink); margin-top: 6px; }
+    .sk-touch { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 8px; }
+    .sk-side { display: flex; flex-direction: column; gap: 8px; }
+    .sk-overlay .sk-panel { background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2)); border: 1px solid rgb(var(--nc-cyan-rgb) / 0.3); border-radius: 16px; padding: 22px 18px; width: min(400px, 94vw); box-shadow: var(--ui-shadow); }
+    .sk-overlay .btn { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+    .sk-panel-title { font-family: var(--font-pixel); font-size: 15px; line-height: 1.6; color: var(--neon-cyan); margin-bottom: 14px; letter-spacing: 1px; }
+    .sk-panel-title.win { color: var(--neon-green); text-shadow: 0 0 14px rgb(var(--nc-green-rgb) / 0.55); }
+    .sk-panel-title.dead { color: #ff4d6d; text-shadow: 0 0 14px rgba(255,77,109,0.65); }
+    .sk-deadlock-panel { border-color: rgba(255,77,109,0.55) !important; animation: skDeadPulse 1.5s ease-in-out infinite; }
+    @keyframes skDeadPulse {
+      0%, 100% { box-shadow: 0 20px 60px rgba(0,0,0,0.7), 0 0 18px rgba(255,40,80,0.22); }
+      50% { box-shadow: 0 20px 60px rgba(0,0,0,0.7), 0 0 38px rgba(255,40,80,0.55); }
+    }
+    .sk-lv-scroll { max-height: min(58vh, 440px); overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; margin-bottom: 16px; padding-right: 2px; }
+    .sk-chapter { text-align: left; margin-bottom: 12px; }
+    .sk-chapter-title { position: sticky; top: 0; z-index: 1; padding: 6px 2px; margin-bottom: 6px; font-family: var(--font-pixel); font-size: 11px; letter-spacing: 1px; color: var(--neon-purple); background: var(--nc-stage-2); border-bottom: 1px solid rgb(var(--nc-purple-rgb) / 0.22); }
+    .sk-lv-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+    .sk-lvl { position: relative; aspect-ratio: 1; min-height: 44px; border-radius: 9px; border: 1px solid rgb(var(--nc-cyan-rgb) / 0.26); background: rgb(var(--nc-cyan-rgb) / 0.05); color: var(--text); cursor: pointer; font-family: var(--font-pixel); font-size: 13px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; }
+    .sk-lvl.done { border-color: rgb(var(--nc-green-rgb) / 0.55); background: rgb(var(--nc-green-rgb) / 0.08); }
+    .sk-lvl.cur { box-shadow: var(--ui-shadow); }
+    .sk-lvl.locked { opacity: 0.45; cursor: not-allowed; }
+    .sk-lvl-lock { font-size: 11px; color: var(--text-dim); }
+    .sk-lvl-star { font-size: 9.5px; color: var(--neon-green); }
+    .sk-res-stats { display: flex; flex-direction: column; gap: 7px; font-size: 13px; color: var(--text-dim); margin-bottom: 18px; }
+    .sk-res-stats b { color: var(--neon-yellow); font-family: var(--font-pixel); font-size: 13px; }
+    .sk-res-note { display: block; padding-top: 8px; border-top: 1px dashed rgba(24,32,52,0.12); font-size: 11px; line-height: 1.6; }
+    .sk-res-btns { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+    @media (max-width: 420px) {
+      .sk-wrap { padding-left: 6px; padding-right: 6px; }
+      .sk-hud { font-size: 11px; gap: 2px 7px; }
+      .sk-btn { padding: 8px; font-size: 11px; }
+      .sk-lv-grid { gap: 5px; }
+      .sk-lv-scroll { max-height: 54vh; }
+      .sk-chapter-title { font-size: 10px; }
+    }
+  </style>
+</head>
+<body data-game-id="sokoban" data-game-title="推箱子" data-best-mode="min">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">推箱子</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">推箱子：把箱子推到目标点，一旦卡进墙角就只能重来。 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>目标</h3><p>把全部箱子推到发光的目标点上，100 个关卡分 10 章逐步变难。</p></li><li><h3>操作</h3><p>方向键 / WASD 移动，屏幕方向键、滑动与鼠标点击画布同样有效；Z 或 U 撤销一步（可一直撤到开局）。</p></li><li><h3>规则</h3><p>箱子只能推不能拉。R 重来本关，N 进入下一关，P 暂停；检测到无解会弹出提示，可撤销或重来。</p></li><li><h3>计分</h3><p>每关记录最佳步数；只有 100 关全部通关后，才以「各关最佳步数之和」提交排行榜，越少越好。</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../circuit/">电路连接</a></li><li><a href="../curling/">冰壶</a></li><li><a href="../maze/">迷宫</a></li><li><a href="../pipe/">管道连接</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">Sokoban — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Objective</h3><p>Push every box onto a glowing target. 100 levels across 10 chapters get progressively harder.</p></li><li><h3>Controls</h3><p>Arrows / WASD to move; the on-screen pad, swipes and clicking the board work too. Z or U undoes a step (all the way back to the start).</p></li><li><h3>Rules</h3><p>Boxes can only be pushed, never pulled. R restarts the level, N goes to the next one, P pauses. A deadlock warning lets you undo or restart.</p></li><li><h3>Scoring</h3><p>Each level tracks its best moves. Only after clearing all 100 levels is the sum of per-level bests submitted to the leaderboard — lower is better.</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../circuit/">电路连接</a></li><li><a href="../curling/">冰壶</a></li><li><a href="../maze/">迷宫</a></li><li><a href="../pipe/">管道连接</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261218a2"></script>
+  <script src="../../kit/game-storage.js?v=20261218a2"></script>
+  <script src="../../kit/game-input.js?v=20261218a2"></script>
+  <script src="../../kit/game-loop.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261218a2"></script>
+  <script src="sokoban-i18n.js?v=20261218a2"></script>
+  <script src="../../games.js?v=20261218a2"></script>
+  <script src="../../kit/game-extras.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261218a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261218a2"></script>
+  <script src="../../kit/game-shell.js?v=20261218a2"></script>
+  <script src="sokoban.js?v=20261218a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261218a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261218a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261218a2"></script>
+  <script src="../../shell/shell.js?v=20261218a2"></script>
+</body>
+</html>

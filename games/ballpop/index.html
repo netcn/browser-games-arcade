@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">弹珠消消 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 弹珠消消：彩球链沿蛇形路径前进，发射同色球三连消除，连锁消消 + 倒退/爆炸球。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/ballpop/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="弹珠消消 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 弹珠消消：彩球链沿蛇形路径前进，发射同色球三连消除，连锁消消 + 倒退/爆炸球。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/ballpop/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="弹珠消消 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 弹珠消消：彩球链沿蛇形路径前进，发射同色球三连消除，连锁消消 + 倒退/爆炸球。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261218a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261218a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "弹珠消消",
+  "url": "https://game.netcn.org/games/ballpop/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 弹珠消消：彩球链沿蛇形路径前进，发射同色球三连消除，连锁消消 + 倒退/爆炸球。 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261218a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261218a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261218a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261218a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261218a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261218a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261218a2">
+  <style>
+    .bp-wrap { padding: 10px 0 20px; width: min(440px, 100%); margin: 0 auto; text-align: center; }
+    .bp-pick { padding: 14px 8px 6px; }
+    .bp-pick-t {
+      font-family: var(--font-pixel); font-size: 17px; letter-spacing: 2px;
+      color: var(--neon-pink); text-shadow: 0 0 12px rgb(var(--nc-pink-rgb) / 0.55);
+    }
+    .bp-pick-d { font-size: 12px; color: var(--text-dim); line-height: 1.8; margin: 9px 0 12px; }
+    .bp-pick-btns { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+    .bp-pick-btns .mode-btn { flex-direction: column; gap: 4px; padding: 11px 16px; min-width: 92px; min-height: 48px; }
+    .bp-pick-btns small { font-size: 11px; color: var(--text-dim); }
+    .bp-levels-head {
+      margin: 16px 0 0; font-size: 11px; color: var(--text-dim); letter-spacing: 1px;
+      display: flex; align-items: center; justify-content: center; gap: 6px;
+    }
+    .bp-levels-head::before, .bp-levels-head::after {
+      content: ''; width: 26px; height: 1px; background: linear-gradient(90deg, transparent, rgb(var(--nc-cyan-rgb) / 0.5));
+    }
+    .bp-levels-head::after { background: linear-gradient(90deg, rgb(var(--nc-cyan-rgb) / 0.5), transparent); }
+    .bp-level-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 8px; }
+    .bp-lv {
+      min-height: 48px; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      border-radius: 9px; border: 1px solid rgb(var(--nc-cyan-rgb) / 0.28);
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      color: var(--text); font-family: var(--font-pixel); font-size: 11px; cursor: pointer;
+      text-shadow: 0 0 8px rgb(var(--nc-cyan-rgb) / 0.35); padding: 4px 2px;
+    }
+    .bp-lv small { font-family: sans-serif; font-size: 9.5px; color: var(--text-dim); margin-top: 2px; }
+    .bp-lv.boss { border-color: rgba(255,45,90,0.55); color: #ffb0c0; box-shadow: inset 0 0 12px rgba(255,45,90,0.14); }
+    .bp-lv.boss small { color: #ff8ba0; }
+    .bp-lv.final { border-color: rgb(var(--nc-yellow-rgb) / 0.6); color: var(--neon-yellow); }
+    .bp-lv:active { transform: scale(0.97); }
+    .bp-lv:focus-visible { outline: 2px solid var(--neon-yellow); outline-offset: 2px; }
+    .bp-hud {
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 3px 10px;
+      font-size: 11px; color: var(--text-dim); padding: 6px 9px; border-radius: 8px;
+      border: 1px solid rgb(var(--nc-cyan-rgb) / 0.25);
+      background: linear-gradient(90deg, rgb(var(--nc-pink-rgb) / 0.08), rgb(var(--nc-cyan-rgb) / 0.05));
+    }
+    .bp-hud > span { display: inline-flex; align-items: center; gap: 4px; }
+    .bp-hud b { color: var(--neon-cyan); font-family: var(--font-pixel); font-size: 11px; }
+    #bp-shots { color: var(--neon-yellow); }
+    .bp-status { display: flex; justify-content: center; gap: 6px; flex-wrap: wrap; margin-top: 5px; }
+    .bp-chip {
+      font-size: 10px; line-height: 1.4; padding: 3px 8px; border-radius: 999px;
+      border: 1px solid rgba(24,32,52,0.2); background: rgba(24,32,52,0.05);
+      color: var(--text-dim); white-space: nowrap;
+    }
+    .bp-chip b { font-family: var(--font-mono); font-size: 11px; }
+    .bp-chip.special { color: #ffd3a8; border-color: rgb(var(--nc-orange-rgb) / 0.55); background: rgb(var(--nc-orange-rgb) / 0.1); }
+    .bp-chip.slow { color: #9ed6ff; border-color: rgba(90,180,255,0.55); background: rgba(70,150,255,0.1); }
+    .bp-chip.portal { color: #d4b8ff; border-color: rgb(var(--nc-purple-rgb) / 0.55); background: rgb(var(--nc-purple-rgb) / 0.1); }
+    .bp-boss {
+      display: flex; align-items: center; gap: 7px; margin-top: 6px; padding: 4px 8px;
+      border-radius: 8px; border: 1px solid rgba(255,45,90,0.45);
+      background: linear-gradient(90deg, rgba(255,45,90,0.14), rgb(var(--nc-pink-rgb) / 0.04));
+    }
+    .bp-boss-name { font-family: var(--font-pixel); font-size: 9.5px; letter-spacing: 1px; color: #ff9ab0; white-space: nowrap; }
+    .bp-boss-bar {
+      flex: 1; height: 9px; min-width: 54px; border-radius: 6px; overflow: hidden;
+      background: rgba(24,32,52,0.08); box-shadow: inset 0 0 7px rgba(0,0,0,0.7);
+    }
+    .bp-boss-bar i {
+      display: block; height: 100%; width: 100%; border-radius: 6px;
+      background: linear-gradient(90deg, #ff2d55, #ff9f1c 65%, #ffe600);
+      box-shadow: 0 0 10px rgba(255,45,80,0.8); transition: width 0.16s linear;
+    }
+    .bp-boss-hp { font-family: var(--font-mono); font-size: 10px; color: #ffd3b0; min-width: 36px; text-align: right; }
+    .bp-boss-shield {
+      font-size: 9.5px; color: var(--neon-cyan); border: 1px solid rgb(var(--nc-cyan-rgb) / 0.55);
+      border-radius: 4px; padding: 1px 4px; animation: bp-shield 0.8s ease-in-out infinite alternate;
+    }
+    @keyframes bp-shield { from { opacity: 0.55; } to { opacity: 1; } }
+    .bp-stage {
+      position: relative; width: min(400px, 100%); margin: 8px auto 0;
+      filter: drop-shadow(0 0 14px rgb(var(--nc-cyan-rgb) / 0.1));
+    }
+    .bp-canvas {
+      display: block; width: 100%; height: auto; border-radius: 12px;
+      border: 1px solid rgb(var(--nc-cyan-rgb) / 0.28); background: #070713; touch-action: none;
+    }
+    .bp-overlay, .bp-pause {
+      position: absolute; inset: 0; z-index: 5; display: flex; align-items: center; justify-content: center;
+      background: var(--nc-stage-2); border-radius: 12px;
+      -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px);
+    }
+    .bp-card {
+      width: min(300px, 90%); padding: 16px 14px; border-radius: 14px; text-align: center;
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      border: 1px solid rgb(var(--nc-cyan-rgb) / 0.35);
+      box-shadow: var(--ui-shadow);
+    }
+    .bp-card h2 {
+      margin: 0 0 6px; font-family: var(--font-pixel); font-size: 13px;
+      color: var(--neon-pink); text-shadow: 0 0 12px rgb(var(--nc-pink-rgb) / 0.55);
+    }
+    .bp-card h2.win { color: var(--neon-yellow); text-shadow: 0 0 12px rgb(var(--nc-yellow-rgb) / 0.6); }
+    .bp-card p { margin: 0 0 9px; font-size: 11px; color: var(--text-dim); line-height: 1.7; }
+    .bp-stats {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 4px 7px; margin: 8px 0;
+      font-size: 11px; color: var(--text-dim);
+    }
+    .bp-stats span {
+      display: flex; justify-content: space-between; gap: 5px;
+      padding: 4px 7px; background: rgba(24,32,52,0.04); border-radius: 6px;
+    }
+    .bp-stats b { color: var(--neon-yellow); font-family: var(--font-mono); font-size: 11px; }
+    .bp-record {
+      margin: 6px 0 2px; font-size: 11px; color: var(--neon-yellow);
+      text-shadow: 0 0 10px rgb(var(--nc-yellow-rgb) / 0.6); animation: bp-pop 0.5s ease;
+    }
+    @keyframes bp-pop { from { transform: scale(0.8); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+    .bp-card .btn { display: block; width: 100%; margin-top: 7px; min-height: 44px; padding: 10px; }
+    .bp-controls { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 9px 0 3px; }
+    .bp-fire { min-width: 150px; min-height: 52px; padding: 13px 22px; font-size: 13px; border-radius: 12px; }
+    .bp-pause-btn {
+      min-width: 52px; min-height: 52px; padding: 0 15px; border-radius: 12px;
+      display: inline-flex; align-items: center; justify-content: center;
+    }
+    .bp-pause-ic {
+      display: inline-block; width: 16px; height: 18px;
+      border-left: 5px solid var(--neon-cyan); border-right: 5px solid var(--neon-cyan);
+      box-shadow: var(--ui-shadow); border-radius: 2px;
+    }
+    .bp-help { font-size: 11px; color: var(--text-dim); line-height: 1.7; margin-top: 4px; }
+    @media (max-width: 400px) {
+      .bp-hud { font-size: 10px; gap: 3px 8px; padding: 5px 7px; }
+      .bp-hud b { font-size: 10px; }
+      .bp-fire { min-width: 118px; padding: 12px 16px; }
+      .bp-boss-name { font-size: 7px; }
+    }
+  </style>
+</head>
+<body data-game-id="ballpop" data-game-title="弹珠消消" data-best-mode="max">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">弹珠消消</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">弹珠消消：彩球链沿蛇形路径前进，发射同色球三连消除，连锁消消 + 倒退/爆炸球。 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>目标</h3><p>发射彩球与同色球三连即可消除，悬空球会整片脱落；达成每关目标（清空球数、目标分或击破 Boss）即可过关，球阵触底或步数耗尽则失败。</p></li><li><h3>操作</h3><p>鼠标移动瞄准（虚线显示反弹与传送），点击发射；←→ 调角度，空格/回车发射；触屏拖动瞄准、松手发射。</p></li><li><h3>连锁</h3><p>连续几发都消除会累积连击倍率；消除后悬空球脱落额外加分——利用连锁拿高分。</p></li><li><h3>计分</h3><p>每球 +10，连击加倍，掉落球加分，过关有奖励分；炸弹与闪电对 Boss 造成额外伤害。</p></li><li><h3>特殊球</h3><p>每 5 发必出一颗特殊球：炸弹以命中点爆裂清场；闪电沿横竖十字连锁，可继续引爆特殊球；减速让球阵推进速度减半 7 秒。</p></li><li><h3>Boss 与传送门</h3><p>第 5/8/12 关是 Boss 战：每消除 1 球扣 2 点血，炸弹 ×3、闪电 ×2，Boss 护盾期间伤害降至 25%；成对传送门连通弹球与落球，传送带冷却与次数上限，不会无限循环。</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../snake/">贪吃蛇</a></li><li><a href="../g2048/">2048</a></li><li><a href="../blocks/">四连方块</a></li><li><a href="../match3/">果冻三连</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">Ball Pop — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Objective</h3><p>Fire balls to line up 3+ of the same color; loose bubbles drop off. Complete each stage goal (clear count, score target or Boss defeat) to advance — if bubbles touch the bottom or you run out of shots, you lose.</p></li><li><h3>Controls</h3><p>Move the mouse to aim (dashed line shows bounces and portals), click to fire; ←→ adjusts angle, Space/Enter fires; on touch, drag to aim and release to fire.</p></li><li><h3>Chain reaction</h3><p>Consecutive clearing shots build a combo multiplier; after a clear, loose bubbles drop for bonus points — chain them for big scores.</p></li><li><h3>Scoring</h3><p>+10 per ball, combo multiplies, dropped balls add bonuses, stage clears pay a bonus; bombs and lightning deal extra Boss damage.</p></li><li><h3>Special orbs</h3><p>Every 5th shot is a special orb: bombs blast a radius at the impact point; lightning chains across rows and columns and can trigger more specials; slow halves the board advance for 7 seconds.</p></li><li><h3>Boss &amp; portals</h3><p>Stages 5/8/12 are Boss fights: each cleared bubble deals 2 damage, bombs ×3 and lightning ×2, and its shield cuts damage to 25%. Paired portals warp shots and falling bubbles with cooldowns and a use limit — no infinite loops.</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../snake/">贪吃蛇</a></li><li><a href="../g2048/">2048</a></li><li><a href="../blocks/">四连方块</a></li><li><a href="../match3/">果冻三连</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261218a2"></script>
+  <script src="../../kit/game-storage.js?v=20261218a2"></script>
+  <script src="../../kit/game-input.js?v=20261218a2"></script>
+  <script src="../../kit/game-loop.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261218a2"></script>
+  <script src="ballpop-i18n.js?v=20261218a2"></script>
+  <script src="../../games.js?v=20261218a2"></script>
+  <script src="../../kit/game-extras.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261218a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261218a2"></script>
+  <script src="../../kit/game-shell.js?v=20261218a2"></script>
+  <script src="ballpop.js?v=20261218a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261218a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261218a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261218a2"></script>
+  <script src="../../shell/shell.js?v=20261218a2"></script>
+</body>
+</html>

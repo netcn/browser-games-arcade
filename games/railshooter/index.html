@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">轨道射击 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 轨道射击：90 秒内瞄准移动靶，命中越准、连击越多分数越高。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/railshooter/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="轨道射击 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 轨道射击：90 秒内瞄准移动靶，命中越准、连击越多分数越高。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/railshooter/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="轨道射击 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 轨道射击：90 秒内瞄准移动靶，命中越准、连击越多分数越高。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261218a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261218a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "轨道射击",
+  "url": "https://game.netcn.org/games/railshooter/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 轨道射击：90 秒内瞄准移动靶，命中越准、连击越多分数越高。 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261218a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261218a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261218a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261218a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261218a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261218a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261218a2">
+  <style>
+    .rs-wrap { padding: 14px; width: min(620px, 100%); text-align: center; }
+    .rs-hide { display: none !important; }
+    .rs-wrap .btn { min-height: 44px; }
+    .rs-stage { position: relative; }
+    .rs-canvas { display: block; width: 100%; height: auto; border-radius: 10px; background: #05060f;
+      box-shadow: var(--ui-shadow); touch-action: none; cursor: crosshair; max-width: 100%; }
+
+    .rs-hud { display: flex; flex-direction: column; gap: 5px; margin: 0 2px 8px; }
+    .rs-hud-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 10px; }
+    .rs-hud-item { display: inline-flex; align-items: baseline; gap: 4px; font-size: 11px; }
+    .rs-hud-item em { font-style: normal; font-size: 10px; letter-spacing: .04em; color: rgba(150,180,220,.7); }
+    .rs-hud-item b { color: var(--neon-cyan); font-size: 11px; font-weight: 600; font-variant-numeric: tabular-nums; }
+    .rs-gauge { display: flex; align-items: center; gap: 4px; flex: 1 1 92px; min-width: 0; font-size: 10px; }
+    .rs-gauge em { font-style: normal; flex: 0 0 auto; font-size: 10px; color: rgba(150,180,220,.75); }
+    .rs-gauge > span { font-size: 10px; color: var(--text-dim); min-width: 20px; text-align: right; font-variant-numeric: tabular-nums; }
+    .rs-bar { position: relative; flex: 1 1 auto; height: 7px; min-width: 20px; border-radius: 3px;
+      background: rgba(24,32,52,0.08); overflow: hidden; }
+    .rs-bar i { display: block; width: 100%; height: 100%; border-radius: 3px;
+      transform: scaleX(1); transform-origin: left center; }
+    .rs-bar.hp i { background: linear-gradient(90deg, #ff2d95, #ff5c74); }
+    .rs-bar.hp.critical i { background: linear-gradient(90deg, #ff3b5c, #ff8a00); }
+    .rs-bar.armor i { background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2)); }
+    .rs-bar.reload { height: 3px; margin-top: 2px; }
+    .rs-bar.reload i { background: var(--neon-yellow); }
+    .rs-ammo-box { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+    .rs-ammo { font-size: 11px; color: var(--neon-yellow); font-variant-numeric: tabular-nums; }
+    .rs-ammo.low { color: #ff8a00; }
+    .rs-ammo.empty { color: #ff3b5c; }
+
+    .rs-boss { display: flex; align-items: center; gap: 6px; margin: 0 2px; }
+    .rs-boss em { font-style: normal; flex: 0 0 auto; font-family: var(--font-pixel); font-size: 9.5px;
+      color: var(--neon-pink); }
+    .rs-boss .rs-bar { height: 8px; min-width: 40px; }
+    .rs-boss .rs-bar i { background: linear-gradient(90deg, #ff2d95, #ff5c74); }
+    .rs-boss.phase2 .rs-bar i { background: linear-gradient(90deg, #ff2d95, #ff7a00); }
+    .rs-boss .rs-boss-pct { flex: 0 0 auto; font-size: 10px; color: var(--text-dim); min-width: 26px;
+      text-align: right; font-variant-numeric: tabular-nums; }
+    .rs-boss .rs-boss-ph { flex: 0 0 auto; font-family: var(--font-pixel); font-size: 9.5px;
+      color: var(--neon-yellow); min-width: 50px; text-align: right; }
+
+    .rs-msg { min-height: 18px; font-size: 12px; color: var(--neon-green); margin: 7px 0 0; line-height: 1.7; }
+    .rs-screen { position: absolute; inset: 0; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 10px; padding: 12px; box-sizing: border-box;
+      border-radius: 10px; z-index: 2; overflow: auto;
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      border: 1px solid rgb(var(--nc-cyan-rgb) / 0.25); }
+    #rs-menu { justify-content: center; gap: 6px; padding: 8px; background: radial-gradient(ellipse at 50% 18%, rgba(20,38,64,.96), rgba(4,6,14,.98)); border-color: rgb(var(--nc-cyan-rgb) / .38); }
+    #rs-menu .rs-screen-title { color: #dff8ff; text-shadow: 0 0 16px rgb(var(--nc-cyan-rgb) / .75); font-size: 15px; line-height: 1.3; }
+    #rs-menu .rs-screen-sub { color: rgba(198,222,246,.82); font-size: 10px; line-height: 1.5; }
+    #rs-menu .rs-keys { display: none; }
+    #rs-menu .nc-mv { width: min(240px, 100%); margin-bottom: 0; }
+    @media (max-width: 640px) { #rs-menu .rs-screen-sub { display: none; } }
+    @media (min-width: 641px) { #rs-menu .rs-keys { display: block; } #rs-menu .nc-mv { width: min(320px, 100%); } }
+    .rs-screen-title { font-family: var(--font-pixel); font-size: 19px; color: var(--text-main);
+      text-shadow: 0 0 14px rgb(var(--nc-cyan-rgb) / 0.65); line-height: 1.4; }
+    .rs-screen-sub { font-size: 11px; color: var(--text-dim); line-height: 1.7; max-width: 380px; }
+    .rs-screen-btns { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+    .rs-keys { font-size: 11px; color: rgba(150,180,220,.75); line-height: 1.8; max-width: 360px; }
+    .rs-res-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 14px; width: min(340px, 100%);
+      background: rgba(24,32,52,0.04); border-radius: 10px; padding: 8px 12px; }
+    .rs-res-row { display: flex; justify-content: space-between; gap: 10px; font-size: 11px;
+      color: var(--text-dim); }
+    .rs-res-row b { color: var(--neon-cyan); font-weight: 600; font-variant-numeric: tabular-nums; }
+    .rs-res-new { grid-column: 1 / -1; text-align: center; color: var(--neon-yellow);
+      font-family: var(--font-pixel); font-size: 10px; }
+    .rs-pause { position: absolute; inset: 0; display: flex; flex-direction: column; gap: 12px;
+      align-items: center; justify-content: center;
+      background: var(--nc-stage-2); border-radius: 10px; z-index: 2;
+      color: var(--neon-yellow); font-family: var(--font-pixel); font-size: 14px;
+      text-shadow: 0 0 14px rgb(var(--nc-yellow-rgb) / 0.7); }
+
+    .rs-touch { display: grid; grid-template-columns: repeat(4, minmax(44px, 1fr)); gap: 6px; margin-top: 8px; }
+    .rs-tbtn { min-width: 44px; min-height: 48px; padding: 0 4px; border-radius: 8px;
+      border: 1px solid rgb(var(--nc-cyan-rgb) / 0.35); color: var(--neon-cyan); font-family: var(--font-pixel);
+      font-size: 11px; line-height: 1.2; touch-action: none; user-select: none; cursor: pointer;
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      box-shadow: var(--ui-shadow); }
+    .rs-tbtn.wide { font-size: 10px; letter-spacing: .02em; }
+    .rs-tbtn.is-down { background: linear-gradient(180deg, rgb(var(--nc-cyan-rgb) / 0.28), rgba(0,80,120,0.5));
+      transform: translateY(1px); color: var(--text-main); }
+
+    @media (max-width: 480px) {
+      .rs-screen { padding: 8px; gap: 7px; }
+      .rs-screen-title { font-size: 15px; }
+      .rs-res-grid { padding: 6px 8px; gap: 2px 8px; }
+      .rs-screen-sub { font-size: 11px; }
+      .rs-keys { display: none; }
+      .rs-msg { font-size: 11px; }
+    }
+  </style>
+</head>
+<body data-game-id="railshooter" data-game-title="轨道射击" data-best-mode="max">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">轨道射击</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">轨道射击：90 秒内瞄准移动靶，命中越准、连击越多分数越高。 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>目标</h3><p>6 波敌人（冲锋 / 远程 / 飞行 / 护盾）从地平线逼近，最终波是双阶段 BOSS。击破敌人与 BOSS 弱点，守住生命值完成任务。</p></li><li><h3>操作</h3><p>鼠标 / 触控瞄准，点击或按住连射；WASD 移动闪避，空格射击，R 换弹，P 暂停。触屏按钮均不小于 44px。</p></li><li><h3>换弹</h3><p>弹匣 12 发，打空自动换弹（1.2 秒），也可提前按 R 战术换弹。换弹中无法射击；受到伤害会打断换弹，进度清零需重新换弹。</p></li><li><h3>计分</h3><p>命中累积连击，弱点 / 爆头额外 +12；误伤平民 -60 分并清空连击。生命归零即失败，击破 BOSS 即胜利，结算给出命中率 / 得分 / 用时 / 评级。</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../pixelbird/">像素穿云</a></li><li><a href="../catch/">接物大作战</a></li><li><a href="../bullethell/">弹幕射击</a></li><li><a href="../platformer/">平台跳跃</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">Rail Shooter — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Objective</h3><p>Six waves of enemies (rushers / gunners / drones / shield guards) close in from the horizon, ending with a two-phase BOSS. Break their weak points and survive.</p></li><li><h3>Controls</h3><p>Aim with mouse / touch, tap or hold to fire; WASD to dodge, Space to shoot, R to reload, P to pause. On-screen buttons are at least 44px.</p></li><li><h3>Reloading</h3><p>12-round magazine, auto reload when empty (1.2s), or press R early for a tactical reload. You cannot fire while reloading; taking damage interrupts the reload and progress is lost.</p></li><li><h3>Scoring</h3><p>Hits build combo, weak-point / head hits add +12; hitting civilians costs 60 points and resets combo. Reach 0 HP to fail, defeat the BOSS to win; results show accuracy / score / time / rating.</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../pixelbird/">像素穿云</a></li><li><a href="../catch/">接物大作战</a></li><li><a href="../bullethell/">弹幕射击</a></li><li><a href="../platformer/">平台跳跃</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261218a2"></script>
+  <script src="../../kit/game-storage.js?v=20261218a2"></script>
+  <script src="../../kit/game-input.js?v=20261218a2"></script>
+  <script src="../../kit/game-loop.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261218a2"></script>
+  <script src="railshooter-i18n.js?v=20261218a2"></script>
+  <script src="../../games.js?v=20261218a2"></script>
+  <script src="../../kit/game-extras.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261218a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261218a2"></script>
+  <script src="../../kit/game-shell.js?v=20261218a2"></script>
+  <script src="railshooter.js?v=20261218a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261218a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261218a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261218a2"></script>
+  <script src="../../shell/shell.js?v=20261218a2"></script>
+</body>
+</html>

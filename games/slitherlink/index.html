@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">数回 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 数回：经典逻辑谜题：连线成环，数字=周围线数，程序化生成唯一解。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/slitherlink/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="数回 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 数回：经典逻辑谜题：连线成环，数字=周围线数，程序化生成唯一解。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/slitherlink/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="数回 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 数回：经典逻辑谜题：连线成环，数字=周围线数，程序化生成唯一解。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261218a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261218a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "数回",
+  "url": "https://game.netcn.org/games/slitherlink/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 数回：经典逻辑谜题：连线成环，数字=周围线数，程序化生成唯一解。 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261218a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261218a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261218a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261218a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261218a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261218a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261218a2">
+  <style>
+    .sl-wrap { padding: 12px 10px 20px; width: min(680px, 100%); box-sizing: border-box; text-align: center; }
+    .sl-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 13px; margin: 8px 2px; color: var(--text-dim); }
+    .sl-top .stat-value { font-family: var(--font-pixel); }
+    .sl-msg { min-height: 20px; font-size: 13px; color: var(--neon-pink); margin: 6px 0; line-height: 1.6; }
+    .sl-board { display: grid; gap: 0; background: var(--bg-panel); border: 1px solid rgb(var(--nc-cyan-rgb) / 0.25); border-radius: 10px; padding: 10px; margin: 0 auto; width: fit-content; touch-action: none; -webkit-user-select: none; user-select: none; }
+    .sl-pack { position: fixed; inset: 0; z-index: 58; display: flex; align-items: center; justify-content: center; background: var(--nc-stage-2); backdrop-filter: blur(4px); padding: 14px; }
+    .sl-pack.hidden { display: none; }
+    .sl-pack-card { width: min(360px, 92vw); box-sizing: border-box; padding: 16px 14px; background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2)); border: 1px solid rgb(var(--nc-purple-rgb) / .5); border-radius: 16px; box-shadow: 0 0 36px rgb(var(--nc-purple-rgb) / .28); animation: slCard .4s cubic-bezier(.2,1.4,.4,1) both; }
+    .sl-pack-head { display: flex; justify-content: space-between; align-items: center; font-family: var(--font-pixel); font-size: 13px; color: var(--neon-purple); margin-bottom: 12px; }
+    .sl-pack-close { min-width: 44px; min-height: 44px; border-radius: 10px; background: rgba(24,32,52,.08); border: 1px solid rgba(24,32,52,.18); color: var(--text); font-size: 16px; cursor: pointer; }
+    .sl-pack-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+    .sl-pack-lv { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 58px; border-radius: 10px; border: 1px solid rgb(var(--nc-cyan-rgb) / .35); background: rgb(var(--nc-cyan-rgb) / .08); color: var(--text); cursor: pointer; transition: transform .12s ease, box-shadow .18s ease, background .18s ease; }
+    .sl-pack-lv:hover { transform: translateY(-2px); box-shadow: var(--ui-shadow); }
+    .sl-pack-lv b { font-family: var(--font-pixel); font-size: 14px; color: var(--neon-cyan); }
+    .sl-pack-lv span { font-size: 10px; color: var(--text-dim); }
+    .sl-pack-lv.active { border-color: var(--neon-green); background: rgb(var(--nc-green-rgb) / .12); }
+    .sl-pack-lv.locked { opacity: .45; cursor: not-allowed; border-color: rgba(24,32,52,.14); background: rgba(24,32,52,.04); }
+    .sl-pack-lv em { font-style: normal; font-size: 10px; color: var(--text-dim); }
+    .sl-pack-tip { margin-top: 12px; font-size: 11px; line-height: 1.6; color: var(--text-dim); }
+    .sl-dot { background: transparent; }
+    .sl-cell { display: flex; align-items: center; justify-content: center; font-family: var(--font-pixel); font-size: 14px; color: var(--neon-cyan); text-shadow: 0 0 6px rgb(var(--nc-cyan-rgb) / .5); }
+    .sl-cell.zero { color: var(--text-dim); text-shadow: none; }
+    .sl-edge { position: relative; cursor: pointer; border: none; background: transparent; padding: 0; }
+    .sl-edge .bar { position: absolute; background: transparent; }
+    .sl-edge.h { cursor: pointer; }
+    .sl-edge.h .bar {
+      left: 0; top: 50%; height: 3px; width: 0; transform: translateY(-50%);
+      border-radius: 2px; transition: width .22s cubic-bezier(.25,.9,.35,1), background .18s ease, box-shadow .18s ease;
+    }
+    .sl-edge.v { cursor: pointer; }
+    .sl-edge.v .bar {
+      top: 0; left: 50%; width: 3px; height: 0; transform: translateX(-50%);
+      border-radius: 2px; transition: height .22s cubic-bezier(.25,.9,.35,1), background .18s ease, box-shadow .18s ease;
+    }
+    .sl-edge.on .bar { background: var(--neon-cyan); box-shadow: var(--ui-shadow); }
+    .sl-edge.h.on .bar { width: 100%; }
+    .sl-edge.v.on .bar { height: 100%; }
+    .sl-edge.err .bar { background: var(--neon-pink); box-shadow: 0 0 10px rgb(var(--nc-pink-rgb) / .9); animation: slErrPulse .7s ease-in-out infinite alternate; }
+    @keyframes slErrPulse { from { opacity: .55; } to { opacity: 1; } }
+    .sl-edge.need .bar { background: rgb(var(--nc-yellow-rgb) / .55); box-shadow: 0 0 7px rgb(var(--nc-yellow-rgb) / .5); }
+    .sl-edge.need.h .bar { width: 100%; }
+    .sl-edge.need.v .bar { height: 100%; animation: slNeed 1s ease-in-out infinite alternate; }
+    .sl-edge.need.h .bar { animation: slNeed 1s ease-in-out infinite alternate; }
+    @keyframes slNeed { from { opacity: .3; } to { opacity: .85; } }
+    .sl-edge.x .bar { background: transparent; }
+    .sl-board.solved { box-shadow: 0 0 30px rgb(var(--nc-green-rgb) / .35), inset 0 0 26px rgb(var(--nc-green-rgb) / .12); border-color: rgb(var(--nc-green-rgb) / .55); transition: box-shadow .6s ease, border-color .6s ease; }
+    .sl-board.solved .sl-edge.on .bar { background: var(--neon-green); box-shadow: 0 0 12px rgb(var(--nc-green-rgb) / .9); }
+    .sl-overlay {
+      position: fixed; inset: 0; z-index: 60; display: flex; align-items: center; justify-content: center;
+      background: var(--nc-stage-2); backdrop-filter: blur(4px);
+    }
+    .sl-overlay.hidden { display: none; }
+    .sl-ov-card {
+      width: min(330px, 88vw); padding: 26px 22px; text-align: center;
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      border: 1px solid rgb(var(--nc-green-rgb) / .45); border-radius: 18px;
+      box-shadow: 0 0 40px rgb(var(--nc-green-rgb) / .25);
+      animation: slCard .5s cubic-bezier(.2,1.4,.4,1) both;
+    }
+    @keyframes slCard { from { opacity: 0; transform: translateY(18px) scale(.9); } to { opacity: 1; transform: none; } }
+    .sl-ov-title { font-family: var(--font-pixel); font-size: 17px; color: var(--neon-green); text-shadow: 0 0 12px rgb(var(--nc-green-rgb) / .7); margin-bottom: 12px; }
+    .sl-ov-sub { font-size: 13px; color: var(--text-dim); margin-bottom: 16px; }
+    .sl-ov-sub b { font-family: var(--font-pixel); color: var(--neon-cyan); font-size: 15px; }
+    .sl-edge.x::after {
+      content: '✕'; position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%);
+      font-size: 12px; color: var(--neon-pink); text-shadow: 0 0 6px rgb(var(--nc-pink-rgb) / .7);
+    }
+    .sl-edge:focus-visible { outline: 2px solid var(--accent, #00f0ff); outline-offset: 1px; }
+    @media (max-width: 480px) {
+      .sl-cell { font-size: 12px; }
+      .sl-top { font-size: 11px; }
+    }
+
+    /* ============================================================
+       旗舰视觉扩展（20261104e）：自绘 CSS 美术 + 面板/星级/成就
+       ============================================================ */
+    .sl-stage {
+      position: relative; width: fit-content; margin: 0 auto;
+      border-radius: 14px;
+      box-shadow: 0 14px 38px rgba(0,0,0,.34);
+    }
+    .sl-board {
+      position: relative;
+      background: radial-gradient(ellipse at 50% 0%, #12253d, #081321 58%, #040a12);
+      border: 1px solid rgb(var(--nc-cyan-rgb) / .55);
+      border-radius: 13px;
+      box-shadow: inset 0 0 24px rgba(0,240,255,.06), 0 0 24px rgba(0,240,255,.12);
+      transition: box-shadow .55s ease, border-color .55s ease;
+    }
+    .sl-cell { color: #bff4ff; text-shadow: 0 0 7px rgba(0,240,255,.45); }
+    .sl-cell.zero { color: #6f93ad; text-shadow: none; }
+    .sl-fx { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 2; border-radius: 14px; background: transparent !important; }
+    .sl-board.solved {
+      border-color: rgb(var(--nc-green-rgb) / .6);
+      box-shadow: 0 0 34px rgb(var(--nc-green-rgb) / .38), inset 0 0 30px rgb(var(--nc-green-rgb) / .14);
+    }
+    .sl-board.solved .sl-cell { background-image: linear-gradient(180deg, #eaffea, var(--neon-green)); filter: drop-shadow(0 0 8px rgb(var(--nc-green-rgb) / .55)); }
+
+    .sl-dot { position: relative; }
+    .sl-cell {
+      position: relative;
+      border-radius: 7px;
+      color: transparent;
+      background-image: linear-gradient(180deg, #e6feff, var(--neon-cyan));
+      -webkit-background-clip: text;
+      background-clip: text;
+      filter: drop-shadow(0 0 6px rgb(var(--nc-cyan-rgb) / .45));
+      transition: filter .28s ease;
+      z-index: 1;
+    }
+    .sl-cell::before {
+      content: '';
+      position: absolute;
+      inset: 3px;
+      border-radius: 8px;
+      background: radial-gradient(circle, rgb(var(--nc-cyan-rgb) / .09), transparent 70%);
+      opacity: .8;
+      pointer-events: none;
+    }
+    .sl-cell.zero {
+      background-image: none;
+      color: var(--text-dim);
+      -webkit-text-fill-color: var(--text-dim);
+      filter: none;
+    }
+    .sl-cell.full {
+      background-image: linear-gradient(180deg, #eeffee, var(--neon-green));
+      filter: drop-shadow(0 0 9px rgb(var(--nc-green-rgb) / .75));
+    }
+    .sl-cell.full::before {
+      background: radial-gradient(circle, rgb(var(--nc-green-rgb) / .22), transparent 72%);
+      animation: slCellGlow 1.7s ease-in-out infinite;
+    }
+    .sl-cell.over {
+      background-image: linear-gradient(180deg, #ffe6f2, var(--neon-pink));
+      filter: drop-shadow(0 0 9px rgb(var(--nc-pink-rgb) / .75));
+    }
+    .sl-cell.over::before { background: radial-gradient(circle, rgb(var(--nc-pink-rgb) / .2), transparent 72%); }
+    @keyframes slCellGlow {
+      0%, 100% { transform: scale(.92); opacity: .55; }
+      50% { transform: scale(1.08); opacity: 1; }
+    }
+
+    .sl-edge { border-radius: 5px; transition: background .16s ease; }
+    .sl-edge::before {
+      content: '';
+      position: absolute;
+      inset: 1px;
+      border-radius: 6px;
+      background: radial-gradient(circle, rgb(var(--nc-cyan-rgb) / .2), transparent 72%);
+      opacity: 0;
+      transition: opacity .16s ease;
+      pointer-events: none;
+    }
+    .sl-edge:hover::before, .sl-edge:focus-visible::before { opacity: 1; }
+    .sl-edge.on .bar {
+      background: linear-gradient(90deg, var(--neon-cyan), #8dffe9 55%, var(--neon-green));
+      box-shadow: var(--ui-shadow);
+    }
+    .sl-edge.v.on .bar { background: linear-gradient(180deg, var(--neon-cyan), #8dffe9 55%, var(--neon-green)); }
+    .sl-edge.h.on .bar { animation: slPaintH .38s cubic-bezier(.2,1.55,.4,1); }
+    .sl-edge.v.on .bar { animation: slPaintV .38s cubic-bezier(.2,1.55,.4,1); }
+    @keyframes slPaintH {
+      0% { transform: translateY(-50%) scaleX(.08); opacity: .2; }
+      62% { transform: translateY(-50%) scaleX(1.07); }
+      100% { transform: translateY(-50%) scaleX(1); }
+    }
+    @keyframes slPaintV {
+      0% { transform: translateX(-50%) scaleY(.08); opacity: .2; }
+      62% { transform: translateX(-50%) scaleY(1.07); }
+      100% { transform: translateX(-50%) scaleY(1); }
+    }
+    .sl-edge.need .bar {
+      background: linear-gradient(90deg, rgb(var(--nc-yellow-rgb) / .75), rgb(var(--nc-orange-rgb) / .95));
+      box-shadow: 0 0 10px rgb(var(--nc-yellow-rgb) / .8), 0 0 20px rgb(var(--nc-orange-rgb) / .35);
+    }
+    .sl-edge.need.h .bar { width: 100%; }
+    .sl-edge.need.v .bar { height: 100%; }
+    .sl-edge.need::before { opacity: 1; animation: slNeedHalo 1s ease-in-out infinite alternate; }
+    @keyframes slNeedHalo { from { opacity: .25; } to { opacity: .85; } }
+
+    /* ---- 星级（纯 CSS 图形，不使用 emoji） ---- */
+    .sl-star {
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      flex: none;
+      background: rgba(24,32,52,.16);
+      clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+    }
+    .sl-star.on {
+      background: linear-gradient(180deg, #fff9bd, var(--neon-yellow) 58%, var(--neon-orange));
+      filter: drop-shadow(0 0 4px rgb(var(--nc-yellow-rgb) / .8));
+    }
+    .sl-star.big { width: 26px; height: 26px; }
+    .sl-star.mid { width: 14px; height: 14px; }
+    .sl-stars-row { display: inline-flex; gap: 2px; align-items: center; vertical-align: middle; }
+    .sl-ov-stars { display: flex; justify-content: center; gap: 9px; margin: 2px 0 12px; }
+    .sl-ov-row { font-size: 12px; color: var(--text-dim); line-height: 1.9; }
+    .sl-ov-row b { font-family: var(--font-pixel); color: var(--neon-cyan); font-size: 12px; }
+    .sl-ov-best { color: var(--neon-yellow); font-size: 11px; margin-top: 7px; letter-spacing: 1px; }
+
+    /* ---- 关卡包面板增强 ---- */
+    .sl-pack-card { max-height: 90vh; overflow-y: auto; overscroll-behavior: contain; }
+    .sl-pack-summary { font-size: 11px; color: var(--neon-yellow); line-height: 1.6; margin: -3px 0 10px; letter-spacing: .5px; }
+    .sl-pack-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+    .sl-pack-lv { min-height: 80px; padding: 6px 2px; gap: 3px; }
+    .sl-pack-lv .sl-stars-row { margin: 1px 0; }
+    .sl-pack-lv em { min-height: 12px; }
+    .sl-pack-lv.active { box-shadow: 0 0 16px rgb(var(--nc-green-rgb) / .28); }
+    .sl-pack-lv.done { border-color: rgb(var(--nc-green-rgb) / .42); }
+    .sl-pack-ach {
+      width: 100%;
+      min-height: 44px;
+      margin-top: 10px;
+      font-family: var(--font-pixel);
+      font-size: 11px;
+      color: var(--neon-yellow);
+      border: 1px solid rgb(var(--nc-yellow-rgb) / .5);
+      border-radius: 8px;
+      background: rgb(var(--nc-yellow-rgb) / .07);
+      cursor: pointer;
+      transition: background .15s ease, box-shadow .15s ease;
+    }
+    .sl-pack-ach:hover { background: rgb(var(--nc-yellow-rgb) / .16); box-shadow: 0 0 14px rgb(var(--nc-yellow-rgb) / .25); }
+
+    /* ---- 成就与纪录面板 ---- */
+    .sl-ach { position: fixed; inset: 0; z-index: 59; display: flex; align-items: flex-start; justify-content: center; background: var(--nc-stage-2); backdrop-filter: blur(4px); padding: calc(150px + env(safe-area-inset-top, 0px)) 14px 16px; }
+    .sl-ach.hidden { display: none; }
+    .sl-ach-card {
+      width: min(400px, 94vw);
+      max-height: calc(100vh - 172px);
+      display: flex;
+      flex-direction: column;
+      box-sizing: border-box;
+      padding: 16px 14px;
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      border: 1px solid rgb(var(--nc-cyan-rgb) / .42);
+      border-radius: 16px;
+      box-shadow: var(--ui-shadow);
+      animation: slCard .42s cubic-bezier(.2,1.4,.4,1) both;
+    }
+    .sl-ach-sum { font-size: 11px; color: var(--text-dim); margin: -2px 0 10px; }
+    .sl-ach-sum b { color: var(--neon-yellow); font-family: var(--font-pixel); font-size: 11px; }
+    .sl-ach-list { display: flex; flex-direction: column; gap: 7px; overflow-y: auto; max-height: 29vh; padding-right: 2px; flex: none; }
+    .sl-ach-item {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 8px 9px;
+      border: 1px solid rgba(24,32,52,.1);
+      border-radius: 10px;
+      background: rgba(24,32,52,.03);
+      opacity: .62;
+      animation: slItemIn .34s ease both;
+    }
+    .sl-ach-item.got {
+      opacity: 1;
+      border-color: rgb(var(--nc-yellow-rgb) / .45);
+      background: linear-gradient(90deg, rgb(var(--nc-yellow-rgb) / .1), rgb(var(--nc-cyan-rgb) / .04));
+      box-shadow: 0 0 14px rgb(var(--nc-yellow-rgb) / .09);
+    }
+    .sl-medal {
+      width: 30px;
+      height: 30px;
+      flex: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      border: 1px solid rgba(24,32,52,.2);
+      background: radial-gradient(circle, rgba(24,32,52,.08), transparent 70%);
+    }
+    .sl-ach-item.got .sl-medal {
+      border-color: rgb(var(--nc-yellow-rgb) / .7);
+      box-shadow: 0 0 12px rgb(var(--nc-yellow-rgb) / .32);
+    }
+    .sl-ach-body { min-width: 0; text-align: left; }
+    .sl-ach-body b { display: block; font-size: 12px; color: var(--text-main); line-height: 1.4; }
+    .sl-ach-body small { display: block; font-size: 11px; color: var(--text-dim); line-height: 1.5; margin-top: 1px; }
+    .sl-ach-item.got .sl-ach-body b { color: var(--neon-yellow); }
+    .sl-rec-wrap { margin-top: 10px; padding-top: 10px; border-top: 1px dashed rgb(var(--nc-cyan-rgb) / .24); display: flex; flex-direction: column; min-height: 0; flex: 1 1 auto; overflow: hidden; }
+    .sl-rec-title { font-family: var(--font-pixel); font-size: 11px; color: var(--neon-cyan); letter-spacing: 1px; }
+    .sl-rec-sub { font-size: 11px; color: var(--text-dim); margin: 4px 0 8px; }
+    .sl-rec-list { overflow-y: auto; max-height: none; min-height: 0; flex: 1 1 auto; }
+    .sl-rec-lv { margin-bottom: 7px; padding: 6px 8px; border-radius: 8px; background: rgba(24,32,52,.03); border: 1px solid rgba(24,32,52,.07); }
+    .sl-rec-lv > b { font-family: var(--font-pixel); font-size: 11px; color: var(--neon-purple); letter-spacing: .5px; }
+    .sl-rec-lv ol { list-style: none; margin: 4px 0 0; padding: 0; }
+    .sl-rec-lv li { display: flex; justify-content: space-between; align-items: center; gap: 8px; color: var(--text-dim); font-size: 11px; line-height: 1.8; }
+    .sl-rec-lv li b { font-family: var(--font-pixel); font-size: 11px; color: var(--neon-cyan); }
+    .sl-rec-empty { font-size: 11px; color: var(--text-dim); line-height: 1.8; padding: 8px 0; }
+    @keyframes slItemIn { from { opacity: 0; transform: translateY(7px); } to { opacity: 1; transform: none; } }
+
+    /* ---- 成就解锁浮层提示 ---- */
+    #sl-ach-pop { position: fixed; left: 50%; top: calc(150px + env(safe-area-inset-top, 0px)); transform: translateX(-50%); z-index: 9800; display: flex; flex-direction: column; gap: 8px; pointer-events: none; width: min(340px, 90vw); }
+    .sl-ach-pop-item {
+      display: flex; align-items: center; gap: 10px;
+      padding: 10px 12px;
+      border: 1px solid rgb(var(--nc-yellow-rgb) / .65);
+      border-radius: 12px;
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      box-shadow: var(--ui-shadow);
+      animation: slAchPop .45s cubic-bezier(.2,1.5,.4,1) both;
+      transition: opacity .3s ease, transform .3s ease;
+    }
+    .sl-ach-pop-item.out { opacity: 0; transform: translateY(-8px) scale(.96); }
+    .sl-ach-pop-item .sl-medal { width: 34px; height: 34px; }
+    .sl-ach-pop-item .sl-medal .sl-star { width: 16px; height: 16px; }
+    .sl-ach-pop-txt { min-width: 0; text-align: left; }
+    .sl-ach-pop-txt b { display: block; font-family: var(--font-pixel); font-size: 11px; color: var(--neon-yellow); letter-spacing: .5px; line-height: 1.5; }
+    .sl-ach-pop-txt small { display: block; font-size: 11px; color: var(--text-dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    @keyframes slAchPop { from { opacity: 0; transform: translateY(-14px) scale(.9); } to { opacity: 1; transform: none; } }
+
+    /* 难度 chips 触控目标不足 44px（共享 .mode-btn 在窄屏仅 27px 高），本目录内补齐 */
+    .mode-btn { min-height: 44px; padding: 10px; }
+
+    @media (max-width: 480px) {
+      .mode-btn { min-height: 44px; padding: 10px; }
+      .sl-top { font-size: 11px; gap: 6px 10px; }
+      .sl-pack-card { padding: 14px 11px; }
+      .sl-pack-lv { min-height: 76px; }
+      .sl-pack-lv b { font-size: 13px; }
+      .sl-ach-card { padding: 14px 11px; }
+      .sl-ach-pop-txt small { font-size: 10px; }
+    }
+    @media (max-width: 380px) {
+      .sl-pack-grid { gap: 6px; }
+      .sl-pack-lv { min-height: 72px; }
+      .sl-pack-lv span, .sl-pack-lv em { font-size: 9.5px; }
+      .sl-star { width: 8px; height: 8px; }
+      .sl-star.mid { width: 12px; height: 12px; }
+      .sl-star.big { width: 22px; height: 22px; }
+      .sl-rec-lv li { font-size: 11px; }
+    }
+
+    /* 2026-11-18 浅色纸面：渐变字在纸底上几乎看不见，改为实色墨字 */
+    html[data-theme="light"] .sl-cell,
+    html:not([data-theme="dark"]) .sl-cell {
+      background-image: none !important;
+      color: #4338ca !important;
+      -webkit-text-fill-color: #4338ca !important;
+      filter: none;
+      text-shadow: 0 1px 0 rgba(255,255,255,.6);
+    }
+    html[data-theme="light"] .sl-cell.zero,
+    html:not([data-theme="dark"]) .sl-cell.zero {
+      color: #8b95a7 !important;
+      -webkit-text-fill-color: #8b95a7 !important;
+    }
+    html[data-theme="light"] .sl-cell.full,
+    html:not([data-theme="dark"]) .sl-cell.full {
+      color: #047857 !important;
+      -webkit-text-fill-color: #047857 !important;
+    }
+    html[data-theme="light"] .sl-cell.over,
+    html:not([data-theme="dark"]) .sl-cell.over {
+      color: #dc2626 !important;
+      -webkit-text-fill-color: #dc2626 !important;
+    }
+  </style>
+</head>
+<body data-game-id="slitherlink" data-game-title="数回" data-best-mode="min">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">数回</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">数回：经典逻辑谜题：连线成环，数字=周围线数，程序化生成唯一解。 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>规则</h3><p>把格点连成一个闭合环。格子里的数字表示它周围四条边中有几条属于环，0 表示周围没有环线。</p></li><li><h3>操作</h3><p>点击两点之间的边：画线 → ✕ 排除 → 取消，循环切换。所有线最终必须连成一条环，不能有分支或断头。</p></li><li><h3>技巧</h3><p>数字 0 周围四边必无环线；数字 3 周围必有 3 条。角上格点若已有 2 条线相连，其余相邻边可排除。</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../minesweeper/">扫雷</a></li><li><a href="../shikaku/">方形分割</a></li><li><a href="../fillomino/">拼图填数</a></li><li><a href="../game24/">24点</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">数回 — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Rules</h3><p>Connect the dots into one closed loop. Each digit tells you how many of its four edges belong to the loop; 0 means none around it.</p></li><li><h3>Controls</h3><p>Click an edge between two dots to cycle: draw → ✕ cross out → clear. All lines must form a single loop — no branches or loose ends.</p></li><li><h3>Tips</h3><p>Around a 0 no edges are drawn; around a 3 exactly three are. Once a corner dot has 2 lines, cross out its remaining edges.</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../minesweeper/">扫雷</a></li><li><a href="../shikaku/">方形分割</a></li><li><a href="../fillomino/">拼图填数</a></li><li><a href="../game24/">24点</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261218a2"></script>
+  <script src="../../kit/game-storage.js?v=20261218a2"></script>
+  <script src="../../kit/game-input.js?v=20261218a2"></script>
+  <script src="../../kit/game-loop.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261218a2"></script>
+  <script src="slitherlink-i18n.js?v=20261218a2"></script>
+  <script src="../../games.js?v=20261218a2"></script>
+  <script src="../../kit/game-extras.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261218a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261218a2"></script>
+  <script src="../../kit/game-shell.js?v=20261218a2"></script>
+  <script src="slitherlink.js?v=20261218a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261218a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261218a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261218a2"></script>
+  <script src="../../shell/shell.js?v=20261218a2"></script>
+</body>
+</html>

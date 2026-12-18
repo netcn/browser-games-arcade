@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">战棋对决 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 战棋对决：回合制战棋：兵种克制 + 移动/攻击范围，三关递进挑战 AI 军团。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/tactics/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="战棋对决 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 战棋对决：回合制战棋：兵种克制 + 移动/攻击范围，三关递进挑战 AI 军团。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/tactics/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="战棋对决 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 战棋对决：回合制战棋：兵种克制 + 移动/攻击范围，三关递进挑战 AI 军团。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261218a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261218a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "战棋对决",
+  "url": "https://game.netcn.org/games/tactics/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 战棋对决：回合制战棋：兵种克制 + 移动/攻击范围，三关递进挑战 AI 军团。 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261218a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261218a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261218a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261218a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261218a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261218a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261218a2">
+  <style>
+    .tk-wrap { padding: 12px 10px 20px; width: min(640px, 100%); text-align: center; margin: 0 auto; box-sizing: border-box; }
+    .tk-top { display: flex; justify-content: center; align-items: center; gap: 6px 12px; flex-wrap: wrap; font-size: 12px; margin: 4px 2px 2px; color: var(--text-dim); }
+    .tk-top .stat-value { font-family: var(--font-pixel); font-size: 11px; }
+    .tk-msg { min-height: 20px; font-size: 13px; color: var(--neon-pink); margin: 4px 0 6px; line-height: 1.55; }
+    .tk-msg.ai { color: var(--neon-yellow); }
+    .tk-msg.ok { color: var(--neon-cyan); }
+
+    /* ---------- 关卡选择 ---------- */
+    .tk-pick { padding: 4px 0 2px; }
+    .tk-pick-title { font-family: var(--font-pixel); font-size: 15px; color: var(--neon-cyan); text-shadow: 0 0 10px rgb(var(--nc-cyan-rgb) / .55); margin: 6px 0 6px; }
+    .tk-pick-sub { font-size: 12px; color: var(--text-dim); line-height: 1.7; margin: 0 auto 8px; max-width: 430px; }
+    .tk-pick-best { display: inline-block; font-size: 11px; color: var(--neon-yellow); border: 1px dashed rgb(var(--nc-yellow-rgb) / .4); border-radius: 999px; padding: 4px 12px; margin-bottom: 12px; }
+    .tk-levels { display: flex; flex-direction: column; gap: 10px; max-width: 440px; margin: 0 auto 14px; }
+    .tk-lvl { display: flex; align-items: center; gap: 12px; text-align: left; min-height: 74px; padding: 10px 14px; border: 2px solid rgb(var(--nc-cyan-rgb) / .4); border-radius: 10px; background: linear-gradient(135deg, rgb(var(--nc-cyan-rgb) / .10), rgb(var(--nc-pink-rgb) / .06)); color: var(--text-main); cursor: pointer; transition: border-color .15s, box-shadow .15s, transform .12s; font-family: inherit; }
+    .tk-lvl:active { transform: scale(.98); }
+    .tk-lvl:hover { border-color: var(--neon-cyan); box-shadow: var(--ui-shadow); }
+    .tk-lvl.locked { opacity: .45; cursor: not-allowed; border-color: rgba(24,32,52,.16); background: rgba(24,32,52,.04); }
+    .tk-lvl-num { font-family: var(--font-pixel); font-size: 17px; color: var(--neon-cyan); min-width: 36px; text-align: center; }
+    .tk-lvl-body { flex: 1; min-width: 0; }
+    .tk-lvl-t { font-family: var(--font-pixel); font-size: 11px; color: var(--neon-yellow); text-shadow: 0 0 6px rgb(var(--nc-yellow-rgb) / .4); margin-bottom: 4px; line-height: 1.5; }
+    .tk-lvl-d { font-size: 11px; color: var(--text-dim); line-height: 1.55; }
+    .tk-lvl-stars { display: flex; gap: 3px; margin-top: 6px; }
+    .tk-lvl-state { font-size: 11px; color: var(--neon-green); white-space: nowrap; font-family: var(--font-pixel); }
+    .tk-lvl.locked .tk-lvl-state { color: var(--text-dim); }
+    .tk-diff { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin: 0 auto 4px; }
+    .tk-diff .mode-btn { min-height: 44px; min-width: 72px; }
+    .tk-diff-note { font-size: 11px; color: var(--text-dim); line-height: 1.6; margin: 6px auto 10px; max-width: 430px; }
+
+    /* ---------- 战场 ---------- */
+    .tk-stage { position: relative; display: flex; flex-direction: column; align-items: center; }
+    .tk-boardView {
+      position: relative; width: 100%; max-width: 100%; max-height: 58vh;
+      margin: 0 auto; overflow: auto; border-radius: 12px;
+      overscroll-behavior: contain; touch-action: pan-x pan-y;
+      -webkit-overflow-scrolling: touch; scrollbar-width: thin;
+    }
+    .tk-boardView::-webkit-scrollbar { width: 6px; height: 6px; }
+    .tk-boardView::-webkit-scrollbar-thumb { background: rgb(var(--nc-cyan-rgb) / .32); border-radius: 3px; }
+    .tk-boardView.zoomed { cursor: grab; }
+    .tk-boardView.dragging { cursor: grabbing; }
+    .tk-boardWrap { position: relative; width: fit-content; margin: 0 auto; }
+    .tk-board {
+      display: grid; gap: 2px; padding: 6px; margin: 0 auto; width: fit-content;
+      background: linear-gradient(160deg, #1d3b27 0%, #102019 55%, #152b1e 100%);
+      border: 1px solid rgb(var(--nc-cyan-rgb) / .22); border-radius: 12px;
+      box-shadow: 0 10px 32px rgba(0,0,0,.5), inset 0 0 26px rgba(0,0,0,.45);
+      user-select: none; touch-action: manipulation;
+    }
+    .tk-fx { position: absolute; left: 0; top: 0; pointer-events: none; z-index: 3; background: transparent !important; box-shadow: none !important; border: 0 !important; }
+    .tk-cell {
+      width: var(--tk-cell, 40px); height: var(--tk-cell, 40px); border-radius: 5px; position: relative;
+      cursor: pointer; transition: background .12s ease, box-shadow .12s ease; overflow: hidden;
+    }
+    .tk-cell.grass { background: linear-gradient(160deg, #2c5a35, #1e3d28); box-shadow: inset 0 0 0 1px rgba(120,200,140,.08); }
+    .tk-cell.alt { background: linear-gradient(160deg, #31633b, #214530); }
+    .tk-cell.hill { background: linear-gradient(160deg, #55713c, #2c4527); box-shadow: inset 0 0 0 1px rgb(var(--nc-yellow-rgb) / .16); }
+    .tk-cell.forest { background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2)); box-shadow: inset 0 0 0 1px rgb(var(--nc-green-rgb) / .18); }
+    .tk-cell.wall { background: linear-gradient(160deg, #4a5470, #222a3d); box-shadow: inset 0 0 0 1px rgba(24,32,52,.14), inset 0 -6px 10px rgba(0,0,0,.4); cursor: default; }
+    .tk-cell.wall::after { content: ''; position: absolute; inset: 3px; border-radius: 3px; background: linear-gradient(135deg, rgba(24,32,52,.14), transparent 52%); }
+    .tk-cell.hill::before { content: ''; position: absolute; left: 50%; bottom: 16%; transform: translateX(-50%); border-left: 6px solid transparent; border-right: 6px solid transparent; border-bottom: 9px solid rgb(var(--nc-yellow-rgb) / .28); }
+    .tk-cell.forest::before { content: ''; position: absolute; inset: 14%; background:
+      radial-gradient(circle at 30% 34%, rgb(var(--nc-green-rgb) / .30) 0 9%, transparent 10%),
+      radial-gradient(circle at 66% 46%, rgb(var(--nc-green-rgb) / .24) 0 11%, transparent 12%),
+      radial-gradient(circle at 44% 74%, rgb(var(--nc-cyan-rgb) / .10) 0 8%, transparent 9%); }
+    .tk-cell.canmove { background: rgb(var(--nc-cyan-rgb) / .22); box-shadow: var(--ui-shadow); }
+    .tk-cell.canatk { background: rgb(var(--nc-pink-rgb) / .16); box-shadow: inset 0 0 0 2px rgb(var(--nc-pink-rgb) / .55), 0 0 12px rgb(var(--nc-pink-rgb) / .35); }
+    .tk-cell.canmove.canatk { background: linear-gradient(135deg, rgb(var(--nc-cyan-rgb) / .22), rgb(var(--nc-pink-rgb) / .20)); box-shadow: inset 0 0 0 2px rgb(var(--nc-purple-rgb) / .6), 0 0 12px rgb(var(--nc-purple-rgb) / .4); }
+    .tk-cell.sel { box-shadow: inset 0 0 0 3px var(--neon-yellow), 0 0 18px rgb(var(--nc-yellow-rgb) / .55); z-index: 2; }
+    .tk-cell.target { box-shadow: inset 0 0 0 2px rgb(var(--nc-pink-rgb) / .85), 0 0 14px rgb(var(--nc-pink-rgb) / .6); animation: tkTarget 1s ease-in-out infinite; }
+    .tk-cell.cursor { outline: 2px dashed rgba(24,32,52,.65); outline-offset: -4px; }
+    @keyframes tkTarget { 0%,100% { filter: brightness(1); } 50% { filter: brightness(1.35); } }
+
+    .tk-detail { display: flex; gap: 6px 8px; justify-content: center; flex-wrap: wrap; margin: 8px 0 2px; font-size: 11px; color: var(--text-dim); min-height: 20px; }
+    .tk-chip { display: inline-flex; align-items: center; gap: 4px; border: 1px solid rgba(24,32,52,.14); border-radius: 999px; padding: 3px 9px; line-height: 1.3; }
+    .tk-chip b { color: var(--neon-cyan); font-family: var(--font-pixel); font-size: 11px; }
+    .tk-chip.hp b { color: var(--neon-green); }
+    .tk-chip.atk b { color: var(--neon-yellow); }
+    .tk-chip.rng b { color: var(--neon-purple); }
+    .tk-chip.mov b { color: #6fa8ff; }
+    .tk-chip.warn { border-color: rgb(var(--nc-pink-rgb) / .45); color: var(--neon-pink); }
+    .tk-chip.good { border-color: rgb(var(--nc-green-rgb) / .35); color: var(--neon-green); }
+    .tk-endturn { margin: 4px auto 8px; min-width: 150px; }
+    .tk-zoom-bar { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 8px auto 2px; }
+    .tk-zoom-bar .btn { min-width: 44px; min-height: 44px; padding: 0 10px; font-size: 12px; }
+    .tk-zoom-bar .tk-zoom-toggle { min-width: 92px; font-size: 11px; }
+    .tk-zoom-hint { font-size: 11px; color: var(--text-dim); margin: 2px 0 6px; line-height: 1.5; }
+    .tk-legend { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; font-size: 11px; color: var(--text-dim); margin-top: 6px; }
+    .tk-legend span { display: inline-flex; align-items: center; gap: 4px; }
+    .tk-dot { display: inline-block; width: 10px; height: 10px; border-radius: 3px; }
+
+    /* ---------- 结算/浮层 ---------- */
+    .tk-overlay {
+      position: fixed; inset: 0; z-index: 60; display: flex; align-items: center; justify-content: center;
+      background: var(--nc-stage-2); padding: 16px;
+    }
+    .tk-overlay.hidden { display: none; }
+    .tk-modal {
+      background: var(--bg-panel); border: 1px solid var(--accent, #00f0ff); border-radius: 12px;
+      padding: 20px; width: min(420px, 94vw); text-align: center;
+      box-shadow: 0 0 30px color-mix(in srgb, var(--accent, #00f0ff) 25%, transparent);
+    }
+    .tk-modal h2 { font-family: var(--font-pixel); font-size: 15px; margin-bottom: 10px; line-height: 1.5; }
+    .tk-modal h2.win { color: var(--neon-green); text-shadow: 0 0 10px rgb(var(--nc-green-rgb) / .6); }
+    .tk-modal h2.lose { color: var(--neon-pink); text-shadow: 0 0 10px rgb(var(--nc-pink-rgb) / .6); }
+    .tk-modal p { font-size: 12px; color: var(--text-dim); line-height: 1.8; margin-bottom: 12px; }
+    .tk-result { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 4px 0 14px; }
+    .tk-result div { border: 1px solid rgba(24,32,52,.12); border-radius: 8px; padding: 7px 8px; font-size: 11px; color: var(--text-dim); }
+    .tk-result b { display: block; font-family: var(--font-pixel); font-size: 14px; color: var(--neon-yellow); margin-top: 3px; }
+    .tk-result .rec b { color: var(--neon-green); }
+    .tk-modal .game-controls { gap: 8px; margin: 0; }
+    #tk-battle .game-controls.is-hidden { display: none; }
+    .tk-modal .btn { font-size: 11px; padding: 10px 14px; }
+
+  </style>
+</head>
+<body data-game-id="tactics" data-game-title="战棋对决" data-best-mode="max">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">战棋对决</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">战棋对决：回合制战棋：兵种克制 + 移动/攻击范围，三关递进挑战 AI 军团。 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>目标</h3><p>回合制战棋：指挥你的小队，歼灭敌方全部单位。3 章 9 关，第 6、9 关有 Boss。每回合每个单位只能移动一次 + 行动一次，移动后不可再次移动。</p></li><li><h3>操作</h3><p>点击己方单位(青)选中 → 蓝色格可移动、红色格可攻击。先点蓝格移动，再点敌人攻击；同一单位一回合只能移动一次，移动后不能取消再移动。点「结束回合」让全部敌人依次行动。键盘：方向键移光标、回车选择、Esc 取消、空格结束回合。</p></li><li><h3>兵种与地形</h3><p>剑士 近战/残血狂暴 · 弓箭手 射程3 · 法师 射程2 · 骑兵 坦克/冲锋 · 火枪手 射程3穿甲。克制：剑士克弓、弓克法、法克剑(+2)。高地(▲)攻击+1、远程+1射程；森林(❖)减伤2并更难命中。攻击有命中率、伤害浮动与暴击，近战可反击。</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../sectorsiege/">灵脉争锋</a></li><li><a href="../towerdefense/">塔防</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">Tactics — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Objective</h3><p>Turn-based tactics: wipe out every enemy unit. 3 chapters, 9 levels; bosses at levels 6 and 9. Each unit moves once and acts once per turn — no second move after moving.</p></li><li><h3>Controls</h3><p>Tap a friendly unit (cyan) → blue cells move, red cells attack. Move first, then attack; each unit moves only once per turn and cannot move again after cancelling. End Turn lets every enemy act in sequence. Keyboard: arrows move the cursor, Enter selects, Esc cancels, Space ends the turn.</p></li><li><h3>Units &amp; Terrain</h3><p>Sword: melee/berserk when low · Archer: range 3 · Mage: range 2 · Knight: tank/charge · Gunner: range 3 + armor-piercing. Counters: Sword &gt; Archer, Archer &gt; Mage, Mage &gt; Sword (+2). High ground (▲): +1 ATK and +1 range for ranged; Forest (❖): -2 damage and harder to hit. Attacks have hit chance, damage variance and crits; melee units may counter.</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../sectorsiege/">灵脉争锋</a></li><li><a href="../towerdefense/">塔防</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261218a2"></script>
+  <script src="../../kit/game-storage.js?v=20261218a2"></script>
+  <script src="../../kit/game-input.js?v=20261218a2"></script>
+  <script src="../../kit/game-loop.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261218a2"></script>
+  <script src="tactics-i18n.js?v=20261218a2"></script>
+  <script src="../../games.js?v=20261218a2"></script>
+  <script src="../../kit/game-extras.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261218a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261218a2"></script>
+  <script src="../../kit/game-shell.js?v=20261218a2"></script>
+  <script src="tactics.js?v=20261218a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261218a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261218a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261218a2"></script>
+  <script src="../../shell/shell.js?v=20261218a2"></script>
+</body>
+</html>

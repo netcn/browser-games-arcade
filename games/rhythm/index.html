@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">节拍脉冲 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 节拍脉冲：跟着节拍在判定点点击，连续命中把连击倍数叠上去。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/rhythm/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="节拍脉冲 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 节拍脉冲：跟着节拍在判定点点击，连续命中把连击倍数叠上去。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/rhythm/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="节拍脉冲 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 节拍脉冲：跟着节拍在判定点点击，连续命中把连击倍数叠上去。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261218a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261218a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "节拍脉冲",
+  "url": "https://game.netcn.org/games/rhythm/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 节拍脉冲：跟着节拍在判定点点击，连续命中把连击倍数叠上去。 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261218a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261218a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261218a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261218a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261218a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261218a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261218a2">
+  <style>
+    .rh-wrap { padding: 10px 12px 16px; width: min(420px, 100%); margin: 0 auto; text-align: center; box-sizing: border-box; }
+    .rh-stage { position: relative; }
+    .rh-canvas {
+      display: block; width: 100%; height: auto; border-radius: 10px; background: var(--nc-stage-2);
+      box-shadow: 0 0 18px rgb(var(--nc-pink-rgb) / 0.18); touch-action: none; max-width: 100%;
+    }
+    .rh-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 10px;
+      font-size: 11px; color: var(--text-dim); margin: 6px 2px; }
+    .rh-top b { color: var(--neon-cyan); font-family: var(--font-pixel); font-size: 11px; }
+    .rh-msg { min-height: 18px; font-size: 11px; font-family: var(--font-pixel); color: var(--neon-green);
+      margin: 6px 0; line-height: 1.7; padding: 0 3px; overflow-wrap: anywhere; white-space: pre-line; }
+    .rh-screen { position: absolute; inset: 0; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 9px; padding: 12px 11px; box-sizing: border-box;
+      border-radius: 10px; z-index: 2; overflow-y: auto;
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      border: 1px solid rgb(var(--nc-pink-rgb) / 0.28); }
+    .rh-screen.hidden { display: none; }
+    #rh-menu { justify-content: flex-start; }
+    #rh-menu .nc-mv { width: 100%; max-width: 680px; margin-bottom: 2px; }
+    .rh-screen-title { font-family: var(--font-pixel); font-size: 16px; color: var(--text-main);
+      text-shadow: 0 0 14px rgb(var(--nc-pink-rgb) / 0.65); line-height: 1.5; }
+    .rh-screen-sub { font-size: 11px; color: var(--text-dim); line-height: 1.7; max-width: 300px; }
+    .rh-songs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; width: 100%; }
+    .rh-song {
+      min-height: 48px; padding: 5px 3px; border-radius: 8px; cursor: pointer;
+      background: rgba(24,32,52,0.04); border: 1px solid rgba(24,32,52,0.13);
+      color: var(--text-dim); font-family: inherit; touch-action: manipulation;
+    }
+    .rh-song b { display: block; font-family: var(--font-pixel); font-size: 9.5px; line-height: 1.5; color: var(--text-main); }
+    .rh-song span { display: block; font-size: 9.5px; opacity: .75; margin-top: 2px; line-height: 1.4; }
+    .rh-song.selected { border-color: var(--neon-cyan); background: rgb(var(--nc-cyan-rgb) / 0.11); box-shadow: var(--ui-shadow); }
+    .rh-diffs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; width: 100%; }
+    .rh-diff { display: flex; flex-direction: column; gap: 2px; padding: 7px 3px; border-radius: 8px;
+      background: rgba(24,32,52,0.04); border: 1px solid rgba(24,32,52,0.14);
+      color: var(--text-dim); cursor: pointer; font-family: inherit; min-height: 48px; }
+    .rh-diff b { font-family: var(--font-pixel); font-size: 11px; color: var(--text-main); }
+    .rh-diff span { font-size: 9.5px; opacity: 0.8; }
+    .rh-diff.selected { border-color: var(--neon-cyan); background: rgb(var(--nc-cyan-rgb) / 0.12);
+      box-shadow: var(--ui-shadow); }
+    .rh-best { font-size: 11px; color: var(--text-dim); }
+    .rh-calib {
+      width: 100%; background: rgba(24,32,52,0.035); border: 1px solid rgba(24,32,52,0.12);
+      border-radius: 8px; padding: 6px 7px; box-sizing: border-box; text-align: left;
+    }
+    .rh-calib-head { display: flex; justify-content: space-between; align-items: center; font-size: 11px; color: var(--text-dim); }
+    .rh-calib-head b { color: var(--neon-yellow); font-family: var(--font-pixel); font-size: 11px; }
+    .rh-calib-row { display: flex; align-items: center; gap: 6px; margin-top: 4px; }
+    .rh-calib-row input[type=range] { flex: 1 1 auto; min-width: 0; accent-color: var(--neon-cyan); height: 24px; }
+    .rh-calib-btn {
+      flex: 0 0 auto; min-width: 44px; min-height: 44px; border-radius: 7px; cursor: pointer;
+      background: rgba(24,32,52,0.06); border: 1px solid rgba(24,32,52,0.16);
+      color: var(--text-main); font-family: var(--font-pixel); font-size: 10px;
+    }
+    .rh-calib-foot { display: flex; align-items: center; gap: 8px; margin-top: 5px; }
+    .rh-calib-test {
+      flex: 1 1 auto; min-height: 44px; border-radius: 7px; cursor: pointer;
+      background: rgb(var(--nc-cyan-rgb) / 0.10); border: 1px solid rgb(var(--nc-cyan-rgb) / 0.4);
+      color: var(--neon-cyan); font-family: var(--font-pixel); font-size: 9.5px;
+    }
+    .rh-calib-dot {
+      flex: 0 0 auto; width: 20px; height: 20px; border-radius: 50%;
+      background: rgb(var(--nc-cyan-rgb) / 0.18); border: 1px solid rgb(var(--nc-cyan-rgb) / 0.5);
+      transition: transform .12s ease, background .12s ease;
+    }
+    .rh-calib-dot.beat { transform: scale(1.45); background: #00f0ff; box-shadow: var(--ui-shadow); }
+    .rh-screen-btns { display: flex; flex-wrap: wrap; gap: 7px; justify-content: center; }
+    .rh-screen-btns .btn { min-height: 44px; font-size: 11px; }
+    .rh-res-grid { display: flex; flex-direction: column; gap: 3px; min-width: 220px;
+      background: rgba(24,32,52,0.04); border-radius: 10px; padding: 8px 14px; }
+    .rh-res-row { display: flex; justify-content: space-between; gap: 20px; font-size: 11px;
+      color: var(--text-dim); }
+    .rh-res-row b { color: var(--neon-cyan); font-weight: 600; }
+    .rh-res-new { margin-top: 2px; color: var(--neon-yellow); font-family: var(--font-pixel); font-size: 10px; }
+    .rh-grade { font-family: var(--font-pixel); font-size: 40px; line-height: 1; font-weight: 700; }
+    .grade-S { color: #39ff14; text-shadow: 0 0 22px rgb(var(--nc-green-rgb) / 0.8); }
+    .grade-A { color: #00f0ff; text-shadow: 0 0 20px rgb(var(--nc-cyan-rgb) / 0.8); }
+    .grade-B { color: #ffe600; text-shadow: 0 0 18px rgb(var(--nc-yellow-rgb) / 0.7); }
+    .grade-C { color: #ff8f2d; text-shadow: 0 0 16px rgba(255,143,45,0.6); }
+    .grade-D { color: #ff5c74; text-shadow: 0 0 16px rgba(255,92,116,0.6); }
+    .rh-lanes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; margin-top: 7px; }
+    .rh-lane-pad {
+      min-height: 48px; border-radius: 9px; cursor: pointer; touch-action: none;
+      user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent;
+      background: rgba(24,32,52,0.045); border: 1px solid rgba(24,32,52,0.14);
+      color: var(--text-dim); font-family: var(--font-pixel); font-size: 12px;
+    }
+    .rh-lane-pad.held { background: currentColor; color: #05050c; box-shadow: 0 0 16px currentColor; }
+    .rh-wrap > .game-controls .btn:disabled { opacity: .4; cursor: default; }
+    @media (max-width: 420px) {
+      .rh-wrap { padding: 8px 10px 10px; }
+      .rh-msg { font-size: 11px; line-height: 1.65; margin: 5px 0 2px; }
+      .rh-lanes { margin-top: 5px; }
+      .rh-wrap > .game-controls { margin: 6px 0; }
+    }
+  </style>
+</head>
+<body data-game-id="rhythm" data-game-title="节拍脉冲" data-best-mode="max">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">节拍脉冲</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">节拍脉冲：跟着节拍在判定点点击，连续命中把连击倍数叠上去。 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>目标</h3><p>音符下落到判定线时精准击打，连击不断分数越高，准确率决定 S / A / B / C / D 评级。</p></li><li><h3>操作</h3><p>D / F / J / K 或 ← ↓ ↑ → 对应四条轨道；长按音符要按住到尾段，菱形滑动音符要朝箭头方向滑；触屏可直接点按四轨热区。空格 / P 暂停。</p></li><li><h3>计分</h3><p>判定为 完美 / 很棒 / 不错 / 漏击，连击与长按持续加分；结算显示分项、准确率与评级，并写入最高分。可在选曲页做 ±300ms 音频偏移校准。</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../pixelbird/">像素穿云</a></li><li><a href="../catch/">接物大作战</a></li><li><a href="../bullethell/">弹幕射击</a></li><li><a href="../platformer/">平台跳跃</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">Pulse Tap — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Objective</h3><p>Hit notes exactly on the judgment line; longer combos score higher, and accuracy decides your S / A / B / C / D grade.</p></li><li><h3>Controls</h3><p>D / F / J / K or ← ↓ ↑ → map to the four lanes; hold notes must be held to the tail, diamond notes need a swipe matching the arrow; touch the four lane pads on mobile. Space / P pauses.</p></li><li><h3>Scoring</h3><p>Grades are PERFECT / GREAT / GOOD / MISS; combos and sustained holds add points. Results show the breakdown, accuracy and grade, and save your best. Audio offset can be calibrated ±300ms on the song menu.</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../pixelbird/">像素穿云</a></li><li><a href="../catch/">接物大作战</a></li><li><a href="../bullethell/">弹幕射击</a></li><li><a href="../platformer/">平台跳跃</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261218a2"></script>
+  <script src="../../kit/game-storage.js?v=20261218a2"></script>
+  <script src="../../kit/game-input.js?v=20261218a2"></script>
+  <script src="../../kit/game-loop.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261218a2"></script>
+  <script src="rhythm-i18n.js?v=20261218a2"></script>
+  <script src="../../games.js?v=20261218a2"></script>
+  <script src="../../kit/game-extras.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261218a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261218a2"></script>
+  <script src="../../kit/game-shell.js?v=20261218a2"></script>
+  <script src="rhythm.js?v=20261218a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261218a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261218a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261218a2"></script>
+  <script src="../../shell/shell.js?v=20261218a2"></script>
+</body>
+</html>

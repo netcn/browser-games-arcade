@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">太空射击 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 太空射击：左右闪避加射击，清掉成波的外星战机，别让它们压到底线。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/spaceshooter/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="太空射击 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 太空射击：左右闪避加射击，清掉成波的外星战机，别让它们压到底线。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/spaceshooter/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="太空射击 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 太空射击：左右闪避加射击，清掉成波的外星战机，别让它们压到底线。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261218a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261218a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "太空射击",
+  "url": "https://game.netcn.org/games/spaceshooter/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 太空射击：左右闪避加射击，清掉成波的外星战机，别让它们压到底线。 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261218a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261218a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261218a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261218a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261218a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261218a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261218a2">
+  <style>
+    .ss-wrap { padding: 14px; width: min(520px, 100%); margin: 0 auto; text-align: center; }
+    .ss-hud { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px;
+      font-size: 12px; color: var(--text-dim); margin-bottom: 6px; }
+    .ss-hud-item { display: inline-flex; align-items: baseline; gap: 6px; }
+    .ss-hud-item em { font-style: normal; font-size: 11px; letter-spacing: 1px; opacity: .8; }
+    .ss-hud-item b { font-family: var(--font-pixel); font-weight: 400; font-size: 12px;
+      color: var(--neon-cyan); text-shadow: 0 0 8px rgb(var(--nc-cyan-rgb) / 0.45); }
+    .ss-stage { position: relative; width: min(480px, 92vw); margin: 0 auto; }
+    .ss-canvas { display: block; width: 100% !important; height: auto !important;
+      border-radius: 12px; background: #05060f; touch-action: none;
+      border: 1px solid rgb(var(--nc-cyan-rgb) / 0.22);
+      box-shadow: var(--ui-shadow); }
+    .ss-bossbar { position: absolute; top: 10px; left: 16px; right: 16px; z-index: 5;
+      display: flex; align-items: center; gap: 8px; }
+    .ss-bossbar span { font-family: var(--font-pixel); font-size: 10px; color: var(--neon-pink);
+      text-shadow: 0 0 10px rgb(var(--nc-pink-rgb) / 0.8); }
+    .ss-bossbar i { flex: 1; height: 10px; display: block; overflow: hidden; border-radius: 5px;
+      border: 1px solid rgb(var(--nc-pink-rgb) / 0.6); background: var(--nc-stage-2); }
+    .ss-bossbar b { display: block; height: 100%; width: 100%;
+      background: linear-gradient(90deg, #ff2d95, #ffe600);
+      box-shadow: 0 0 12px rgb(var(--nc-pink-rgb) / 0.7); transition: width 0.1s linear; }
+    .ss-overlay { position: absolute; inset: 0; z-index: 6; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 14px; padding: 24px;
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      border-radius: 12px; backdrop-filter: blur(3px); }
+    #ss-overlay { justify-content: flex-start; gap: 8px; padding: 10px;
+      background: radial-gradient(ellipse at 50% 12%, rgba(28,32,66,.97), rgba(4,5,12,.99));
+      border: 1px solid rgb(var(--nc-cyan-rgb) / .38); }
+    #ss-overlay h2 { color: #dff8ff; }
+    #ss-overlay .ss-ov-text { color: rgba(205,225,250,.8); }
+    #ss-overlay .ss-select-label { color: rgba(168,205,235,.76); }
+    #ss-overlay .ss-opt { background: rgba(0,240,255,.075); border-color: rgba(0,240,255,.34); color: #e6f6ff; min-height: 44px; }
+    #ss-overlay .ss-opt b { color: #7de9ff; }
+    #ss-overlay .ss-opt i { color: rgba(196,220,242,.78); opacity: 1; }
+    #ss-overlay .ss-opt.on { border-color: var(--neon-yellow); background: linear-gradient(180deg, #fff3c4, #ffdf85); color: #151b2e !important; box-shadow: 0 0 18px rgba(255,230,0,.28); }
+    #ss-overlay .ss-opt.on b { color: #151b2e !important; }
+    #ss-overlay .ss-opt.on i { color: #3d3a18 !important; }
+    #ss-overlay .ss-opt.on * { color: #151b2e !important; }
+    #ss-overlay .ss-ov-inner { gap: 5px; }
+    #ss-select .nc-mv { width: min(300px, 100%); margin-bottom: 1px; border-color: rgb(var(--nc-cyan-rgb) / .32); }
+    .ss-overlay h2 { margin: 0; font-family: var(--font-pixel); font-size: 15px; line-height: 1.6;
+      color: var(--neon-cyan); text-shadow: 0 0 14px rgb(var(--nc-cyan-rgb) / 0.65); }
+    .ss-ov-text { font-size: 13px; line-height: 1.9; color: var(--text-dim); max-width: 320px; }
+    .ss-ov-btns { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+    .ss-msg { min-height: 20px; font-size: 12px; color: var(--neon-cyan); margin: 8px 0 4px;
+      line-height: 1.6; transition: color 0.2s; }
+    .ss-tools { display: flex; gap: 10px; justify-content: center; margin-bottom: 8px; flex-wrap: wrap; }
+    .ss-tools.ss-tools-hidden { display: none; }
+    .ss-help { font-size: 12px; color: var(--text-dim); line-height: 1.7; text-align: left;
+      background: rgba(24,32,52,0.04); border-radius: 10px; padding: 10px 12px; }
+    .ss-hide { display: none !important; }
+    @media (max-width: 400px) {
+      .ss-hud { gap: 4px 10px; }
+      .ss-hud-item b { font-size: 11px; }
+      .ss-ov-text { font-size: 12px; }
+    }
+  </style>
+</head>
+<body data-game-id="spaceshooter" data-game-title="太空射击" data-best-mode="max">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">太空射击</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">太空射击：左右闪避加射击，清掉成波的外星战机，别让它们压到底线。 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>目标</h3><p>战役模式穿过 10 波敌军并击败 Boss 即可通关；无尽模式则会不断刷新波次与词缀，直到生命归零。</p></li><li><h3>操作</h3><p>方向键 / WASD 移动，自动开火；P 或 Esc 暂停；空格 / B 释放炸弹，L 切换僚机编队。触屏拖拽移动，下方按钮同样可用。</p></li><li><h3>护盾</h3><p>护盾优先抵挡伤害。盾被打空后会进入 6~8 秒冷却，HUD 显示倒计时，之后逐段充能，不会瞬间回满。</p></li><li><h3>僚机与词缀</h3><p>击落精英或 Boss 阶段转换会掉落僚机，最多两架。无尽模式每 5 波叠加 1 条词缀，真实改变敌速、弹幕、计分与恢复。</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../pixelbird/">像素穿云</a></li><li><a href="../catch/">接物大作战</a></li><li><a href="../bullethell/">弹幕射击</a></li><li><a href="../platformer/">平台跳跃</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">Space Shooter — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Objective</h3><p>Campaign mode: survive 10 waves and beat the Boss to win. Endless mode keeps stacking waves and affixes until your lives run out.</p></li><li><h3>Controls</h3><p>Arrows / WASD move with auto-fire; P or Esc pauses; Space / B fires a bomb; L switches wing formation. On touch, drag the playfield and use the on-screen buttons.</p></li><li><h3>Shields</h3><p>Shields absorb hits first. When depleted they enter a 6-8 second cooldown shown on the HUD, then recharge one segment at a time; they never refill instantly.</p></li><li><h3>Wings &amp; Affixes</h3><p>Elites and Boss phase shifts drop wingmen (max two). Endless mode adds one affix every 5 waves, actually changing enemy speed, density, scoring and recovery.</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../pixelbird/">像素穿云</a></li><li><a href="../catch/">接物大作战</a></li><li><a href="../bullethell/">弹幕射击</a></li><li><a href="../platformer/">平台跳跃</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261218a2"></script>
+  <script src="../../kit/game-storage.js?v=20261218a2"></script>
+  <script src="../../kit/game-input.js?v=20261218a2"></script>
+  <script src="../../kit/game-loop.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261218a2"></script>
+  <script src="spaceshooter-i18n.js?v=20261218a2"></script>
+  <script src="../../games.js?v=20261218a2"></script>
+  <script src="../../kit/game-extras.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261218a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261218a2"></script>
+  <script src="../../kit/game-shell.js?v=20261218a2"></script>
+  <script src="spaceshooter.js?v=20261218a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261218a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261218a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261218a2"></script>
+  <script src="../../shell/shell.js?v=20261218a2"></script>
+</body>
+</html>

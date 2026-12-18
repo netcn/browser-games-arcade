@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">数织 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 数织：按每行每列的数字线索涂格，慢慢显出藏着的图案。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/nonogram/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="数织 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 数织：按每行每列的数字线索涂格，慢慢显出藏着的图案。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/nonogram/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="数织 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 数织：按每行每列的数字线索涂格，慢慢显出藏着的图案。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261218a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261218a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "数织",
+  "url": "https://game.netcn.org/games/nonogram/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 数织：按每行每列的数字线索涂格，慢慢显出藏着的图案。 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261218a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261218a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261218a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261218a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261218a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261218a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261218a2">
+  <style>
+    .no-wrap { padding: 14px 0 22px; width: min(430px, 100vw); max-width: 100%; text-align: center; box-sizing: border-box; }
+    .no-diff { display: flex; gap: 6px; justify-content: center; margin-bottom: 8px; flex-wrap: wrap; }
+    .no-diff .mode-btn { font-size: 11px; padding: 8px 10px; border-radius: 9px; min-width: 44px; min-height: 44px; }
+    .no-diff .mode-btn.selected { background: rgb(var(--nc-cyan-rgb) / .18); border-color: rgb(var(--nc-cyan-rgb) / .65); color: var(--neon-cyan); box-shadow: var(--ui-shadow); }
+    .no-daily-row { display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 12px; flex-wrap: wrap; }
+    .no-daily-btn { font-size: 11px; padding: 7px 12px; min-height: 44px; }
+    .no-daily-btn.done { border-color: rgba(0,255,140,.5); color: var(--neon-green); }
+    .no-daily-btn.selected { background: rgba(180,80,255,.16); border-color: rgba(190,110,255,.6); color: #d9b0ff; }
+    .no-daily-info { font-size: 11px; color: var(--text-dim); }
+    .no-view { width: 100%; max-height: min(52vh, calc(100vh - 395px)); margin: 0 auto; overflow: auto; box-sizing: border-box;
+      overscroll-behavior: contain; touch-action: pan-x pan-y; -webkit-overflow-scrolling: touch;
+      scrollbar-width: thin; scrollbar-color: rgb(var(--nc-cyan-rgb) / .45) transparent; }
+    .no-stage { position: relative; display: block; width: calc(100% * var(--no-zoom, 1)); max-width: none;
+      padding: 10px; margin: 0 auto; border-radius: 16px; box-sizing: border-box;
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      box-shadow: var(--ui-shadow); }
+    .no-grid { display: grid; grid-template-columns: var(--hc, 32px) repeat(var(--n, 5), 1fr); gap: 2px;
+      width: 100%; margin: 0 auto; }
+    .no-zoom { display: flex; align-items: center; justify-content: center; gap: 6px; margin: 8px auto 0; }
+    .no-zbtn { min-width: 44px; min-height: 44px; padding: 4px 10px; border-radius: 10px; cursor: pointer;
+      font-family: var(--font-pixel); font-size: 14px; line-height: 1.1;
+      background: rgb(var(--nc-cyan-rgb) / 0.10); color: var(--neon-cyan);
+      border: 1px solid rgb(var(--nc-cyan-rgb) / 0.35); transition: all .15s; }
+    .no-zbtn:active { background: rgb(var(--nc-cyan-rgb) / 0.28); }
+    .no-zbtn:disabled { opacity: .35; cursor: default; }
+    .no-zlbl { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px;
+      min-width: 78px; font-family: var(--font-pixel); color: var(--neon-yellow);
+      border-color: rgb(var(--nc-yellow-rgb) / 0.38); background: rgb(var(--nc-yellow-rgb) / 0.08); }
+    .no-zlbl b { font-size: 13px; font-weight: 400; }
+    .no-zlbl span { font-size: 10px; color: var(--text-dim); }
+    .no-zreset { font-family: inherit; font-size: 11px; color: var(--text-dim); }
+    .no-grid.big { gap: 1px; }
+    .no-unit { display: flex; align-items: center; justify-content: center; font-size: 11px; font-family: var(--font-pixel); color: var(--text-dim); }
+    .no-corner { color: rgba(24,32,52,.18); font-size: 12px; }
+    .no-hint { gap: 2px; transition: color .25s; }
+    .no-rowhint { flex-direction: row; }
+    .no-colhint { flex-direction: column; }
+    .no-hint span { font-size: .92em; line-height: 1; }
+    .no-hint.done { color: var(--neon-green); text-shadow: 0 0 8px rgba(0,255,140,.5); animation: noClueDone .5s ease-out; }
+    @keyframes noClueDone { 0% { transform: scale(1); } 45% { transform: scale(1.18); } 100% { transform: scale(1); } }
+    .no-cell { position: relative; aspect-ratio: 1 / 1; padding: 0; border-radius: 5px; cursor: pointer;
+      background: rgba(24,32,52,.05); border: 1px solid rgba(24,32,52,.14);
+      transition: background .18s ease, box-shadow .22s ease, transform .14s ease;
+      -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+    .no-grid.big .no-cell { border-radius: 3px; }
+    .no-cell:hover { border-color: rgb(var(--nc-cyan-rgb) / .5); box-shadow: var(--ui-shadow); }
+    .no-cell:active { transform: scale(.94); background: rgb(var(--nc-cyan-rgb) / .2); }
+    .no-cell.filled { background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2)); border-color: rgb(var(--nc-cyan-rgb) / .75);
+      box-shadow: var(--ui-shadow); }
+    .no-cell.filled.ripple::before { background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2)); }
+    .no-cell.ripple::before { content: ''; position: absolute; inset: -2px; border-radius: 6px; pointer-events: none;
+      background: radial-gradient(circle, rgb(var(--nc-cyan-rgb) / .8), transparent 70%);
+      animation: noRipple .5s ease-out forwards; }
+    @keyframes noRipple { 0% { transform: scale(.25); opacity: 1; } 100% { transform: scale(1.5); opacity: 0; } }
+    .no-cell.crossed::after { content: '×'; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+      color: var(--neon-pink); font-size: 14px; font-weight: 700; }
+    .no-grid.big .no-cell.crossed::after { font-size: 11px; }
+    .no-cell.cursor { outline: 2px dashed var(--neon-cyan); outline-offset: -2px; }
+    .no-cell.pop { animation: noPop .3s cubic-bezier(.34,1.4,.5,1); }
+    @keyframes noPop { 0% { transform: scale(.82); } 55% { transform: scale(1.06); } 100% { transform: scale(1); } }
+    .no-cell.wrong { animation: noWrong .5s ease-in-out 3; background: rgba(255,60,90,.55) !important; box-shadow: 0 0 12px rgba(255,60,90,.7) !important; }
+    @keyframes noWrong { 0%,100% { transform: translateX(0); } 30% { transform: translateX(-3px); } 70% { transform: translateX(3px); } }
+    .no-overlay { position: absolute; inset: 0; z-index: 9800; display: none; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
+      border-radius: 16px; padding: 16px; background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2)); }
+    .no-overlay.show { display: flex; animation: noFade .24s ease-out; }
+    @keyframes noFade { from { opacity: 0; transform: scale(.96); } to { opacity: 1; transform: scale(1); } }
+    .no-ov-title { font-family: var(--font-pixel); font-size: clamp(15px, 4.5vw, 20px); color: var(--neon-yellow); text-shadow: 0 0 14px rgb(var(--nc-yellow-rgb) / .6); }
+    .no-ov-stats { font-size: 13px; color: var(--text-dim); line-height: 1.95; }
+    .no-ov-stats b { color: var(--text-main); font-family: var(--font-pixel); font-size: 14px; }
+    .no-pic-name { color: var(--neon-cyan); font-size: 14px; }
+    .no-best { color: var(--neon-green); font-size: 12px; margin-top: 4px; }
+    .no-ov-btns { display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap; justify-content: center; }
+    .no-ov-btns .btn { font-size: 12px; padding: 9px 14px; }
+    .no-head { display: flex; justify-content: space-around; align-items: center; margin: 14px auto 0; width: min(346px, calc(100% - 48px));
+      background: rgba(24,32,52,.04); border: 1px solid rgba(24,32,52,.07); border-radius: 12px; padding: 8px 6px; }
+    .no-stat { display: flex; flex-direction: column; gap: 2px; }
+    .no-stat span { font-size: 11px; color: var(--text-dim); letter-spacing: .08em; }
+    .no-stat b { font-family: var(--font-pixel); font-size: 13px; color: var(--neon-cyan); }
+    .no-msg { min-height: 18px; font-size: 12px; color: var(--neon-pink); margin-top: 10px; }
+    .no-actions { display: flex; gap: 6px; justify-content: center; margin-top: 8px; flex-wrap: wrap; }
+    .no-actions .btn { font-size: 12px; padding: 9px 12px; min-height: 44px; }
+    .no-actions .btn.on { background: rgb(var(--nc-cyan-rgb) / .22); border-color: rgb(var(--nc-cyan-rgb) / .6); color: var(--neon-cyan); }
+    .no-ov-btns .btn { min-height: 44px; }
+    @media (max-width: 480px) {
+      .no-diff .mode-btn, .no-daily-btn { min-height: 44px; }
+    }
+
+    /* 2026-11-18 手机端：尺寸按钮收成一行，棋盘用白纸+墨块提高对比 */
+    @media (max-width: 640px) {
+      .no-diff { flex-wrap: nowrap; gap: 5px; }
+      .no-diff .mode-btn { flex: 1 1 0; min-width: 0; min-height: 44px; padding: 6px 3px; font-size: 10.5px; }
+      .no-daily-btn { min-height: 44px; padding: 5px 10px; font-size: 10.5px; }
+      .no-daily-info { font-size: 10.5px; }
+      .no-stage { padding: 7px; }
+      .no-zbtn { min-height: 44px; min-width: 44px; }
+      .no-zlbl { min-width: 66px; }
+      .no-zlbl b { font-size: 12px; }
+      .no-zlbl span { font-size: 9.5px; }
+    }
+    html[data-theme="light"] .no-cell,
+    html:not([data-theme="dark"]) .no-cell {
+      background: #ffffff; border-color: #d5ddea;
+      box-shadow: inset 0 1px 0 #fff, 0 1px 2px rgba(16, 24, 40, .06);
+    }
+    html[data-theme="light"] .no-cell.filled,
+    html:not([data-theme="dark"]) .no-cell.filled {
+      background: #2b3446; border-color: #2b3446;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.14), 0 1px 2px rgba(16,24,40,.18);
+    }
+    html[data-theme="light"] .no-cell.filled.ripple::before,
+    html:not([data-theme="dark"]) .no-cell.filled.ripple::before { background: #2b3446; }
+  </style>
+</head>
+<body data-game-id="nonogram" data-game-title="数织" data-best-mode="min">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">数织</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">数织：按每行每列的数字线索涂格，慢慢显出藏着的图案。 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>目标</h3><p>根据行列提示的数字，在网格中涂出隐藏图案；五档棋盘 5×5 / 8×8 / 10×10 / 12×12 / 15×15，全部保证唯一解。</p></li><li><h3>提示</h3><p>每行/列上的数字表示连续亮格的段长（如「2 1」=先 2 格亮、再 1 格亮）。行/列线索变绿表示该线已与答案完全一致。</p></li><li><h3>操作</h3><p>左键涂色，右键或「叉标」模式标记空格；方向键移动、空格涂色、X 叉标。提示每局 3 次，检查错误格会加罚时。</p></li><li><h3>每日 / 计分</h3><p>每日挑战用当天日期作 seed 固定一题，完成会记录连续天数。分数 = 用时 + 棋盘系数 + 失误×15 + 提示×25；用时越短越好。</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../minesweeper/">扫雷</a></li><li><a href="../shikaku/">方形分割</a></li><li><a href="../fillomino/">拼图填数</a></li><li><a href="../game24/">24点</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">数织 — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Goal</h3><p>Use the row/column numbers to reveal the hidden picture — five board sizes: 5×5 / 8×8 / 10×10 / 12×12 / 15×15, all with a unique solution.</p></li><li><h3>Clues</h3><p>Each number is the length of a consecutive run of filled cells (e.g. &quot;2 1&quot; = 2 cells, then 1). A clue turns green when that line matches the answer exactly.</p></li><li><h3>Controls</h3><p>Click to fill, right-click or Mark mode to cross out. Arrows move, Space fills, X marks. You have 3 hints per game; failed checks add a time penalty.</p></li><li><h3>Daily / Scoring</h3><p>The daily challenge picks a fixed puzzle from the date seed and records your streak. Score = time + board factor + 15 per failed check + 25 per hint; faster is better.</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../minesweeper/">扫雷</a></li><li><a href="../shikaku/">方形分割</a></li><li><a href="../fillomino/">拼图填数</a></li><li><a href="../game24/">24点</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261218a2"></script>
+  <script src="../../kit/game-storage.js?v=20261218a2"></script>
+  <script src="../../kit/game-input.js?v=20261218a2"></script>
+  <script src="../../kit/game-loop.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261218a2"></script>
+  <script src="nonogram-i18n.js?v=20261218a2"></script>
+  <script src="../../games.js?v=20261218a2"></script>
+  <script src="../../kit/game-extras.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261218a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261218a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261218a2"></script>
+  <script src="../../kit/game-shell.js?v=20261218a2"></script>
+  <script src="nonogram-core.js?v=20261218a2"></script>
+  <script src="nonogram-puzzles.js?v=20261218a2"></script>
+  <script src="nonogram.js?v=20261218a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261218a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261218a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261218a2"></script>
+  <script src="../../shell/shell.js?v=20261218a2"></script>
+</body>
+</html>
