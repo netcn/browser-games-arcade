@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();(function(){try{if(!("serviceWorker" in navigator))return;var sw=navigator.serviceWorker,c=sw.controller;if(!c)return;var done=false;sw.addEventListener("controllerchange",function(){if(done||sw.controller===c)return;done=true;setTimeout(function(){location.reload()},50)});if(sw.getRegistration)sw.getRegistration().then(function(r){if(r&&r.update){try{var p=r.update();if(p&&p.catch)p.catch(function(){})}catch(e){}}}).catch(function(){})}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">切绳救星 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 切绳救星：按顺序割断绳子，让糖果摆进小怪物的嘴里。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/roperescue/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="切绳救星 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 切绳救星：按顺序割断绳子，让糖果摆进小怪物的嘴里。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/roperescue/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="切绳救星 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 切绳救星：按顺序割断绳子，让糖果摆进小怪物的嘴里。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "切绳救星",
+  "url": "https://game.netcn.org/games/roperescue/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 切绳救星：按顺序割断绳子，让糖果摆进小怪物的嘴里。 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261221a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261221a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261221a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261221a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261221a2">
+  <style>
+    .cr-wrap { padding: 10px 12px 16px; width: min(560px, 100%); text-align: center; margin: 0 auto; }
+    .cr-stage { position: relative; border-radius: 10px; overflow: hidden; }
+    .cr-canvas { display: block; width: 100%; height: auto; border-radius: 10px; background: #0d1626;
+      box-shadow: var(--ui-shadow); touch-action: none; cursor: crosshair; max-width: 100%; }
+    .cr-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 3px 10px;
+      font-size: 12px; color: var(--text-dim); margin: 6px 2px; }
+    .cr-top b { color: var(--neon-cyan); font-family: var(--font-pixel); font-size: 11px; }
+    .cr-msg { min-height: 18px; font-size: 12px; color: var(--neon-green); margin: 6px 0; line-height: 1.5; }
+    .cr-screen { position: absolute; inset: 0; display: flex; flex-direction: column;
+      align-items: center; justify-content: flex-start; gap: 8px; padding: 12px 10px;
+      border-radius: 10px; background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      border: 1px solid rgb(var(--nc-cyan-rgb) / 0.25); box-sizing: border-box; z-index: 2;
+      overflow-y: auto; overscroll-behavior: contain; }
+    .cr-screen.hidden { display: none; }
+    #cr-start {
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(24,54,78,.9), rgba(4,10,18,.98)),
+        repeating-linear-gradient(115deg, transparent 0 30px, rgba(0,240,255,.045) 30px 31px);
+      border-color: rgba(0,240,255,.45);
+      box-shadow: inset 0 0 32px rgba(0,240,255,.06), 0 0 26px rgba(0,240,255,.08);
+    }
+    #cr-start .cr-screen-title { color: #dff8ff; text-shadow: 0 0 14px rgba(0,240,255,.7); }
+    #cr-start .cr-screen-sub { color: #a9c4db; }
+    #cr-start .cr-tab { background: rgba(5,16,28,.76); color: #cfe9f5; border-color: rgba(0,240,255,.26); }
+    #cr-start .cr-tab.active { color: #04121a; background: linear-gradient(180deg, #8ff5ff, #00d9e8); border-color: #bffaff; }
+    #cr-start .cr-level-btn { background: linear-gradient(180deg, rgba(18,44,62,.86), rgba(6,17,28,.92)) !important; color: #e6f6ff !important; border-color: rgba(0,240,255,.3) !important; box-shadow: none !important; }
+    #cr-start .cr-level-btn.cleared { color: #b8ffd0 !important; border-color: rgba(94,229,107,.62) !important; }
+    #cr-start .cr-level-btn:hover { background: linear-gradient(180deg, rgba(30,70,94,.95), rgba(8,26,40,.98)) !important; border-color: #45e6ff !important; box-shadow: 0 0 14px rgba(0,240,255,.25) !important; }
+    .cr-screen-title { font-family: var(--font-pixel); font-size: 13px; color: var(--text-main);
+      text-shadow: 0 0 12px rgb(var(--nc-cyan-rgb) / 0.6); line-height: 1.4; margin-top: 2px; }
+    .cr-screen-sub { font-size: 11px; color: var(--text-dim); line-height: 1.6; max-width: 330px; }
+    .cr-chapters { display: flex; flex-wrap: wrap; gap: 5px; justify-content: center; width: 100%; }
+    .cr-tab { min-height: 44px; min-width: 62px; padding: 4px 8px; font-family: var(--font-pixel);
+      font-size: 11px; color: var(--text-dim); background: rgb(var(--nc-cyan-rgb) / 0.04);
+      border: 1px solid rgb(var(--nc-cyan-rgb) / 0.22); border-radius: 6px; cursor: pointer; }
+    .cr-tab.active { color: var(--neon-cyan); border-color: var(--neon-cyan);
+      background: rgb(var(--nc-cyan-rgb) / 0.1); box-shadow: var(--ui-shadow); }
+    .cr-level-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 5px;
+      width: 100%; max-width: 360px; }
+    .cr-level-btn { padding: 4px 2px !important; font-size: 12px !important; min-height: 44px;
+      min-width: 44px; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 3px; line-height: 1; }
+    .cr-level-btn.cleared { color: var(--neon-green); border-color: rgb(var(--nc-green-rgb) / 0.65); }
+    .cr-dots { display: flex; gap: 2px; }
+    .cr-dots i { display: block; width: 4px; height: 4px; border-radius: 50%;
+      background: rgba(24,32,52,0.28); }
+    .cr-dots i.on { background: var(--neon-green); box-shadow: 0 0 5px var(--neon-green); }
+    .cr-screen-btns { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 2px; }
+    .cr-res-grid { display: flex; flex-direction: column; gap: 4px; min-width: 210px;
+      background: rgba(24,32,52,0.04); border-radius: 10px; padding: 8px 14px; }
+    .cr-res-row { display: flex; justify-content: space-between; gap: 22px; font-size: 12px;
+      color: var(--text-dim); }
+    .cr-res-row b { color: var(--neon-cyan); font-weight: 600; }
+    .cr-tools { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;
+      margin: 8px 0 2px; }
+    .cr-tool { min-height: 48px; display: flex; align-items: center; justify-content: center;
+      gap: 7px; padding: 6px 4px; border-radius: 8px; cursor: pointer;
+      border: 1px solid rgb(var(--nc-cyan-rgb) / 0.28); background: rgb(var(--nc-cyan-rgb) / 0.05);
+      color: var(--text-dim); font-family: var(--font-pixel); font-size: 11px; }
+    .cr-tool.active { color: var(--neon-cyan); border-color: var(--neon-cyan);
+      box-shadow: var(--ui-shadow); }
+    .cr-tool span { line-height: 1.3; }
+    .cr-tool em { font-style: normal; color: var(--neon-yellow); font-size: 11px; min-width: 16px; }
+    .cr-ico { display: inline-block; width: 18px; height: 18px; position: relative; flex: 0 0 18px; }
+    .cr-ico-cut::before { content: ''; position: absolute; left: 2px; top: 8px; width: 14px;
+      height: 2px; background: currentColor; box-shadow: 0 0 6px currentColor; }
+    .cr-ico-cut::after { content: ''; position: absolute; left: 7px; top: 4px; width: 4px;
+      height: 10px; border-left: 1px solid currentColor; border-right: 1px solid currentColor;
+      transform: skewX(-18deg); opacity: 0.7; }
+    .cr-ico-freeze::before { content: ''; position: absolute; left: 8px; top: 1px; width: 2px;
+      height: 16px; background: currentColor; box-shadow: 0 0 6px currentColor; }
+    .cr-ico-freeze::after { content: ''; position: absolute; left: 1px; top: 8px; width: 16px;
+      height: 2px; background: currentColor; transform: rotate(45deg);
+      box-shadow: 0 0 6px currentColor; }
+    .cr-ico-hook::before { content: ''; position: absolute; left: 4px; top: 3px; width: 9px;
+      height: 9px; border: 2px solid currentColor; border-radius: 50%; border-right-color: transparent;
+      border-bottom-color: transparent; transform: rotate(-45deg); }
+    .cr-ico-hook::after { content: ''; position: absolute; left: 8px; top: 1px; width: 1px;
+      height: 9px; background: currentColor; }
+    .cr-level-btn:focus-visible, .cr-tool:focus-visible, .cr-tab:focus-visible { outline: 2px solid var(--neon-cyan); outline-offset: 2px; }
+    @media (max-width: 420px) {
+      .cr-wrap { padding: 6px 8px 12px; width: 100%; }
+      .cr-top { font-size: 11px; gap: 2px 7px; }
+      .cr-tool { font-size: 10px; gap: 4px; }
+      .cr-level-btn { font-size: 11px !important; }
+      .cr-screen { gap: 6px; padding: 8px 8px; }
+      .cr-screen-title { font-size: 11px; line-height: 1.3; margin-top: 0; }
+      .cr-chapters, .cr-level-grid { gap: 4px; }
+    }
+    @media (max-width: 340px) {
+      .cr-level-grid { grid-template-columns: repeat(5, 1fr); }
+    }
+  </style>
+</head>
+<body data-game-id="roperescue" data-game-title="切绳救星" data-best-mode="max">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">切绳救星</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">切绳救星：按顺序割断绳子，让糖果摆进小怪物的嘴里。 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>目标</h3><p>救援舱被霓虹绳索吊在梁上。切断绳索，让它摆落进底部的安全救援网。</p></li><li><h3>操作</h3><p>按住并划过绳索即可切线；也可点按绳段。方向键移动准星，空格切断准星附近绳索。</p></li><li><h3>工具</h3><p>切割有次数上限；冻结可短暂减速机关；挂钩能把坠落中的目标临时吊住。数字键 1/2/3 切换。</p></li><li><h3>计分</h3><p>共 60 个手写关卡，之后 61 起进入程序化无限章（每 20 关提升难度，种子固定可复现），另有每日挑战。救下全部目标即过关，剩余切绳与时间会转化为分数，累计总分计入排行榜。</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../circuit/">电路连接</a></li><li><a href="../curling/">冰壶</a></li><li><a href="../sokoban/">推箱子</a></li><li><a href="../maze/">迷宫</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">Rope Rescue — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Objective</h3><p>Rescue pods hang from neon ropes. Cut them loose and swing them into the rescue net at the bottom.</p></li><li><h3>Controls</h3><p>Press and drag across a rope to cut it, or tap a rope segment. Arrow keys move the reticle; Space cuts the nearest rope.</p></li><li><h3>Tools</h3><p>Cuts are limited. Freeze slows hazards briefly. Hook suspends a falling pod for a moment. Keys 1/2/3 switch tools.</p></li><li><h3>Scoring</h3><p>60 handcrafted levels followed by procedural endless chapters from 61 (difficulty rises every 20 levels with a fixed reproducible seed), plus a daily challenge. Rescue every pod to clear; spare cuts and time become score, added to your career total.</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../circuit/">电路连接</a></li><li><a href="../curling/">冰壶</a></li><li><a href="../sokoban/">推箱子</a></li><li><a href="../maze/">迷宫</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261221a2"></script>
+  <script src="../../kit/game-storage.js?v=20261221a2"></script>
+  <script src="../../kit/game-input.js?v=20261221a2"></script>
+  <script src="../../kit/game-loop.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261221a2"></script>
+  <script src="roperescue-i18n.js?v=20261221a2"></script>
+  <script src="../../games.js?v=20261221a2"></script>
+  <script src="../../kit/game-extras.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261221a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261221a2"></script>
+  <script src="../../kit/game-shell.js?v=20261221a2"></script>
+  <script src="roperescue-levels.js?v=20261221a2"></script>
+  <script src="roperescue-physics.js?v=20261221a2"></script>
+  <script src="roperescue.js?v=20261221a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261221a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261221a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261221a2"></script>
+  <script src="../../shell/shell.js?v=20261221a2"></script>
+</body>
+</html>

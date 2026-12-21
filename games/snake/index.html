@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();(function(){try{if(!("serviceWorker" in navigator))return;var sw=navigator.serviceWorker,c=sw.controller;if(!c)return;var done=false;sw.addEventListener("controllerchange",function(){if(done||sw.controller===c)return;done=true;setTimeout(function(){location.reload()},50)});if(sw.getRegistration)sw.getRegistration().then(function(r){if(r&&r.update){try{var p=r.update();if(p&&p.catch)p.catch(function(){})}catch(e){}}}).catch(function(){})}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">贪吃蛇 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 贪吃蛇：吃掉食物越变越长，小心别撞墙也别咬到自己！ 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/snake/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="贪吃蛇 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 贪吃蛇：吃掉食物越变越长，小心别撞墙也别咬到自己！ 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/snake/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="贪吃蛇 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 贪吃蛇：吃掉食物越变越长，小心别撞墙也别咬到自己！ 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "贪吃蛇",
+  "url": "https://game.netcn.org/games/snake/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 贪吃蛇：吃掉食物越变越长，小心别撞墙也别咬到自己！ 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261221a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261221a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261221a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261221a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261221a2">
+  <style>
+    .snake-stage { position: relative; width: fit-content; margin: 0 auto; }
+    .snake-stage canvas { width: min(400px, 92vw) !important; height: auto !important; aspect-ratio: 1 / 1; max-width: 100%; }
+    .snake-overlay {
+      position: absolute; inset: 0; z-index: 2;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
+      background: var(--nc-stage-2);
+      border-radius: var(--radius);
+    }
+    .snake-overlay.hidden { display: none; }
+    .snake-overlay-title {
+      font-family: var(--font-pixel); font-size: 16px; color: var(--neon-pink);
+      text-shadow: 0 0 8px rgb(var(--nc-pink-rgb) / 0.6), 0 0 20px rgb(var(--nc-pink-rgb) / 0.3);
+    }
+    .snake-overlay-score { font-size: 15px; color: var(--text-dim); }
+    .snake-overlay-score span {
+      font-family: var(--font-pixel); color: var(--neon-yellow);
+      text-shadow: 0 0 8px rgb(var(--nc-yellow-rgb) / 0.5);
+    }
+    .snake-overlay-cause { font-size: 13px; color: var(--neon-pink); line-height: 1.6; }
+    .snake-overlay-best { font-size: 12px; color: var(--text-dim); }
+    .snake-overlay-best b { color: var(--neon-cyan); font-family: var(--font-mono); }
+    .snake-bubble {
+      position: absolute; left: 50%; top: 12%; z-index: 3; pointer-events: none;
+      transform: translate(-50%, 6px) scale(.86); opacity: 0;
+      padding: 8px 14px; border-radius: 999px; white-space: nowrap;
+      font-family: var(--font-pixel); font-size: 13px; color: var(--neon-yellow);
+      background: var(--nc-stage-2); border: 1px solid currentColor;
+      box-shadow: 0 0 16px currentColor, inset 0 0 12px rgba(24,32,52,0.08);
+      text-shadow: none;
+      transition: transform .28s cubic-bezier(.2,1.4,.4,1), opacity .22s ease;
+    }
+    .snake-bubble.show { transform: translate(-50%, 0) scale(1); opacity: 1; }
+    .snake-menu {
+      display: flex; flex-direction: column; align-items: center; gap: 10px;
+      padding: 18px 12px; max-width: 440px; margin: 0 auto;
+    }
+    .snake-menu-title {
+      font-family: var(--font-pixel); font-size: 12px; color: var(--neon-purple);
+      text-shadow: 0 0 6px rgb(var(--nc-purple-rgb) / 0.5); margin-top: 6px;
+    }
+    .snake-mode-row { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+    .mode-btn {
+      font-family: var(--font-pixel); font-size: 12px; padding: 9px 14px; min-height: 44px;
+      box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center;
+      background: rgba(24,32,52,0.04); color: var(--text-dim);
+      border: 1px solid rgb(var(--nc-purple-rgb) / 0.35); border-radius: var(--radius);
+      cursor: pointer; transition: all .15s;
+    }
+    .mode-btn:hover { border-color: var(--neon-purple); color: var(--text-main); }
+    .mode-btn.selected {
+      background: var(--neon-purple); color: #0a0a12; border-color: var(--neon-purple);
+      box-shadow: 0 0 14px rgb(var(--nc-purple-rgb) / 0.5);
+    }
+    .snake-duo-tip {
+      max-width: 330px; font-size: 11px; line-height: 1.7; color: var(--neon-purple);
+      background: rgb(var(--nc-purple-rgb) / 0.08); border: 1px solid rgb(var(--nc-purple-rgb) / 0.3);
+      border-radius: 8px; padding: 8px 10px;
+    }
+    .duo-hud { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; max-width: 420px; margin: 8px auto; }
+    .duo-side {
+      flex: 1 1 140px; display: flex; align-items: baseline; gap: 6px; justify-content: center;
+      font-size: 12px; color: var(--text-dim); padding: 8px 10px; border-radius: 8px;
+      background: rgba(24,32,52,0.04); border: 1px solid rgba(24,32,52,0.1);
+    }
+    .duo-side b { font-family: var(--font-pixel); font-size: 12px; }
+    .duo-side em { font-style: normal; font-family: var(--font-pixel); font-size: 13px; }
+    .duo-side.p1 { border-color: rgb(var(--nc-green-rgb) / 0.4); box-shadow: inset 0 0 16px rgb(var(--nc-green-rgb) / 0.1); }
+    .duo-side.p1 b, .duo-side.p1 em { color: var(--neon-green); text-shadow: 0 0 8px rgb(var(--nc-green-rgb) / 0.5); }
+    .duo-side.p2 { border-color: rgba(208, 91, 255, 0.4); box-shadow: inset 0 0 16px rgba(208, 91, 255, 0.1); }
+    .duo-side.p2 b, .duo-side.p2 em { color: #d05bff; text-shadow: 0 0 8px rgba(208, 91, 255, 0.5); }
+    .snake-ctrl { display: flex; justify-content: center; margin: 8px 0 2px; }
+    .duo-pads { display: flex; justify-content: center; gap: 8px; margin: 10px auto 6px; max-width: 100%; }
+    .duo-pad { display: grid; grid-template-columns: repeat(3, 44px); grid-template-rows: repeat(2, 44px); gap: 3px; }
+    .duo-dbtn {
+      min-width: 44px; min-height: 44px; font-family: var(--font-pixel); font-size: 14px;
+      background: rgba(24,32,52,0.05); border: 2px solid rgb(var(--nc-cyan-rgb) / 0.5);
+      border-radius: 8px; color: var(--neon-cyan); cursor: pointer;
+      touch-action: manipulation; user-select: none; -webkit-user-select: none;
+    }
+    .duo-dbtn:active { background: var(--neon-cyan); color: #04121a; }
+    .duo-pad.p1 .duo-dbtn { border-color: rgb(var(--nc-green-rgb) / 0.55); color: var(--neon-green); text-shadow: 0 0 6px rgb(var(--nc-green-rgb) / 0.6); }
+    .duo-pad.p1 .duo-dbtn:active { background: var(--neon-green); color: #0a1a04; }
+    .duo-pad.p2 .duo-dbtn { border-color: rgba(208, 91, 255, 0.6); color: #d05bff; text-shadow: 0 0 6px rgba(208, 91, 255, 0.6); }
+    .duo-pad.p2 .duo-dbtn:active { background: #d05bff; color: #12041a; }
+    .duo-up { grid-column: 2; grid-row: 1; }
+    .duo-left { grid-column: 1; grid-row: 2; }
+    .duo-down { grid-column: 2; grid-row: 2; }
+    .duo-right { grid-column: 3; grid-row: 2; }
+    @media (max-width: 380px) {
+      .duo-side { flex-basis: 130px; padding: 6px 8px; font-size: 11px; }
+      .duo-side em { font-size: 12px; }
+      .snake-mode-row { gap: 6px; }
+      .mode-btn { font-size: 11px; padding: 8px 11px; }
+    }
+    .hidden { display: none !important; }
+    body:has(#menu:not(.hidden)) #dpad-holder { display: none !important; }
+  </style>
+</head>
+<body data-game-id="snake" data-game-title="贪吃蛇" data-best-mode="max">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">贪吃蛇</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">贪吃蛇：吃掉食物越变越长，小心别撞墙也别咬到自己！ 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>目标</h3><p>控制蛇吃下粉色食物，每吃一个 +10 分并变长、加速</p></li><li><h3>模式</h3><p>经典 / 穿墙 / 障碍 / 加速 / 冲刺 60s / 传送门 / 猎手 / 6 关地图 / 本地双人；难度影响速度、障碍与猎手数量</p></li><li><h3>操作</h3><p>方向键 / WASD 或滑动转向；空格暂停；开局先选模式与难度</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../g2048/">2048</a></li><li><a href="../blocks/">四连方块</a></li><li><a href="../match3/">果冻三连</a></li><li><a href="../tank/">铁壁防线</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">Snake — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Objective</h3><p>Guide the snake to eat pink food — +10 pts, a longer body and faster speed each time</p></li><li><h3>Modes</h3><p>Classic / Wrap / Obstacles / Speed / Sprint 60s / Portals / Hunters / 6-map levels / local 2P; difficulty affects speed, obstacles and hunter count</p></li><li><h3>Controls</h3><p>Arrow keys / WASD or swipe to steer; Space to pause; pick a mode and difficulty first</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../g2048/">2048</a></li><li><a href="../blocks/">四连方块</a></li><li><a href="../match3/">果冻三连</a></li><li><a href="../tank/">铁壁防线</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261221a2"></script>
+  <script src="../../kit/game-storage.js?v=20261221a2"></script>
+  <script src="../../kit/game-input.js?v=20261221a2"></script>
+  <script src="../../kit/game-loop.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261221a2"></script>
+  <script src="snake-i18n.js?v=20261221a2"></script>
+  <script src="../../games.js?v=20261221a2"></script>
+  <script src="../../kit/game-extras.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261221a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261221a2"></script>
+  <script src="../../kit/game-shell.js?v=20261221a2"></script>
+  <script src="snake.js?v=20261221a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261221a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261221a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261221a2"></script>
+  <script src="../../shell/shell.js?v=20261221a2"></script>
+</body>
+</html>

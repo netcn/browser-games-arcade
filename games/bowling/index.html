@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();(function(){try{if(!("serviceWorker" in navigator))return;var sw=navigator.serviceWorker,c=sw.controller;if(!c)return;var done=false;sw.addEventListener("controllerchange",function(){if(done||sw.controller===c)return;done=true;setTimeout(function(){location.reload()},50)});if(sw.getRegistration)sw.getRegistration().then(function(r){if(r&&r.update){try{var p=r.update();if(p&&p.catch)p.catch(function(){})}catch(e){}}}).catch(function(){})}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">保龄球 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 保龄球：10 帧标准计分（Strike/Spare/追加投），角度/力度/旋转物理投球。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/bowling/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="保龄球 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 保龄球：10 帧标准计分（Strike/Spare/追加投），角度/力度/旋转物理投球。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/bowling/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="保龄球 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 保龄球：10 帧标准计分（Strike/Spare/追加投），角度/力度/旋转物理投球。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "保龄球",
+  "url": "https://game.netcn.org/games/bowling/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 保龄球：10 帧标准计分（Strike/Spare/追加投），角度/力度/旋转物理投球。 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261221a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261221a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261221a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261221a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261221a2">
+  <style>
+    .bw-top {
+      display: flex; justify-content: space-between; align-items: center; gap: 6px;
+      font-size: 12px; color: var(--text-dim); margin: 6px 2px; flex-wrap: wrap;
+    }
+    .bw-top b { color: var(--neon-cyan); font-family: var(--font-pixel); font-size: 13px; }
+    .bw-top .bw-best b { color: var(--neon-yellow); }
+    .bw-diff .mode-btn { font-size: 11px; padding: 6px 10px; line-height: 1.3; min-height: 44px; }
+    .bw-diff small { display: block; font-family: inherit; font-size: 10px; color: var(--text-dim); margin-top: 3px; }
+    .bw-diff .mode-btn.selected small { color: rgba(10, 10, 18, 0.78); }
+    .bw-stage {
+      position: relative; width: min(440px, calc(100vw - 30px)); margin: 8px auto;
+      border-radius: 14px; overflow: hidden; background: #05060f;
+      border: 1px solid rgb(var(--nc-yellow-rgb) / 0.25);
+      box-shadow: 0 0 28px rgb(var(--nc-yellow-rgb) / 0.1), inset 0 0 30px rgba(0, 0, 0, 0.6);
+    }
+    .bw-canvas { display: block; width: 100%; height: auto; touch-action: none; }
+    .bw-msg {
+      position: absolute; left: 0; right: 0; top: 33%; text-align: center; padding: 0 12px;
+      font-family: var(--font-pixel); font-size: 19px; line-height: 1.5;
+      color: var(--neon-yellow); text-shadow: 0 0 16px rgb(var(--nc-yellow-rgb) / 0.85);
+      opacity: 0; transform: scale(0.82); pointer-events: none; z-index: 3;
+      transition: opacity 0.18s, transform 0.18s;
+    }
+    .bw-msg.show { opacity: 1; transform: scale(1); }
+    .bw-msg.spare { color: var(--neon-cyan); text-shadow: 0 0 16px rgb(var(--nc-cyan-rgb) / 0.8); }
+    .bw-msg.gutter { color: var(--neon-pink); text-shadow: 0 0 16px rgb(var(--nc-pink-rgb) / 0.8); }
+    .bw-overlay {
+      position: absolute; inset: 0; z-index: 5; display: flex; align-items: center;
+      justify-content: center; padding: 12px; background: var(--nc-stage-2);
+      backdrop-filter: blur(3px);
+    }
+    .bw-card {
+      width: 100%; max-width: 300px; text-align: center; padding: 16px 14px;
+      border-radius: 12px; border: 1px solid rgb(var(--nc-yellow-rgb) / 0.35);
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      box-shadow: 0 0 26px rgb(var(--nc-yellow-rgb) / 0.16);
+    }
+    .bw-card h2 {
+      margin: 0 0 8px; font-size: 15px; line-height: 1.5;
+      color: var(--neon-yellow); font-family: var(--font-pixel);
+    }
+    .bw-card p { margin: 0 0 10px; font-size: 11px; color: var(--text-dim); }
+    .bw-final-lab { font-size: 11px; color: var(--text-dim); margin-top: 2px; }
+    .bw-final {
+      font-family: var(--font-pixel); font-size: 34px; line-height: 1.1; margin: 2px 0 10px;
+      color: var(--neon-cyan); text-shadow: 0 0 18px rgb(var(--nc-cyan-rgb) / 0.7);
+    }
+    .bw-ov-stats {
+      display: flex; justify-content: space-around; gap: 6px; flex-wrap: wrap;
+      font-size: 11px; color: var(--text-dim); margin-bottom: 10px;
+    }
+    .bw-ov-stats b {
+      display: block; margin-top: 2px; font-size: 14px;
+      font-family: var(--font-pixel); color: var(--neon-yellow);
+    }
+    .bw-record {
+      font-size: 12px; color: var(--neon-yellow); margin-bottom: 8px;
+      text-shadow: 0 0 12px rgb(var(--nc-yellow-rgb) / 0.8);
+    }
+    .bw-ov-btns { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+    .bw-ov-btns .btn { min-height: 44px; font-size: 11px; padding: 9px 14px; }
+    .bw-board {
+      display: grid; grid-template-columns: repeat(9, 1fr) 1.35fr; gap: 2px;
+      width: min(440px, calc(100vw - 30px)); margin: 8px auto;
+    }
+    .bw-frame {
+      background: rgba(0, 0, 0, 0.42); border: 1px solid rgba(24,32,52,0.08);
+      border-radius: 6px; padding: 3px 1px; text-align: center; overflow: hidden;
+    }
+    .bw-frame.active {
+      border-color: rgb(var(--nc-yellow-rgb) / 0.75); background: rgb(var(--nc-yellow-rgb) / 0.08);
+      box-shadow: 0 0 9px rgb(var(--nc-yellow-rgb) / 0.3);
+    }
+    .bw-fn { font-size: 10px; color: var(--text-dim); line-height: 1.2; }
+    .bw-fr {
+      font-family: var(--font-pixel); font-size: 11px; line-height: 1.4;
+      color: var(--neon-cyan); min-height: 13px; white-space: nowrap; overflow: hidden;
+    }
+    .bw-fr span { margin: 0 1px; }
+    .bw-ts { font-size: 11px; line-height: 1.3; color: var(--neon-yellow); min-height: 12px; }
+    .bw-panel { width: min(440px, calc(100vw - 30px)); margin: 8px auto 0; }
+    .bw-mode-row {
+      display: flex; gap: 6px; width: min(440px, calc(100vw - 30px)); margin: 6px auto 0;
+    }
+    .bw-mode-row .mode-btn {
+      flex: 1 1 0; min-width: 0; min-height: 46px; font-size: 11px; padding: 6px 8px; line-height: 1.25;
+    }
+    .bw-mode-row .mode-btn small {
+      display: block; font-family: inherit; font-size: 10px; color: var(--text-dim); margin-top: 2px;
+    }
+    .bw-mode-row .mode-btn.selected small { color: rgba(10, 10, 18, 0.78); }
+    .bw-status {
+      display: flex; justify-content: center; flex-wrap: wrap; gap: 4px;
+      width: min(440px, calc(100vw - 30px)); margin: 6px auto 0;
+      font-size: 11px; line-height: 1.3;
+    }
+    .bw-chip {
+      display: inline-block; padding: 3px 8px; border-radius: 999px;
+      border: 1px solid rgb(var(--nc-purple-rgb) / 0.35); background: rgb(var(--nc-purple-rgb) / 0.08);
+      color: var(--neon-purple); white-space: nowrap;
+    }
+    .bw-chip-oil { border-color: rgb(var(--nc-cyan-rgb) / 0.4); background: rgb(var(--nc-cyan-rgb) / 0.07); color: var(--neon-cyan); }
+    .bw-pick-row {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px;
+      width: min(440px, calc(100vw - 30px)); margin: 6px auto 0;
+    }
+    .bw-pick {
+      box-sizing: border-box; min-height: 50px; padding: 5px 3px; border-radius: 8px;
+      border: 1px solid rgba(24,32,52,0.14); background: rgba(24,32,52,0.035);
+      color: var(--text-dim); font-family: inherit; font-size: 11px; line-height: 1.25;
+      cursor: pointer; touch-action: manipulation; overflow-wrap: anywhere;
+    }
+    .bw-pick b { display: block; font-family: var(--font-pixel); font-size: 11px; color: var(--neon-cyan); }
+    .bw-pick small { display: block; font-size: 9.5px; color: var(--text-dim); margin-top: 2px; }
+    .bw-pick.selected {
+      border-color: rgb(var(--nc-yellow-rgb) / 0.8); background: linear-gradient(180deg, rgb(var(--nc-yellow-rgb) / 0.2), rgb(var(--nc-yellow-rgb) / 0.08));
+      color: var(--text-main); box-shadow: 0 0 10px rgb(var(--nc-yellow-rgb) / 0.22);
+    }
+    .bw-pick.selected b { color: var(--neon-yellow); }
+    .bw-pick.selected small { color: var(--text-main); }
+    .bw-card-wide { max-width: 330px; }
+    .bw-games { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; margin: 0 0 8px; }
+    .bw-game-item {
+      border-radius: 6px; border: 1px solid rgb(var(--nc-cyan-rgb) / 0.22); background: rgb(var(--nc-cyan-rgb) / 0.05);
+      padding: 3px 2px; font-size: 10px; color: var(--text-dim);
+    }
+    .bw-game-item b { display: block; margin-top: 1px; font-family: var(--font-pixel); font-size: 12px; color: var(--neon-cyan); }
+    .bw-champion, .bw-rank, .bw-lead {
+      font-size: 11px; line-height: 1.5; margin: 4px 0; color: var(--text-dim);
+    }
+    .bw-champion { font-family: var(--font-pixel); font-size: 12px; color: var(--neon-yellow); text-shadow: 0 0 12px rgb(var(--nc-yellow-rgb) / 0.6); }
+    .bw-rank { color: var(--neon-cyan); }
+    .bw-lead { color: var(--neon-purple); }
+    .bw-note { font-size: 10px; line-height: 1.55; color: var(--text-dim); margin: 4px 0 8px; }
+    .bw-overlay { overflow-y: auto; }
+    .bw-card { box-sizing: border-box; max-height: calc(100% - 6px); overflow-y: auto; }
+    .bw-meter {
+      position: relative; height: 18px; margin-bottom: 8px; overflow: hidden;
+      border-radius: 9px; border: 1px solid rgb(var(--nc-cyan-rgb) / 0.35);
+      background: rgba(0, 0, 0, 0.5);
+    }
+    .bw-meter-fill {
+      height: 100%; width: 72%;
+      background: linear-gradient(90deg, #39ff14, #ffe600 58%, #ff2d95);
+      box-shadow: 0 0 12px rgb(var(--nc-yellow-rgb) / 0.55);
+      transition: width 0.05s linear;
+    }
+    .bw-meter-txt {
+      position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-pixel); font-size: 11px; color: var(--text-main); text-shadow: 0 1px 2px #000;
+    }
+    .bw-aimrow {
+      display: flex; justify-content: center; align-items: center;
+      gap: 10px; flex-wrap: wrap; margin-bottom: 8px;
+    }
+    .bw-group { display: flex; align-items: center; gap: 4px; }
+    .bw-lab { font-size: 11px; color: var(--text-dim); margin-right: 2px; }
+    .bw-val {
+      font-family: var(--font-pixel); font-size: 12px; color: var(--neon-yellow);
+      min-width: 32px; text-align: center;
+    }
+    .bw-step {
+      min-width: 44px; min-height: 44px; padding: 0; border-radius: 8px; line-height: 1;
+      border: 1px solid rgb(var(--nc-purple-rgb) / 0.4); background: rgba(24,32,52,0.04);
+      color: var(--neon-purple); font-size: 17px; cursor: pointer; touch-action: manipulation;
+    }
+    .bw-step:active { background: var(--neon-purple); color: #12041a; }
+    .bw-step:disabled { opacity: 0.35; cursor: default; }
+    .bw-throw { width: 100%; min-height: 48px; font-size: 12px; letter-spacing: 0.5px; }
+    .bw-throw:disabled { opacity: 0.45; cursor: default; transform: none; }
+    @media (max-width: 400px) {
+      .bw-card { max-width: 280px; }
+      .bw-aimrow { gap: 6px; }
+      .bw-lab { font-size: 11px; }
+      .bw-val { min-width: 28px; }
+    }
+  </style>
+</head>
+<body data-game-id="bowling" data-game-title="保龄球" data-best-mode="max">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">保龄球</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">保龄球：10 帧标准计分（Strike/Spare/追加投），角度/力度/旋转物理投球。 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>目标</h3><p>10 帧标准保龄球：每帧最多两次投球，一次击倒 10 瓶为 Strike，两投清瓶为 Spare，第 10 帧追加投球。单局冲最高分，锦标赛连打 3 局累计系列分。</p></li><li><h3>操作</h3><p>按住球道或按钮蓄力，左右拖动调整角度，松开发球。键盘 ← → 调角度、↑ ↓ 调旋转，按住空格蓄力、松开投出，P 暂停；数字 1/2/3 换球、4/5/6 换油道。</p></li><li><h3>计分</h3><p>Strike = 10 + 下两投，Spare = 10 + 下一投；每局逐帧累计，第 10 帧按规则补球。球重影响质量、球速、旋转与碰撞偏转；油道影响油量、速度衰减与钩球，10 帧内油面会逐渐破坏、后段更易起钩。</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../billiards/">台球</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">Bowling — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Objective</h3><p>Standard 10-frame bowling: two throws per frame, all 10 pins on the first throw is a Strike, clearing them in two throws is a Spare, and the 10th frame grants bonus throws. Play a single game for BEST, or a 3-game tournament for series total.</p></li><li><h3>Controls</h3><p>Hold the lane or button to charge, drag left/right to aim, release to throw. Keys: ← → aim, ↑ ↓ spin, hold Space to charge and release to throw, P pauses. Keys 1/2/3 switch balls, 4/5/6 switch oil patterns.</p></li><li><h3>Scoring</h3><p>Strike = 10 + next two throws, Spare = 10 + next throw. Frames accumulate as you play, and the 10th frame follows bonus-throw rules. Ball weight changes mass, speed, revs and collision deflection; oil patterns change oil volume, speed decay and hook, while lane oil breaks down across the 10 frames and hooks more late.</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../billiards/">台球</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261221a2"></script>
+  <script src="../../kit/game-storage.js?v=20261221a2"></script>
+  <script src="../../kit/game-input.js?v=20261221a2"></script>
+  <script src="../../kit/game-loop.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261221a2"></script>
+  <script src="bowling-i18n.js?v=20261221a2"></script>
+  <script src="../../games.js?v=20261221a2"></script>
+  <script src="../../kit/game-extras.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261221a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261221a2"></script>
+  <script src="../../kit/game-shell.js?v=20261221a2"></script>
+  <script src="bowling.js?v=20261221a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261221a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261221a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261221a2"></script>
+  <script src="../../shell/shell.js?v=20261221a2"></script>
+</body>
+</html>

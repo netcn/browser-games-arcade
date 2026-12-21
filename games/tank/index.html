@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();(function(){try{if(!("serviceWorker" in navigator))return;var sw=navigator.serviceWorker,c=sw.controller;if(!c)return;var done=false;sw.addEventListener("controllerchange",function(){if(done||sw.controller===c)return;done=true;setTimeout(function(){location.reload()},50)});if(sw.getRegistration)sw.getRegistration().then(function(r){if(r&&r.update){try{var p=r.update();if(p&&p.catch)p.catch(function(){})}catch(e){}}}).catch(function(){})}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">铁壁防线 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 铁壁防线：敌军坦克进攻基地，驾驶守卫坦克清剿多波次敌军，道具系统 + 三难度。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/tank/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="铁壁防线 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 铁壁防线：敌军坦克进攻基地，驾驶守卫坦克清剿多波次敌军，道具系统 + 三难度。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/tank/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="铁壁防线 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 铁壁防线：敌军坦克进攻基地，驾驶守卫坦克清剿多波次敌军，道具系统 + 三难度。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "铁壁防线",
+  "url": "https://game.netcn.org/games/tank/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 铁壁防线：敌军坦克进攻基地，驾驶守卫坦克清剿多波次敌军，道具系统 + 三难度。 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261221a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261221a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261221a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261221a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261221a2">
+  <style>
+    .tk-wrap { padding: 14px 10px 24px; width: min(640px, 100%); text-align: center; }
+    .tk-pick { padding: 18px 10px; }
+    .tk-pick-t { font-family: var(--font-pixel); font-size: 16px; letter-spacing: 2px; color: var(--neon-pink); text-shadow: 0 0 12px rgb(var(--nc-pink-rgb) / 0.5); }
+    .tk-pick-d { font-size: 12px; color: var(--text-dim); line-height: 1.8; margin: 10px 0 14px; }
+    .tk-pick-btns { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+    .tk-pick-btns .mode-btn { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; min-height: 52px; padding: 8px 14px; text-align: center; }
+    .tk-pick-btns small { display: block; font-size: 11px; color: var(--text-dim); line-height: 1.4; }
+    .gh-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; }
+    .tk-mode { display: flex; gap: 8px; justify-content: center; margin: 0 0 14px; flex-wrap: wrap; }
+    .tk-mode-btn {
+      flex: 1 1 140px; min-height: 48px; padding: 8px 12px; display: flex;
+      flex-direction: column; align-items: center; justify-content: center; gap: 3px;
+      font-size: 12px; border-radius: 10px;
+    }
+    .tk-mode-btn small { font-size: 11px; color: var(--text-dim); line-height: 1.35; }
+    .tk-mode-btn.active {
+      border-color: var(--neon-cyan); color: var(--neon-cyan);
+      box-shadow: var(--ui-shadow);
+    }
+    .tk-info {
+      display: flex; justify-content: space-between; font-size: 12px; color: var(--text-dim);
+      margin: 6px 2px; flex-wrap: wrap; gap: 6px; align-items: center;
+      padding: 8px 10px; background: linear-gradient(90deg, rgb(var(--nc-pink-rgb) / 0.1), rgb(var(--nc-cyan-rgb) / 0.06));
+      border: 1px solid rgb(var(--nc-pink-rgb) / 0.32); border-radius: 8px;
+    }
+    #tk-score { color: var(--neon-yellow); font-family: var(--font-pixel); font-size: 11px; }
+    .tk-stage {
+      position: relative; width: min(416px, 100%); margin: 8px auto;
+      filter: drop-shadow(0 0 14px rgb(var(--nc-cyan-rgb) / 0.12));
+    }
+    .tk-canvas {
+      display: block; width: 100%; height: auto; border-radius: 10px;
+      border: 1px solid rgb(var(--nc-cyan-rgb) / 0.32); background: #0b0e16; touch-action: none;
+    }
+    .tk-wave-banner {
+      position: absolute; left: 50%; top: 20%; transform: translate(-50%, 10px) scale(.85);
+      z-index: 4; pointer-events: none; opacity: 0; white-space: nowrap;
+      font-family: var(--font-pixel); font-size: 14px; color: var(--neon-yellow);
+      text-shadow: none;
+      padding: 9px 16px; border-radius: 12px; text-align: center;
+      background: var(--nc-stage-2); border: 1px solid currentColor;
+      box-shadow: 0 0 24px currentColor;
+      transition: opacity .3s ease, transform .3s cubic-bezier(.2,1.5,.4,1);
+    }
+    .tk-wave-banner.show { opacity: 1; transform: translate(-50%, 0) scale(1); }
+    .tk-wave-banner small { display: block; font-family: var(--font-mono); font-size: 10px; color: var(--neon-cyan); margin-top: 4px; letter-spacing: .1em; }
+    .tk-controls { display: flex; align-items: center; justify-content: center; gap: 16px; margin: 10px 0; flex-wrap: wrap; }
+    .tk-dpad { display: grid; grid-template-columns: repeat(3, 48px); grid-template-rows: repeat(3, 48px); gap: 4px; }
+    .tk-sp { display: block; }
+    .tk-dot { border-radius: 50%; background: radial-gradient(circle, rgb(var(--nc-cyan-rgb) / 0.35), transparent 70%); }
+    .tk-dir { font-size: 14px; padding: 0; width: 100%; height: 100%; min-width: 44px; min-height: 44px; border-radius: 8px; }
+    .tk-fire { font-size: 13px; padding: 15px 20px; min-width: 86px; min-height: 48px; border-radius: 10px; }
+    .tk-pause-btn { font-size: 12px; padding: 15px 12px; min-height: 48px; border-radius: 10px; }
+    .tk-p2 { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 4px 0 10px; flex-wrap: wrap; }
+    .tk-p2-label { font-size: 12px; color: var(--neon-cyan); letter-spacing: 2px; }
+    .tk-p2 .tk-fire { min-width: 72px; padding: 12px 16px; }
+    .tk-msg {
+      font-size: 12px; color: var(--text-main); min-height: 22px; text-align: left;
+      background: rgba(0,0,0,0.3); border: 1px solid rgba(24,32,52,0.08); border-radius: 8px;
+      padding: 8px; margin: 6px 0;
+    }
+    .tk-overlay, .tk-pause, .tk-upgrade {
+      position: absolute; inset: 0; z-index: 5; display: flex; align-items: center; justify-content: center;
+      background: var(--nc-stage-2); border-radius: 10px; -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px);
+    }
+    .tk-upgrade { z-index: 6; }
+    .tk-card {
+      width: min(320px, 90%); padding: 16px 14px; text-align: center; border-radius: 14px;
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      border: 1px solid rgb(var(--nc-cyan-rgb) / 0.35); box-shadow: var(--ui-shadow);
+    }
+    .tk-card h2 { margin: 0 0 8px; font-family: var(--font-pixel); font-size: 15px; color: var(--neon-pink); text-shadow: 0 0 12px rgb(var(--nc-pink-rgb) / 0.55); }
+    .tk-card h2.win { color: var(--neon-yellow); text-shadow: 0 0 12px rgb(var(--nc-yellow-rgb) / 0.6); }
+    .tk-card p { margin: 0 0 10px; font-size: 12px; color: var(--text-dim); line-height: 1.7; }
+    .tk-card .btn { display: block; width: 100%; margin-top: 8px; }
+    .tk-up-card { width: min(340px, 94%); max-height: 94%; overflow-y: auto; }
+    .tk-up-list { display: flex; flex-direction: column; gap: 8px; margin-top: 4px; }
+    .tk-up-btn {
+      display: flex; align-items: flex-start; gap: 10px; width: 100%; min-height: 56px;
+      padding: 10px; text-align: left; border-radius: 10px; margin-top: 0;
+      background: linear-gradient(120deg, rgb(var(--nc-cyan-rgb) / 0.10), rgb(var(--nc-pink-rgb) / 0.07));
+      border: 1px solid rgb(var(--nc-cyan-rgb) / 0.45);
+      transition: transform .12s ease, border-color .12s ease, box-shadow .12s ease;
+    }
+    .tk-up-btn:active { transform: scale(.975); border-color: var(--neon-yellow); box-shadow: 0 0 14px rgb(var(--nc-yellow-rgb) / 0.3); }
+    .tk-up-btn .k {
+      flex: 0 0 auto; font-family: var(--font-pixel); font-size: 12px; color: var(--neon-yellow);
+      border: 1px solid rgb(var(--nc-yellow-rgb) / 0.6); border-radius: 6px; padding: 5px 7px; line-height: 1;
+    }
+    .tk-up-btn .tx { display: block; min-width: 0; }
+    .tk-up-btn b { display: block; font-size: 13px; color: var(--neon-cyan); margin-bottom: 3px; }
+    .tk-up-btn small { display: block; font-size: 11px; color: var(--text-dim); line-height: 1.5; }
+    .tk-ov-stats { display: flex; justify-content: space-around; gap: 8px; font-size: 12px; color: var(--text-dim); margin: 6px 0 4px; }
+    .tk-ov-stats b { color: var(--neon-yellow); font-family: var(--font-mono); }
+    @media (max-width: 480px) {
+      .tk-dpad { grid-template-columns: repeat(3, 44px); grid-template-rows: repeat(3, 44px); gap: 4px; }
+      .tk-fire { min-width: 72px; padding: 12px 14px; font-size: 12px; }
+      .tk-controls { gap: 12px; }
+      .tk-up-card { width: min(320px, 96%); padding: 12px 10px; }
+      .tk-up-btn { min-height: 54px; padding: 9px 8px; }
+    }
+  </style>
+</head>
+<body data-game-id="tank" data-game-title="铁壁防线" data-best-mode="max">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">铁壁防线</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">铁壁防线：敌军坦克进攻基地，驾驶守卫坦克清剿多波次敌军，道具系统 + 三难度。 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>任务</h3><p>敌军坦克进攻基地——守住基地，清剿全部波次。基地被炸或 3 条命用完即败。</p></li><li><h3>操作</h3><p>单人：方向键或 WASD 移动、空格开火；双人：P1 方向键 + 空格，P2 用 WASD + F。按 P 或暂停按钮暂停。</p></li><li><h3>敌情</h3><p>普通、快速、装甲、狙击四类敌兵按权重混编：粉色普通、黄色快速、橙色装甲、紫色狙击。每 3 波与最终波出现 BOSS，三连发弹幕与顶部血条。</p></li><li><h3>升级</h3><p>每波结束与 BOSS 击破后三选一强化：穿透弹、射速、护盾、基地修复、移速、双发。升级整局累计，键盘 1/2/3 或触控选择。</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../snake/">贪吃蛇</a></li><li><a href="../g2048/">2048</a></li><li><a href="../blocks/">四连方块</a></li><li><a href="../match3/">果冻三连</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">铁壁防线 — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Mission</h3><p>Enemy tanks attack the base - hold it and clear every wave. Lose if the base falls or you run out of 3 lives.</p></li><li><h3>Controls</h3><p>Solo: arrows or WASD to move, Space to fire. Co-op: P1 arrows + Space, P2 WASD + F. Press P or the pause button to pause.</p></li><li><h3>Threats</h3><p>Four enemy types are mixed by weight: pink normal, yellow fast, orange armor, purple sniper. Every 3rd and final wave adds a BOSS with triple-shot barrages and a top health bar.</p></li><li><h3>Upgrades</h3><p>After each wave and every BOSS kill, pick 1 of 3 upgrades: piercing shells, fire rate, shield, base repair, speed, twin barrels. Upgrades stack for the whole run; choose with keys 1/2/3 or touch.</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../snake/">贪吃蛇</a></li><li><a href="../g2048/">2048</a></li><li><a href="../blocks/">四连方块</a></li><li><a href="../match3/">果冻三连</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261221a2"></script>
+  <script src="../../kit/game-storage.js?v=20261221a2"></script>
+  <script src="../../kit/game-input.js?v=20261221a2"></script>
+  <script src="../../kit/game-loop.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261221a2"></script>
+  <script src="tank-i18n.js?v=20261221a2"></script>
+  <script src="../../games.js?v=20261221a2"></script>
+  <script src="../../kit/game-extras.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261221a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261221a2"></script>
+  <script src="../../kit/game-shell.js?v=20261221a2"></script>
+  <script src="tank.js?v=20261221a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261221a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261221a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261221a2"></script>
+  <script src="../../shell/shell.js?v=20261221a2"></script>
+</body>
+</html>

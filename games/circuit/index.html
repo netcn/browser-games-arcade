@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();(function(){try{if(!("serviceWorker" in navigator))return;var sw=navigator.serviceWorker,c=sw.controller;if(!c)return;var done=false;sw.addEventListener("controllerchange",function(){if(done||sw.controller===c)return;done=true;setTimeout(function(){location.reload()},50)});if(sw.getRegistration)sw.getRegistration().then(function(r){if(r&&r.update){try{var p=r.update();if(p&&p.catch)p.catch(function(){})}catch(e){}}}).catch(function(){})}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">电路连接 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 电路连接：旋转每段线路接通电路，把电流从电源一路送到灯泡。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/circuit/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="电路连接 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 电路连接：旋转每段线路接通电路，把电流从电源一路送到灯泡。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/circuit/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="电路连接 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 电路连接：旋转每段线路接通电路，把电流从电源一路送到灯泡。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "电路连接",
+  "url": "https://game.netcn.org/games/circuit/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 电路连接：旋转每段线路接通电路，把电流从电源一路送到灯泡。 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261221a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261221a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261221a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261221a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261221a2">
+  <style>
+    .ci-wrap { box-sizing: border-box; padding: 10px 8px 18px; width: min(540px, 100%); text-align: center; margin: 0 auto; }
+    .ci-head { display: flex; justify-content: space-between; gap: 4px 10px; flex-wrap: wrap;
+      font-size: 12px; color: var(--text-dim); margin: 0 2px 8px; }
+    .ci-head span { white-space: nowrap; }
+    .ci-stage { position: relative; }
+    .ci-canvas { width: 100% !important; height: auto !important; border-radius: 14px; background: #050d15;
+      box-shadow: var(--ui-shadow);
+      touch-action: none; max-width: 100%; display: block; }
+    .ci-paused { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+      background: var(--nc-stage-2); color: #8ffcff; font-size: 20px; letter-spacing: 2px;
+      border-radius: 14px; text-shadow: 0 0 16px rgb(var(--nc-cyan-rgb) / 0.7); }
+    .ci-overlay { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+      background: var(--nc-stage-2); backdrop-filter: blur(5px); border-radius: 14px; padding: 12px; z-index: 3; }
+    .ci-overlay.hidden, .ci-paused.hidden { display: none !important; }
+    .ci-ov-card { width: min(340px, 88%); background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      border: 1px solid rgb(var(--nc-cyan-rgb) / 0.35); border-radius: 14px; padding: 16px 14px;
+      box-shadow: var(--ui-shadow); }
+    .ci-ov-title { font-family: var(--font-pixel); font-size: 16px; line-height: 1.5; letter-spacing: .5px;
+      color: #9ffcff; margin-bottom: 10px; text-shadow: 0 0 14px rgb(var(--nc-cyan-rgb) / 0.55); }
+    .ci-ov-stats { font-size: 13px; color: var(--text-main); line-height: 1.8; }
+    .ci-ov-score { margin-top: 8px; font-size: 16px; color: #ffe27a; }
+    .ci-ov-best { font-size: 12px; color: var(--text-dim); margin: 4px 0 12px; }
+    .ci-ov-btns { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; }
+    .ci-msg { min-height: 18px; font-size: 13px; color: var(--neon-green); margin: 8px 0 2px; }
+    .ci-levels { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin: 8px 2px 0; }
+    .ci-lv { appearance: none; border: 1px solid rgb(var(--nc-cyan-rgb) / 0.22); background: var(--nc-stage-2);
+      color: var(--text-dim); border-radius: 8px; padding: 7px 0; font-size: 12px; cursor: pointer;
+      transition: border-color .15s, color .15s, box-shadow .15s; }
+    .ci-lv:hover { border-color: rgb(var(--nc-cyan-rgb) / 0.55); color: #bff8ff; }
+    .ci-lv.sel { border-color: #00f0ff; color: #dfffff; box-shadow: var(--ui-shadow); }
+
+    /* 2026-11-19 精装版：黄铜电源面板 + 深色关卡控制台 */
+    #game-root .ci-head {
+      position: relative; margin: 0 0 7px; padding: 19px 10px 8px;
+      background: linear-gradient(180deg, #0c2232, #071521);
+      border: 1px solid rgba(255,210,130,.22); border-radius: 11px;
+      color: #9db7c8; box-shadow: inset 0 1px 0 rgba(255,255,255,.07), 0 8px 18px rgba(20,45,65,.12);
+    }
+    #game-root .ci-head::before {
+      content: 'POWER GRID · CIRCUIT'; position: absolute; left: 50%; top: 5px; transform: translateX(-50%);
+      font-family: var(--font-pixel); font-size: 8px; letter-spacing: .2em; white-space: nowrap;
+      color: #ffd98a; text-shadow: 0 0 8px rgba(255,190,80,.30); pointer-events: none;
+    }
+    #game-root .ci-head span { font-size: 11px; color: #91adbd; }
+    #game-root #ci-power { color: #8ff8ff; text-shadow: 0 0 8px rgba(0,240,255,.30); }
+    #game-root #ci-moves.danger { color: #ff6b7d; text-shadow: 0 0 8px rgba(255,80,100,.28); }
+    #game-root .ci-barwrap {
+      height: 5px; margin: 0 0 7px; background: #081722;
+      border: 1px solid rgba(0,240,255,.14); box-shadow: inset 0 1px 2px rgba(0,0,0,.45);
+    }
+    #game-root .ci-goal { color: #7593a5; font-size: 10.5px; }
+    #game-root .ci-stage {
+      border-radius: 16px;
+      box-shadow: 0 18px 36px rgba(12,30,45,.20), 0 0 0 1px rgba(255,210,130,.30),
+                  0 0 0 5px #081723, 0 0 0 6px rgba(0,240,255,.20);
+    }
+    #game-root .ci-stage::after {
+      content: ''; position: absolute; inset: 4px; border-radius: 11px; pointer-events: none; z-index: 2;
+      border: 1px solid rgba(0,240,255,.12);
+    }
+    #game-root .ci-canvas { border-radius: 12px; }
+    #game-root .ci-msg {
+      margin: 9px 0 0; padding: 7px 10px; border-radius: 8px; text-align: left;
+      background: #071521; border: 1px solid rgba(0,240,255,.14); border-left: 3px solid #5dffa7;
+      color: #b9ffe9; font-size: 11px; line-height: 1.6;
+    }
+    #game-root .ci-chapters {
+      padding: 7px; gap: 6px; margin: 8px 0 0;
+      background: linear-gradient(180deg, #0a1c29, #071521);
+      border: 1px solid rgba(255,210,130,.16); border-radius: 13px;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.05);
+    }
+    #game-root .ci-ch {
+      background: linear-gradient(180deg, #102a3b, #071521 80%);
+      color: #9fb8c7; border-color: rgba(0,240,255,.18);
+      box-shadow: inset 0 1px 0 rgba(180,255,255,.10);
+    }
+    #game-root .ci-ch:hover { background: linear-gradient(180deg,#174456,#0b2434 80%); color: #d7fbff; }
+    #game-root .ci-ch.sel {
+      background: linear-gradient(180deg, #00d8f4, #007e99); color: #031018;
+      border-color: #7df9ff; box-shadow: 0 0 14px rgba(0,240,255,.28), inset 0 1px 0 rgba(255,255,255,.6);
+    }
+    #game-root .ci-levels {
+      padding: 7px; gap: 6px; margin: 8px 0 0;
+      background: linear-gradient(180deg, #0a1c29, #071521);
+      border: 1px solid rgba(0,240,255,.16); border-radius: 13px;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.06), 0 10px 20px rgba(20,45,65,.10);
+    }
+    #game-root .ci-lv {
+      min-height: 46px; padding: 7px 0; border-radius: 8px;
+      background: linear-gradient(180deg, #102a3b, #071521 78%);
+      border-color: rgba(0,240,255,.18); color: #9fb8c7;
+      box-shadow: inset 0 1px 0 rgba(180,255,255,.12), inset 0 -2px 2px rgba(0,0,0,.35), 0 2px 0 rgba(0,0,0,.18);
+      font-family: var(--font-pixel); font-size: 11px;
+    }
+    #game-root .ci-lv:hover { border-color: rgba(0,240,255,.5); color: #d7fbff; background: linear-gradient(180deg,#174456,#0b2434 78%); }
+    #game-root .ci-lv.sel {
+      background: linear-gradient(180deg, #00d8f4, #007e99); color: #031018;
+      border-color: #7df9ff;
+      box-shadow: 0 0 14px rgba(0,240,255,.28), inset 0 1px 0 rgba(255,255,255,.6);
+    }
+    #game-root .ci-lv.clear { border-color: rgba(93,255,167,.45); color: #c7ffe1; }
+    #game-root .ci-daily-row {
+      padding: 7px; margin-top: 8px;
+      background: linear-gradient(180deg, #0a1c29, #071521);
+      border: 1px solid rgba(255,210,130,.16); border-radius: 13px;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.05);
+    }
+    #game-root .ci-daily-btn {
+      min-height: 46px; background: linear-gradient(180deg, #241b08, #151004);
+      border-color: rgba(255,209,102,.26); box-shadow: inset 0 1px 0 rgba(255,240,190,.12);
+    }
+    #game-root .ci-daily { color: #7492a3; font-size: 10.5px; }
+    #game-root .ci-daily-row .game-controls,
+    #game-root .game-controls {
+      padding: 7px; gap: 6px; margin: 0;
+      background: linear-gradient(180deg, #0a1c29, #071521);
+      border: 1px solid rgba(0,240,255,.16); border-radius: 13px;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.06), 0 10px 20px rgba(20,45,65,.10);
+    }
+    #game-root .game-controls .btn {
+      background: #102837 !important; color: #c7edf5 !important; border-color: rgba(0,240,255,.20) !important;
+    }
+    #game-root .game-controls .btn.purple {
+      background: #1b1230 !important; color: #d9c4ff !important; border-color: rgba(190,150,255,.28) !important;
+    }
+    @media (min-width: 900px) {
+      #game-root .ci-wrap { width: min(620px, 100%); }
+      #game-root .ci-head span { font-size: 12px; }
+      #game-root .ci-goal { font-size: 11.5px; }
+    }
+  </style>
+</head>
+<body data-game-id="circuit" data-game-title="电路连接" data-best-mode="min">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">电路连接</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">电路连接：旋转每段线路接通电路，把电流从电源一路送到灯泡。 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>目标</h3><p>旋转铜色导线，把左侧电源的电流送到右侧全部灯泡。带锁标记的电源与灯泡固定不可移动。</p></li><li><h3>操作</h3><p>点按管道旋转；从一格拖到另一格可交换两段管道；方向键移动光标、空格旋转；P 键暂停。触屏同样有效。</p></li><li><h3>限步与特殊管道</h3><p>每关有固定步数预算：旋转或交换各计一步，耗尽即失败。带箭头的单向管只能顺着箭头导通；十字交叉管让横竖两条线互不连通。通关步数越少，全场纪录越好。</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../curling/">冰壶</a></li><li><a href="../sokoban/">推箱子</a></li><li><a href="../maze/">迷宫</a></li><li><a href="../pipe/">管道连接</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">Circuit — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Objective</h3><p>Rotate the copper traces to send power from the source to every bulb. Locked source and bulb cells cannot move.</p></li><li><h3>Controls</h3><p>Tap a pipe to rotate; drag one cell onto another to swap two pieces; arrow keys move the cursor, Space rotates, P pauses. Touch works too.</p></li><li><h3>Budget &amp; Special Pipes</h3><p>Each level has a fixed move budget: a rotation or a swap costs one move, and running out means failure. Arrow-marked one-way pipes conduct only in the arrow direction; cross pipes let horizontal and vertical lines pass without connecting. Fewer moves is a better site record.</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../curling/">冰壶</a></li><li><a href="../sokoban/">推箱子</a></li><li><a href="../maze/">迷宫</a></li><li><a href="../pipe/">管道连接</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261221a2"></script>
+  <script src="../../kit/game-storage.js?v=20261221a2"></script>
+  <script src="../../kit/game-input.js?v=20261221a2"></script>
+  <script src="../../kit/game-loop.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261221a2"></script>
+  <script src="circuit-i18n.js?v=20261221a2"></script>
+  <script src="../../games.js?v=20261221a2"></script>
+  <script src="../../kit/game-extras.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261221a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261221a2"></script>
+  <script src="../../kit/game-shell.js?v=20261221a2"></script>
+  <script src="../_shared/pipegen.js?v=20261221a2"></script>
+  <script src="circuit.js?v=20261221a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261221a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261221a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261221a2"></script>
+  <script src="../../shell/shell.js?v=20261221a2"></script>
+</body>
+</html>

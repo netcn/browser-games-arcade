@@ -1,0 +1,10 @@
+path,type,source_author,license,notes
+assets/covers/lingmai-map.jpg,cover image,netcn.org project (self-made / generated),CC BY 4.0,本站项目素材；如后续替换为外部素材，请在此更新出处与许可
+assets/fonts/press-start-2p.woff2,webfont subset,The Press Start 2P Project Authors (Copyright 2012),SIL OFL 1.1,Modified subset; renamed CSS family to Netcn Arcade per reserved font name; see press-start-2p-OFL.txt
+assets/fonts/fusion-pixel-site.woff2,webfont subset,TakWolf (Copyright 2022),SIL OFL 1.1,Modified character subset; see fusion-pixel-OFL.txt
+assets/icons/apple-touch-icon.png,PWA icon,netcn.org project (generated),CC BY 4.0,站点安装图标
+assets/icons/icon-192.png,PWA icon,netcn.org project (generated),CC BY 4.0,站点安装图标
+assets/icons/icon-512.png,PWA icon,netcn.org project (generated),CC BY 4.0,站点安装图标
+assets/icons/icon-maskable-512.png,PWA icon,netcn.org project (generated),CC BY 4.0,站点安装图标
+assets/icons/og-share.png,social share image,netcn.org project (generated),CC BY 4.0,分享卡片图
+kit/mk-*.png,brand marks,netcn.org project (generated),CC BY 4.0,站群标识图形

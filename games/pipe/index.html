@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();(function(){try{if(!("serviceWorker" in navigator))return;var sw=navigator.serviceWorker,c=sw.controller;if(!c)return;var done=false;sw.addEventListener("controllerchange",function(){if(done||sw.controller===c)return;done=true;setTimeout(function(){location.reload()},50)});if(sw.getRegistration)sw.getRegistration().then(function(r){if(r&&r.update){try{var p=r.update();if(p&&p.catch)p.catch(function(){})}catch(e){}}}).catch(function(){})}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">管道连接 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 管道连接：旋转管道让水流从入口通到出口，用的步数越少越好。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/pipe/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="管道连接 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 管道连接：旋转管道让水流从入口通到出口，用的步数越少越好。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/pipe/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="管道连接 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 管道连接：旋转管道让水流从入口通到出口，用的步数越少越好。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "管道连接",
+  "url": "https://game.netcn.org/games/pipe/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 管道连接：旋转管道让水流从入口通到出口，用的步数越少越好。 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261221a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261221a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261221a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261221a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261221a2">
+  <style>
+    .pp-wrap { padding: 10px 0 18px; width: min(540px, 100%); text-align: center; margin: 0 auto; }
+    .pp-head { display: flex; justify-content: space-between; gap: 4px 10px; flex-wrap: wrap;
+      font-size: 12px; color: var(--text-dim); margin: 0 2px 8px; }
+    .pp-head span { white-space: nowrap; }
+    .pp-view { width: 100%; max-height: 66vh; overflow: auto; overscroll-behavior: contain;
+      touch-action: pan-x pan-y; -webkit-overflow-scrolling: touch; border-radius: 14px; }
+    .pp-stage { position: relative; width: calc(100% * var(--pp-zoom, 1)); min-width: 100%; }
+    .pp-canvas { width: 100% !important; height: auto !important; border-radius: 14px; background: #04121a;
+      box-shadow: 0 0 24px rgba(100,235,255,0.12), inset 0 0 30px rgba(0,0,0,0.6);
+      touch-action: pan-x pan-y; max-width: none; display: block; }
+    .pp-zoombar { display: flex; align-items: center; justify-content: center; gap: 6px;
+      flex-wrap: wrap; margin-top: 8px; }
+    .pp-zbtn, .pp-zval { appearance: none; border: 1px solid rgba(100,235,255,0.28);
+      background: var(--nc-stage-2); color: #c8fbff; border-radius: 8px;
+      min-width: 44px; min-height: 44px; padding: 0 10px; font-size: 16px; line-height: 1;
+      cursor: pointer; transition: border-color .15s, color .15s, box-shadow .15s; }
+    .pp-zbtn:hover, .pp-zval:hover { border-color: rgba(100,235,255,0.6); color: #dffcff; }
+    .pp-zbtn:disabled { opacity: .4; cursor: default; border-color: rgba(100,235,255,0.18); }
+    .pp-zval { min-width: 64px; font-size: 13px; color: #9ff8ff; }
+    .pp-zrst { font-size: 12px; min-width: 56px; }
+    .pp-zrst.on { border-color: #6ef0ff; box-shadow: 0 0 12px rgba(100,235,255,0.28); }
+    .pp-zcell { font-size: 11px; color: var(--text-dim); white-space: nowrap; }
+    .pp-paused { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+      background: var(--nc-stage-2); color: #8ff5ff; font-size: 20px; letter-spacing: 2px;
+      border-radius: 14px; text-shadow: 0 0 16px rgba(100,235,255,0.7); }
+    .pp-overlay { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+      background: var(--nc-stage-2); backdrop-filter: blur(5px); border-radius: 14px; padding: 12px; z-index: 3; }
+    .pp-overlay.hidden, .pp-paused.hidden { display: none !important; }
+    .pp-ov-card { width: min(340px, 88%); background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      border: 1px solid rgba(100,235,255,0.35); border-radius: 14px; padding: 16px 14px;
+      box-shadow: 0 0 30px rgba(100,235,255,0.18); }
+    .pp-ov-title { font-size: 18px; font-weight: 700; color: #9ff8ff; margin-bottom: 10px;
+      text-shadow: 0 0 14px rgba(100,235,255,0.55); }
+    .pp-ov-stats { font-size: 13px; color: var(--text-main); line-height: 1.8; }
+    .pp-ov-score { margin-top: 8px; font-size: 16px; color: #7cf7c4; }
+    .pp-ov-best { font-size: 12px; color: var(--text-dim); margin: 4px 0 12px; }
+    .pp-ov-btns { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; }
+    .pp-msg { min-height: 18px; font-size: 13px; color: var(--neon-green); margin: 8px 0 2px; }
+    .pp-levels { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin: 8px 2px 0; }
+    .pp-lv { appearance: none; border: 1px solid rgba(100,235,255,0.22); background: var(--nc-stage-2);
+      color: var(--text-dim); border-radius: 8px; padding: 7px 0; font-size: 12px; cursor: pointer;
+      transition: border-color .15s, color .15s, box-shadow .15s; }
+    .pp-lv:hover { border-color: rgba(100,235,255,0.55); color: #c8fbff; }
+    .pp-lv.sel { border-color: #6ef0ff; color: #dffcff; box-shadow: 0 0 12px rgba(100,235,255,0.3); }
+  </style>
+</head>
+<body data-game-id="pipe" data-game-title="管道连接" data-best-mode="min">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">管道连接</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">管道连接：旋转管道让水流从入口通到出口，用的步数越少越好。 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>目标</h3><p>旋转金属管道，把左侧水阀接到右侧所有出水口。水阀与出水口带锁标记，固定不可旋转。</p></li><li><h3>操作</h3><p>轻点一格旋转一次；一次手势最多转一格，跨格拖动不会旋转。方向键移动光标、空格旋转；P 键暂停。</p></li><li><h3>计分</h3><p>经典 / 专家两本关卡包各 12 关。整轮按顺序连通 12 关后，累计步数 + 累计秒数（越低越好）才计入 BEST；中途跳关本轮作废。</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../circuit/">电路连接</a></li><li><a href="../curling/">冰壶</a></li><li><a href="../sokoban/">推箱子</a></li><li><a href="../maze/">迷宫</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">Pipe Connect — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Objective</h3><p>Rotate metal pipes to connect the left valve to every outlet. Locked valve/outlet cells cannot rotate.</p></li><li><h3>Controls</h3><p>Tap a cell to rotate once; one gesture rotates at most one cell, and dragging across cells rotates nothing. Arrow keys move the cursor, Space rotates, P pauses.</p></li><li><h3>Scoring</h3><p>Classic and Expert packs, 12 levels each. Finish all 12 in order; total moves + total seconds (lower is better) only then counts toward BEST. Skipping levels voids the run.</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../circuit/">电路连接</a></li><li><a href="../curling/">冰壶</a></li><li><a href="../sokoban/">推箱子</a></li><li><a href="../maze/">迷宫</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261221a2"></script>
+  <script src="../../kit/game-storage.js?v=20261221a2"></script>
+  <script src="../../kit/game-input.js?v=20261221a2"></script>
+  <script src="../../kit/game-loop.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261221a2"></script>
+  <script src="pipe-i18n.js?v=20261221a2"></script>
+  <script src="../../games.js?v=20261221a2"></script>
+  <script src="../../kit/game-extras.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261221a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261221a2"></script>
+  <script src="../../kit/game-shell.js?v=20261221a2"></script>
+  <script src="../_shared/pipegen.js?v=20261221a2"></script>
+  <script src="pipe.js?v=20261221a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261221a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261221a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261221a2"></script>
+  <script src="../../shell/shell.js?v=20261221a2"></script>
+</body>
+</html>

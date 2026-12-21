@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();(function(){try{if(!("serviceWorker" in navigator))return;var sw=navigator.serviceWorker,c=sw.controller;if(!c)return;var done=false;sw.addEventListener("controllerchange",function(){if(done||sw.controller===c)return;done=true;setTimeout(function(){location.reload()},50)});if(sw.getRegistration)sw.getRegistration().then(function(r){if(r&&r.update){try{var p=r.update();if(p&&p.catch)p.catch(function(){})}catch(e){}}}).catch(function(){})}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">国际象棋 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 国际象棋：完整走法规则，三档 AI 挑战你的棋力。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/chess/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="国际象棋 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 国际象棋：完整走法规则，三档 AI 挑战你的棋力。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/chess/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="国际象棋 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 国际象棋：完整走法规则，三档 AI 挑战你的棋力。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "国际象棋",
+  "url": "https://game.netcn.org/games/chess/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 国际象棋：完整走法规则，三档 AI 挑战你的棋力。 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261221a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261221a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261221a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261221a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261221a2">
+  <style>
+    .ch-wrap { padding: 14px 10px 24px; width: min(560px, 100%); text-align: center; }
+    #ch-mode .mode-btn, #ch-diff .mode-btn, #ch-time .mode-btn, #ch-puzzles .mode-btn { min-height: 44px; }
+    #ch-diff { margin-bottom: 6px; }
+    #ch-diff .mode-btn, #ch-time .mode-btn { padding: 8px 10px; font-size: 11px; }
+    .ch-time-row { margin-top: -2px; }
+    .ch-time-row .mode-btn { min-width: 62px; }
+    .ch-clocks { display: flex; gap: 8px; width: min(440px, 92vw); margin: 0 auto 8px; }
+    .ch-clock { flex: 1; display: flex; align-items: center; justify-content: space-between; gap: 6px;
+      padding: 6px 10px; border-radius: 9px; border: 1px solid rgb(var(--nc-cyan-rgb) / .2);
+      background: rgb(var(--nc-cyan-rgb) / .05); transition: border-color .18s, box-shadow .18s; }
+    .ch-clock i { font-style: normal; font-size: 11px; color: var(--text-dim); letter-spacing: .06em; }
+    .ch-clock b { font-family: var(--font-pixel); font-size: 13px; color: var(--neon-cyan); }
+    .ch-clock.active { border-color: var(--neon-cyan); box-shadow: var(--ui-shadow); }
+    .ch-clock.active b { color: var(--text-main); }
+    .ch-clock b.low { color: #ff3b6b; text-shadow: 0 0 10px rgba(255,59,107,.7); animation: chLow 1s ease-in-out infinite; }
+    @keyframes chLow { 0%,100% { opacity: .65; } 50% { opacity: 1; } }
+    .ch-ov-note { margin: 4px 0 8px; font-size: 12px; color: var(--neon-yellow); }
+    .ch-hud { display: flex; justify-content: space-around; width: min(440px, 92vw); max-width: 100%; box-sizing: border-box; margin: 0 auto 10px;
+      background: linear-gradient(90deg, rgb(var(--nc-cyan-rgb) / .07), rgb(var(--nc-pink-rgb) / .05));
+      border: 1px solid rgb(var(--nc-cyan-rgb) / .25); border-radius: 12px; padding: 8px 6px; }
+    .ch-stat { display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 0; }
+    .ch-stat span { font-size: 11px; color: var(--text-dim); letter-spacing: .08em; }
+    .ch-stat b { font-family: var(--font-pixel); font-size: 13px; color: var(--neon-cyan); overflow: hidden; max-width: 30vw; text-overflow: ellipsis; }
+    .ch-stat:nth-child(2) b { color: var(--neon-yellow); }
+    .ch-stat:nth-child(3) b { color: var(--neon-pink); font-size: 15px; }
+    .ch-grid { display: grid; grid-template-columns: repeat(8, 1fr); width: min(480px, 92vw); max-width: 100%; box-sizing: border-box; margin: 0 auto;
+      border-radius: 10px; overflow: hidden; padding: 5px;
+      background: linear-gradient(150deg, #2b2119, #100b07);
+      box-shadow: 0 8px 30px rgba(0,0,0,.55), inset 0 0 0 2px rgba(24,32,52,.07); }
+    .ch-cell { aspect-ratio: 1; display: flex; align-items: center; justify-content: center; position: relative;
+      cursor: pointer; user-select: none; overflow: hidden; }
+    .ch-cell.light { background: linear-gradient(145deg, #f2e6ca, #d9c49c); }
+    .ch-cell.dark { background: linear-gradient(145deg, #7a5c3c, #4f3823); }
+    .ch-piece { font-size: clamp(19px, 5.6vw, 33px); line-height: 1; pointer-events: none; }
+    .ch-piece.white { color: #fffaf0; -webkit-text-stroke: 1.5px rgba(52,34,8,.78); text-shadow: 0 2px 3px rgba(0,0,0,.55), 0 0 6px rgba(255,246,220,.25); }
+    .ch-piece.black { color: #14111c; -webkit-text-stroke: 1.2px rgba(255,246,214,.62); text-shadow: 0 2px 3px rgba(0,0,0,.5), 0 0 8px rgba(255,240,200,.32); }
+    .ch-piece.king { filter: drop-shadow(0 0 6px rgb(var(--nc-yellow-rgb) / .55)); }
+    .ch-cell.last::before { content: ''; position: absolute; inset: 0; background: rgb(var(--nc-cyan-rgb) / .16); box-shadow: var(--ui-shadow); }
+    .ch-cell.sel { box-shadow: inset 0 0 0 3px var(--neon-yellow), 0 0 16px rgb(var(--nc-yellow-rgb) / .55); z-index: 2; }
+    .ch-cell.move::after { content: ''; position: absolute; width: 30%; height: 30%; border-radius: 50%;
+      background: radial-gradient(circle, rgb(var(--nc-green-rgb) / .95), rgb(var(--nc-green-rgb) / .3));
+      box-shadow: 0 0 12px rgb(var(--nc-green-rgb) / .7); animation: chDot 1.2s ease-in-out infinite; }
+    .ch-cell.capture::after { content: ''; position: absolute; inset: 8%; border-radius: 50%;
+      border: 3px solid rgb(var(--nc-pink-rgb) / .9); box-shadow: 0 0 12px rgb(var(--nc-pink-rgb) / .6);
+      box-sizing: border-box; animation: chRing 1.1s ease-in-out infinite; }
+    .ch-cell.promo::after { content: ''; position: absolute; width: 34%; height: 34%; border-radius: 50%;
+      background: radial-gradient(circle, rgb(var(--nc-yellow-rgb) / .95), rgb(var(--nc-yellow-rgb) / .25));
+      box-shadow: 0 0 14px rgb(var(--nc-yellow-rgb) / .8); animation: chDot 1.2s ease-in-out infinite; }
+    @keyframes chDot { 0%,100% { transform: scale(.8); opacity: .75; } 50% { transform: scale(1.12); opacity: 1; } }
+    @keyframes chRing { 0%,100% { transform: scale(.94); } 50% { transform: scale(1.05); } }
+    .ch-cell.cursor { outline: 2px dashed rgb(var(--nc-cyan-rgb) / .85); outline-offset: -2px; z-index: 3; }
+    .ch-cell.check::before { content: ''; position: absolute; inset: 0;
+      background: radial-gradient(circle, rgba(255,30,60,.75), rgba(255,30,60,.1) 72%);
+      animation: chCheck 1s ease-in-out infinite; }
+    @keyframes chCheck { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+    .ch-msg { min-height: 18px; font-size: 13px; color: var(--neon-green); margin: 10px 0 8px; }
+    .ch-rotate-hint { display: none; margin-top: 6px; padding: 5px 9px; border-radius: 8px;
+      background: rgba(24,32,52,.04); border: 1px solid rgb(var(--nc-cyan-rgb) / .3);
+      font-size: 10.5px; color: var(--neon-cyan); text-align: center; }
+    @media (max-width: 480px) and (orientation: portrait) { .ch-rotate-hint { display: block; } }
+    .ch-help { font-size: 12px; color: var(--text-dim); line-height: 1.7; margin-top: 8px; text-align: left;
+      background: rgba(24,32,52,0.04); border-radius: 8px; padding: 10px 12px; }
+    .ch-overlay, .ch-promo { position: fixed; inset: 0; z-index: 60; display: flex; align-items: center; justify-content: center;
+      padding: 20px; background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      animation: chFade .26s ease-out; }
+    @keyframes chFade { from { opacity: 0; } to { opacity: 1; } }
+    .ch-ov-card { width: min(400px, 92vw); text-align: center; padding: 22px 18px; border-radius: 16px;
+      border: 1px solid rgb(var(--nc-cyan-rgb) / .35); background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      box-shadow: var(--ui-shadow);
+      animation: chCard .3s cubic-bezier(.2,.9,.3,1.25); }
+    @keyframes chCard { from { opacity: 0; transform: translateY(14px) scale(.96); } to { opacity: 1; transform: none; } }
+    .ch-ov-icon { font-size: 34px; line-height: 1; margin-bottom: 8px; animation: chPop .42s cubic-bezier(.2,.9,.3,1.5); }
+    @keyframes chPop { 0% { transform: scale(.3); opacity: 0; } 70% { transform: scale(1.12); opacity: 1; } 100% { transform: scale(1); } }
+    #ch-ov-title { margin: 0 0 8px; font-family: var(--font-pixel); font-size: clamp(14px, 4.4vw, 19px);
+      letter-spacing: 1px; color: var(--neon-pink); text-shadow: 0 0 14px rgb(var(--nc-pink-rgb) / .6); }
+    #ch-ov-title.win { color: var(--neon-green); text-shadow: 0 0 14px rgb(var(--nc-green-rgb) / .65); }
+    #ch-ov-text { margin: 0; font-size: 13px; color: var(--text-dim); line-height: 1.9; }
+    #ch-ov-text b { color: var(--neon-cyan); font-family: var(--font-pixel); font-size: 13px; }
+    .ch-ov-line { margin-top: 8px; color: var(--text-main); font-family: var(--font-pixel); font-size: 12px; }
+    .ch-ov-best { margin-top: 4px; font-size: 12px; color: var(--text-dim); }
+    .ch-ov-best.new { color: var(--neon-yellow); text-shadow: 0 0 10px rgb(var(--nc-yellow-rgb) / .6); }
+    .ch-ov-btns { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-top: 16px; }
+    .ch-ov-btns .btn { font-size: 12px; padding: 9px 15px; }
+    .ch-promo .ch-ov-card { width: min(330px, 88vw); }
+    .ch-promo .ch-ov-card h2 { margin: 0 0 6px; font-family: var(--font-pixel); font-size: 14px; color: var(--neon-yellow); }
+    .ch-promo .ch-ov-card p { margin: 0 0 10px; font-size: 12px; color: var(--text-dim); line-height: 1.7; }
+    .ch-promo-btns { display: flex; gap: 10px; justify-content: center; }
+    .ch-promo-btn { width: 56px; height: 56px; border-radius: 12px; cursor: pointer;
+      font-size: 30px; line-height: 1; color: #fffaf0;
+      background: linear-gradient(160deg, #3a4d6e, #18202f); border: 1px solid rgb(var(--nc-cyan-rgb) / .45);
+      box-shadow: var(--ui-shadow);
+      transition: transform .14s ease, box-shadow .14s ease; }
+    .ch-promo-btn:hover, .ch-promo-btn:active { transform: translateY(-2px) scale(1.05); box-shadow: var(--ui-shadow); }
+  
+    /* 触屏点击兜底：消除双击缩放延迟，保留滚动；不加 !important 以免破坏滑动类游戏 */
+    button, [role="button"], .card, .cell, .tile, .piece { touch-action: manipulation; }
+
+    /* 2026-11-18 手机端：模式/难度/时限/比分四行压薄，棋盘完整落在首屏 */
+    @media (max-width: 640px) {
+      .ch-wrap { padding: 2px 2px 8px; }
+      #ch-mode .mode-btn, #ch-diff .mode-btn, #ch-time .mode-btn, #ch-puzzles .mode-btn {
+        min-height: 44px; min-width: 44px; padding: 4px 6px; font-size: 11px;
+      }
+      #ch-diff { margin-bottom: 4px; }
+      .ch-time-row { margin-top: -4px; }
+      .ch-time-row .mode-btn { min-width: 0; }
+      .ch-hud { margin: 0 auto 4px; padding: 4px 8px; min-height: 40px; }
+      .ch-stat span { font-size: 10px; letter-spacing: .04em; }
+      .ch-stat b { font-size: 12.5px; }
+      .ch-clocks { gap: 6px; margin-bottom: 4px; }
+      .ch-clock { min-height: 36px; padding: 3px 8px; }
+      .ch-clock i { font-size: 10px; }
+      .ch-clock b { font-size: 12px; }
+      .ch-grid { margin-top: 2px; }
+      .ch-msg { margin: 5px 0 3px; min-height: 14px; font-size: 11.5px; }
+      .ch-help { margin-top: 4px; font-size: 11px; line-height: 1.55; }
+    }
+    /* 1280 桌面：模式/时钟左栏 + 棋盘右栏，完整 8×8 进首屏 */
+    @media (min-width: 1100px) {
+      main#game-root:has(.ch-wrap) { width: min(980px, calc(100% - 40px)) !important; }
+      .ch-wrap {
+        display: grid;
+        grid-template-columns: minmax(280px, 320px) minmax(0, 1fr);
+        grid-template-areas:
+          "mode board"
+          "diff board"
+          "time board"
+          "hud board"
+          "clocks board"
+          "actions board"
+          "msg board"
+          "help board";
+        column-gap: 26px;
+        align-items: start;
+        width: 100%;
+      }
+      #ch-mode { grid-area: mode; width: 100%; }
+      #ch-diff { grid-area: diff; width: 100%; }
+      #ch-time { grid-area: time; width: 100%; }
+      #ch-puzzles { grid-area: time; width: 100%; }
+      .ch-hud { grid-area: hud; width: 100%; }
+      .ch-clocks { grid-area: clocks; width: 100%; }
+      .ch-grid { grid-area: board; width: min(480px, 64vh); align-self: center; margin: 0 auto; }
+      .ch-msg { grid-area: msg; width: 100%; }
+      .ch-wrap .game-controls { grid-area: actions; width: 100%; margin-top: 10px; }
+      .ch-help { grid-area: help; width: 100%; }
+      .ch-overlay, .ch-promo { grid-area: 1 / 1 / -1 / -1; }
+    }
+</style>
+</head>
+<body data-game-id="chess" data-game-title="国际象棋" data-best-mode="max">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">国际象棋</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">国际象棋：完整走法规则，三档 AI 挑战你的棋力。 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>目标</h3><p>把 AI 的王将死（无法避开被吃）。吃光对方棋子或逼和也算优势。</p></li><li><h3>操作</h3><p>点己方棋子高亮可走格，再点目标格落子；点已选棋子可取消。键盘：方向键移光标、Enter 选子/落子、U 悔棋、H 提示、R 重开；升变时按 Q/R/B/N 直接选择。</p></li><li><h3>规则</h3><p>完整国际象棋：兵斜吃直走、马走日、象走斜、车走直、后全向、王一步。支持王车易位、吃过路兵；兵到底线可升变为后 / 车 / 象 / 马。三次重复局面、子力不足、50 回合无进展均判和棋。</p></li><li><h3>计分</h3><p>吃子按兵 1 / 马 3 / 象 3 / 车 5 / 后 9 计分，将死再 +10。四档 AI：简单随机 / 中等 2 层 / 困难 4 层 / 大师 5 层（alpha-beta + 静态搜索 + 时间预算）。双方各有时钟，超时判负。</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../checkers/">跳棋</a></li><li><a href="../gomoku/">五子棋</a></li><li><a href="../reversi/">黑白棋</a></li><li><a href="../fourline/">四子棋</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">Chess — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Objective</h3><p>Checkmate the AI&#x27;s king (so it can&#x27;t escape capture). Capturing all its pieces or forcing a stalemate also counts as an advantage.</p></li><li><h3>Controls</h3><p>Tap a piece to highlight its legal moves, then tap a target square; tap the selected piece again to cancel. Keyboard: arrows move the cursor, Enter selects/moves, U undo, H hint, R restart; press Q/R/B/N to pick a promotion piece.</p></li><li><h3>Rules</h3><p>Full chess rules: pawns capture diagonally, knights leap in an L, bishops slide, rooks run straight, queens go anywhere, kings one step. Castling and en passant are supported, and a pawn reaching the last rank can promote to queen, rook, bishop or knight. Threefold repetition, insufficient material and fifty moves without progress are draws.</p></li><li><h3>Scoring</h3><p>Captures score pawn 1 / knight 3 / bishop 3 / rook 5 / queen 9, plus 10 for checkmate. Four AI tiers: Easy random / Normal 2 ply / Hard 4 ply / Master 5 ply (alpha-beta + quiescence + time budget). Each side has a clock — flag falls, you lose.</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../checkers/">跳棋</a></li><li><a href="../gomoku/">五子棋</a></li><li><a href="../reversi/">黑白棋</a></li><li><a href="../fourline/">四子棋</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261221a2"></script>
+  <script src="../../kit/game-storage.js?v=20261221a2"></script>
+  <script src="../../kit/game-input.js?v=20261221a2"></script>
+  <script src="../../kit/game-loop.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261221a2"></script>
+  <script src="chess-i18n.js?v=20261221a2"></script>
+  <script src="../../games.js?v=20261221a2"></script>
+  <script src="../../kit/game-extras.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261221a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261221a2"></script>
+  <script src="../../kit/game-shell.js?v=20261221a2"></script>
+  <script src="chess.js?v=20261221a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261221a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261221a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261221a2"></script>
+  <script src="../../shell/shell.js?v=20261221a2"></script>
+</body>
+</html>

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();(function(){try{if(!("serviceWorker" in navigator))return;var sw=navigator.serviceWorker,c=sw.controller;if(!c)return;var done=false;sw.addEventListener("controllerchange",function(){if(done||sw.controller===c)return;done=true;setTimeout(function(){location.reload()},50)});if(sw.getRegistration)sw.getRegistration().then(function(r){if(r&&r.update){try{var p=r.update();if(p&&p.catch)p.catch(function(){})}catch(e){}}}).catch(function(){})}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">24点 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 24点：四张牌用加减乘除和括号凑出 24，越快越好。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/game24/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="24点 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 24点：四张牌用加减乘除和括号凑出 24，越快越好。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/game24/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="24点 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 24点：四张牌用加减乘除和括号凑出 24，越快越好。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "24点",
+  "url": "https://game.netcn.org/games/game24/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 24点：四张牌用加减乘除和括号凑出 24，越快越好。 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261221a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261221a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261221a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261221a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261221a2">
+  <style>
+    .g24-wrap { width: 100%; max-width: 560px; display: flex; flex-direction: column; gap: 9px; align-items: stretch; }
+    .g24-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .g24-diffs { display: flex; gap: 6px; flex-wrap: wrap; }
+    .g24-diff { min-height: 44px; padding: 6px 11px; font-family: var(--font-pixel); font-size: 11px; letter-spacing: 0.5px; color: var(--text-dim); background: rgba(24,32,52,0.04); border: 1px solid rgb(var(--nc-purple-rgb) / 0.35); border-radius: 8px; cursor: pointer; transition: all 0.15s; }
+    .g24-diff:hover { color: var(--text-main); border-color: var(--neon-purple); }
+    .g24-diff.active { color: #0a0a12; background: var(--neon-purple); border-color: var(--neon-purple); box-shadow: 0 0 14px rgb(var(--nc-purple-rgb) / 0.6); }
+    .g24-modes { display: flex; gap: 4px; padding: 3px; border-radius: 10px; background: rgba(0, 0, 0, 0.38); border: 1px solid rgb(var(--nc-cyan-rgb) / 0.18); }
+    .g24-mode { min-height: 44px; padding: 6px 12px; border-radius: 8px; font-family: var(--font-pixel); font-size: 11px; letter-spacing: 0.5px; color: var(--text-dim); background: transparent; border: 1px solid transparent; cursor: pointer; transition: all 0.15s; }
+    .g24-mode:hover { color: var(--text-main); border-color: rgb(var(--nc-cyan-rgb) / 0.45); }
+    .g24-mode.active { color: #041018; background: linear-gradient(120deg, var(--neon-cyan), #7bf3ff); border-color: var(--neon-cyan); box-shadow: var(--ui-shadow); }
+    .g24-sub { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; min-height: 6px; }
+    .g24-series { display: flex; gap: 6px; }
+    .g24-series-btn { min-height: 44px; padding: 6px 12px; border-radius: 8px; font-family: var(--font-pixel); font-size: 11px; color: var(--text-dim); background: rgba(24,32,52,0.04); border: 1px solid rgb(var(--nc-pink-rgb) / 0.35); cursor: pointer; transition: all 0.15s; }
+    .g24-series-btn.active { color: #1a0410; background: var(--neon-pink); border-color: var(--neon-pink); box-shadow: 0 0 12px rgb(var(--nc-pink-rgb) / 0.5); }
+    .g24-mult { font-size: 11px; letter-spacing: 0.4px; color: var(--neon-purple); }
+    .g24-dailybar { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; padding: 8px 10px; border-radius: 10px; border: 1px dashed rgb(var(--nc-yellow-rgb) / 0.4); background: rgb(var(--nc-yellow-rgb) / 0.055); font-size: 11px; color: var(--text-dim); }
+    .g24-dailybar #g24-dailyState { color: var(--neon-yellow); text-align: right; }
+    .g24-vs { display: flex; align-items: center; gap: 8px; padding: 8px 10px; border-radius: 12px; border: 1px solid rgb(var(--nc-pink-rgb) / 0.35); background: linear-gradient(120deg, rgb(var(--nc-cyan-rgb) / 0.09), rgb(var(--nc-pink-rgb) / 0.09)); box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.35); }
+    .g24-vs-side { display: flex; align-items: center; gap: 6px; min-width: 52px; }
+    .g24-vs-side.a { justify-content: flex-end; }
+    .g24-vs-side b { font-family: var(--font-pixel); font-size: 18px; font-weight: normal; }
+    .g24-vs-side.p b { color: var(--neon-cyan); text-shadow: 0 0 10px rgb(var(--nc-cyan-rgb) / 0.55); }
+    .g24-vs-side.a b { color: var(--neon-pink); text-shadow: 0 0 10px rgb(var(--nc-pink-rgb) / 0.55); }
+    .g24-vs-role { font-size: 11px; color: var(--text-dim); letter-spacing: 0.5px; }
+    .g24-vs-mid { flex: 1; min-width: 0; text-align: center; font-size: 11px; color: var(--text-dim); line-height: 1.5; }
+    .g24-vs-dots { display: flex; justify-content: center; gap: 4px; margin: 2px 0; }
+    .g24-vs-dot { width: 11px; height: 11px; border-radius: 50%; border: 1px solid rgba(24,32,52,0.2); background: rgba(0, 0, 0, 0.35); }
+    .g24-vs-dot.p { background: var(--neon-cyan); border-color: var(--neon-cyan); box-shadow: var(--ui-shadow); }
+    .g24-vs-dot.a { background: var(--neon-pink); border-color: var(--neon-pink); box-shadow: 0 0 8px rgb(var(--nc-pink-rgb) / 0.6); }
+    .g24-vs-dot.d { background: var(--neon-yellow); border-color: var(--neon-yellow); }
+    #g24-vsStatus { display: block; min-height: 13px; font-size: 11px; color: var(--neon-yellow); }
+    #g24-vsStatus.warn { color: var(--neon-pink); animation: g24-blink 0.7s steps(2, end) infinite; }
+    .g24-stage { display: flex; align-items: center; justify-content: center; gap: 12px; width: 100%; flex-wrap: wrap; }
+    .g24-stage .g24-cards { flex: 1 1 auto; min-width: 0; }
+    .g24-stage.bad { animation: g24-shake 0.42s ease; }
+    .g24-ring { --p: 100; position: relative; flex: 0 0 82px; width: 82px; height: 82px; border-radius: 50%; display: grid; place-items: center; background: conic-gradient(from -90deg, var(--neon-cyan) 0 calc(var(--p) * 1%), rgba(24,32,52,0.07) calc(var(--p) * 1%) 100%); box-shadow: var(--ui-shadow); transition: background 0.14s linear, box-shadow 0.2s; }
+    .g24-ring::before { content: ''; position: absolute; inset: 7px; border-radius: 50%; background: radial-gradient(circle at 50% 36%, #16203c 0%, #070810 72%); box-shadow: var(--ui-shadow); }
+    .g24-ring span { position: relative; z-index: 1; font-family: var(--font-pixel); font-size: 13px; color: var(--neon-cyan); text-shadow: 0 0 8px rgb(var(--nc-cyan-rgb) / 0.6); }
+    .g24-ring.warn { background: conic-gradient(from -90deg, var(--neon-orange) 0 calc(var(--p) * 1%), rgba(24,32,52,0.07) calc(var(--p) * 1%) 100%); box-shadow: 0 0 20px rgb(var(--nc-pink-rgb) / 0.45), inset 0 0 12px rgba(0, 0, 0, 0.7); }
+    .g24-ring.warn span { color: var(--neon-pink); text-shadow: 0 0 8px rgb(var(--nc-pink-rgb) / 0.6); }
+    .g24-ring.hit { box-shadow: 0 0 28px rgb(var(--nc-green-rgb) / 0.75), inset 0 0 12px rgba(0, 0, 0, 0.7); }
+    .g24-chip.daily { color: var(--neon-yellow); border-color: rgb(var(--nc-yellow-rgb) / 0.28); max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+    .g24-hud { display: flex; gap: 5px; flex-wrap: wrap; justify-content: flex-end; }
+    .g24-chip { padding: 4px 8px; border-radius: 999px; font-size: 11px; color: var(--text-dim); background: rgba(0, 0, 0, 0.35); border: 1px solid rgba(24,32,52,0.12); white-space: nowrap; }
+    .g24-chip b { margin-left: 4px; font-family: var(--font-pixel); font-size: 11px; font-weight: normal; color: var(--neon-cyan); }
+    .g24-chip.streak b { color: var(--neon-yellow); }
+    .g24-chip.best b { color: var(--neon-green); }
+    .g24-timer-row { display: flex; align-items: center; gap: 8px; }
+    .g24-timer-row #g24-timerText { min-width: 32px; text-align: right; font-family: var(--font-pixel); font-size: 11px; color: var(--neon-cyan); }
+    .g24-timer { flex: 1; height: 8px; border-radius: 5px; overflow: hidden; background: rgba(24,32,52,0.08); box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.6); }
+    .g24-timer-fill { height: 100%; width: 100%; border-radius: 5px; background: linear-gradient(90deg, var(--neon-cyan), var(--neon-green)); box-shadow: var(--ui-shadow); transition: width 0.2s linear, background 0.2s; }
+    .g24-timer-fill.warn { background: linear-gradient(90deg, var(--neon-orange), var(--neon-pink)); animation: g24-pulse 0.55s infinite alternate; }
+    .g24-cards { display: flex; gap: 8px; justify-content: center; perspective: 700px; min-height: 104px; margin: 2px 0; }
+    .g24-card { position: relative; width: 74px; min-height: 104px; padding: 7px 5px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-family: inherit; color: #131327; border: 2px solid rgb(var(--nc-cyan-rgb) / 0.55); border-radius: 12px; cursor: pointer; background: linear-gradient(155deg, #fbfdff 0%, #dbe7ff 52%, #aebff0 100%); box-shadow: 0 7px 0 rgba(8, 11, 30, 0.55), 0 10px 20px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(24,32,52,0.95); transform-style: preserve-3d; animation: g24-flipIn 0.5s cubic-bezier(0.2, 0.85, 0.3, 1) backwards; transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s, filter 0.2s; }
+    .g24-card:nth-child(2) { background: linear-gradient(155deg, #fff8fd 0%, #f5d9ec 52%, #cf9dc6 100%); border-color: rgb(var(--nc-pink-rgb) / 0.5); }
+    .g24-card:nth-child(3) { background: linear-gradient(155deg, #fffdf0 0%, #f8edbd 52%, #d9c069 100%); border-color: rgb(var(--nc-yellow-rgb) / 0.55); }
+    .g24-card:nth-child(4) { background: linear-gradient(155deg, #f6fff4 0%, #d5f4cf 52%, #9cd292 100%); border-color: rgb(var(--nc-green-rgb) / 0.45); }
+    .g24-card:hover { transform: translateY(-5px) rotate(-1deg); border-color: var(--neon-yellow); box-shadow: 0 12px 0 rgba(8, 11, 30, 0.5), 0 16px 26px rgba(0, 0, 0, 0.5), 0 0 18px rgb(var(--nc-yellow-rgb) / 0.4); }
+    .g24-card:active { transform: translateY(-1px) scale(0.97); }
+    .g24-card.used { filter: grayscale(0.8) brightness(0.62); transform: translateY(4px) scale(0.95); box-shadow: 0 3px 0 rgba(8, 11, 30, 0.45); border-color: rgba(24,32,52,0.18); cursor: not-allowed; }
+    .g24-card.used .g24-val { color: #2b2b3d; }
+    .g24-val { font-family: var(--font-pixel); font-size: 21px; line-height: 1.1; color: #0d0d1f; text-shadow: 0 1px 0 rgba(24,32,52,0.9); }
+    .g24-tag { min-height: 10px; font-size: 10px; line-height: 1; color: #4a4a68; letter-spacing: 0.5px; }
+    .g24-card.bounce { animation: g24-bounce 0.55s cubic-bezier(0.2, 0.9, 0.3, 1) both; }
+    .g24-expr-box { position: relative; border-radius: 12px; padding: 1px; background: linear-gradient(120deg, rgb(var(--nc-cyan-rgb) / 0.6), rgb(var(--nc-pink-rgb) / 0.55), rgb(var(--nc-yellow-rgb) / 0.45)); box-shadow: var(--ui-shadow); }
+    .g24-expr-box::before { content: ''; position: absolute; inset: -1px; border-radius: 13px; pointer-events: none; animation: g24-glow 2.6s ease-in-out infinite; }
+    .g24-expr { position: relative; min-height: 50px; padding: 8px 12px; display: flex; align-items: center; flex-wrap: wrap; gap: 3px; border-radius: 11px; background: var(--nc-stage-2); overflow-x: auto; scrollbar-width: none; }
+    .g24-expr::-webkit-scrollbar { display: none; }
+    .g24-tok { font-family: var(--font-pixel); font-size: 15px; line-height: 1.2; }
+    .g24-tok.num { color: var(--neon-cyan); text-shadow: 0 0 8px rgb(var(--nc-cyan-rgb) / 0.55); }
+    .g24-tok.op { color: var(--neon-pink); }
+    .g24-tok.paren { color: var(--neon-yellow); }
+    .g24-buf { font-family: var(--font-pixel); font-size: 15px; color: var(--neon-yellow); border-bottom: 2px solid var(--neon-yellow); animation: g24-blink 0.7s steps(2, end) infinite; }
+    .g24-ph { font-size: 11px; line-height: 1.5; color: var(--text-dim); }
+    .g24-preview { min-height: 14px; padding-right: 4px; text-align: right; font-size: 11px; color: var(--text-dim); }
+    .g24-preview.good { color: var(--neon-green); text-shadow: 0 0 6px rgb(var(--nc-green-rgb) / 0.5); }
+    .g24-keys { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; width: 100%; }
+    .g24-key { min-height: 46px; padding: 0 4px; border-radius: 10px; font-family: var(--font-pixel); font-size: 15px; color: var(--text-main); background: rgba(24,32,52,0.055); border: 1px solid rgba(24,32,52,0.16); cursor: pointer; touch-action: manipulation; user-select: none; -webkit-user-select: none; transition: transform 0.12s, background 0.12s, border-color 0.12s, box-shadow 0.12s; }
+    .g24-key:hover, .g24-key:active { transform: translateY(-1px); background: rgb(var(--nc-cyan-rgb) / 0.14); border-color: var(--neon-cyan); box-shadow: var(--ui-shadow); }
+    .g24-key.op { color: var(--neon-pink); border-color: rgb(var(--nc-pink-rgb) / 0.45); }
+    .g24-key.paren { color: var(--neon-yellow); border-color: rgb(var(--nc-yellow-rgb) / 0.4); }
+    .g24-key.act { font-size: 11px; letter-spacing: 0.5px; }
+    .g24-key.skip { grid-column: span 2; font-size: 11px; color: var(--neon-yellow); border-color: rgb(var(--nc-yellow-rgb) / 0.4); }
+    .g24-key.submit { grid-column: span 3; font-size: 11px; color: var(--neon-green); border-color: var(--neon-green); background: linear-gradient(120deg, rgb(var(--nc-green-rgb) / 0.2), rgb(var(--nc-cyan-rgb) / 0.14)); text-shadow: 0 0 8px rgb(var(--nc-green-rgb) / 0.5); box-shadow: 0 0 10px rgb(var(--nc-green-rgb) / 0.2), inset 0 0 10px rgb(var(--nc-green-rgb) / 0.08); }
+    .g24-key.submit:hover, .g24-key.submit:active { background: var(--neon-green); color: #071304; text-shadow: none; }
+    html[data-theme="light"] .g24-keys,
+    html:not([data-theme="dark"]) .g24-keys {
+      padding: 8px; border-radius: 14px;
+      background: linear-gradient(180deg, #0c1e30, #07121f);
+      border: 1px solid rgba(0, 240, 255, .22);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.06), 0 10px 22px rgba(10,25,45,.14);
+    }
+    html[data-theme="light"] .g24-key,
+    html:not([data-theme="dark"]) .g24-key {
+      color: #d6f2ff;
+      background: linear-gradient(180deg, #163348, #0a1d2e 78%);
+      border-color: rgba(0, 240, 255, .22);
+      box-shadow: inset 0 1px 0 rgba(180,255,255,.16), inset 0 -2px 2px rgba(0,0,0,.38), 0 2px 0 rgba(0,0,0,.2);
+    }
+    html[data-theme="light"] .g24-key.op,
+    html:not([data-theme="dark"]) .g24-key.op { color: #ff9ecb; border-color: rgba(255,90,138,.34); }
+    html[data-theme="light"] .g24-key.paren,
+    html:not([data-theme="dark"]) .g24-key.paren { color: #ffd98a; border-color: rgba(255,207,92,.34); }
+    html[data-theme="light"] .g24-key:hover,
+    html:not([data-theme="dark"]) .g24-key:hover {
+      background: linear-gradient(180deg, #1d4560, #0d2639 78%);
+      border-color: rgba(0,240,255,.5); box-shadow: 0 0 12px rgba(0,240,255,.16);
+    }
+    html[data-theme="light"] .g24-key.submit,
+    html:not([data-theme="dark"]) .g24-key.submit {
+      color: #8fffc0; border-color: rgba(80,255,170,.45);
+      background: linear-gradient(120deg, rgba(80,255,170,.18), rgba(0,240,255,.12));
+    }
+    .g24-result { margin-top: 2px; padding: 14px; border-radius: 14px; border: 1px solid rgb(var(--nc-cyan-rgb) / 0.4); background: linear-gradient(165deg, rgba(24,32,52,0.08), rgba(0, 0, 0, 0.4)); box-shadow: var(--ui-shadow); animation: g24-pop 0.35s cubic-bezier(0.2, 0.9, 0.3, 1) both; }
+    .g24-result.bad { border-color: rgb(var(--nc-pink-rgb) / 0.55); box-shadow: 0 0 24px rgb(var(--nc-pink-rgb) / 0.18); }
+    .g24-res-title { text-align: center; font-family: var(--font-pixel); font-size: 15px; line-height: 1.5; color: var(--neon-green); text-shadow: 0 0 10px rgb(var(--nc-green-rgb) / 0.5); }
+    .g24-result.bad .g24-res-title { color: var(--neon-pink); text-shadow: 0 0 10px rgb(var(--nc-pink-rgb) / 0.5); }
+    .g24-res-reason { margin-top: 5px; text-align: center; font-size: 11px; line-height: 1.6; color: var(--text-dim); }
+    .g24-res-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 10px 0 8px; }
+    .g24-res-stat { display: flex; align-items: center; justify-content: space-between; gap: 4px; padding: 7px 9px; border-radius: 8px; background: rgba(0, 0, 0, 0.3); border: 1px solid rgba(24,32,52,0.1); font-size: 11px; color: var(--text-dim); }
+    .g24-res-stat b { font-family: var(--font-pixel); font-size: 11px; font-weight: normal; color: var(--neon-cyan); }
+    .g24-res-stat:nth-child(2) b { color: var(--neon-yellow); }
+    .g24-res-stat:nth-child(4) b { color: var(--neon-green); }
+    .g24-res-sol { min-height: 16px; margin: 2px 0 10px; text-align: center; font-size: 11px; line-height: 1.6; color: var(--neon-yellow); word-break: break-all; }
+    .g24-res-meta { margin-top: 4px; text-align: center; font-size: 11px; letter-spacing: 0.4px; color: var(--neon-purple); line-height: 1.5; }
+    .g24-lb { margin: 2px 0 10px; padding: 8px; border-radius: 10px; border: 1px solid rgba(24,32,52,0.1); background: rgba(0, 0, 0, 0.3); }
+    .g24-lb-title { margin-bottom: 6px; text-align: center; font-family: var(--font-pixel); font-size: 11px; letter-spacing: 0.5px; color: var(--neon-yellow); }
+    .g24-lb-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; }
+    .g24-lb-col { min-width: 0; }
+    .g24-lb-diff { margin-bottom: 3px; text-align: center; font-size: 11px; color: var(--neon-cyan); }
+    .g24-lb-row { display: flex; align-items: center; gap: 4px; padding: 2px 3px; font-size: 10px; line-height: 1.55; color: var(--text-dim); border-radius: 4px; }
+    .g24-lb-row + .g24-lb-row { border-top: 1px dashed rgba(24,32,52,0.06); }
+    .g24-lb-row .r { flex: 0 0 10px; font-family: var(--font-pixel); color: var(--neon-purple); }
+    .g24-lb-row .t { flex: 0 0 auto; font-family: var(--font-pixel); color: var(--neon-green); }
+    .g24-lb-row .p { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: right; }
+    .g24-lb-row.new { background: rgb(var(--nc-yellow-rgb) / 0.14); color: var(--text-main); }
+    .g24-lb-empty { padding: 3px 0; text-align: center; font-size: 10px; color: rgba(24,32,52,0.28); }
+    .g24-key.g24-key-off { opacity: 0.35; }
+    .g24-res-actions { display: flex; gap: 8px; }
+    .g24-res-actions .btn { flex: 1; min-height: 46px; }
+    .g24-helpnote { margin-top: 4px; padding: 10px 12px; border-radius: 8px; background: rgba(24,32,52,0.04); font-size: 11px; line-height: 1.8; color: var(--text-dim); text-align: left; }
+    .g24-expr-box.shake { animation: g24-shake 0.35s ease; }
+    @keyframes g24-flipIn { 0% { opacity: 0; transform: rotateY(88deg) translateY(-8px) scale(0.9); } 65% { opacity: 1; transform: rotateY(-7deg) translateY(0) scale(1.02); } 100% { opacity: 1; transform: rotateY(0) translateY(0) scale(1); } }
+    @keyframes g24-bounce { 0%, 100% { transform: translateY(0) scale(1); } 35% { transform: translateY(-14px) scale(1.06); } 60% { transform: translateY(2px) scale(0.98); } 80% { transform: translateY(-4px) scale(1.01); } }
+    @keyframes g24-shake { 0%, 100% { transform: translateX(0); } 20% { transform: translateX(-7px); } 40% { transform: translateX(7px); } 60% { transform: translateX(-4px); } 80% { transform: translateX(4px); } }
+    @keyframes g24-glow { 0%, 100% { box-shadow: var(--ui-shadow); } 50% { box-shadow: 0 0 22px rgb(var(--nc-pink-rgb) / 0.28); } }
+    @keyframes g24-pulse { from { opacity: 0.85; } to { opacity: 1; filter: brightness(1.25); } }
+    @keyframes g24-blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes g24-pop { from { opacity: 0; transform: translateY(8px) scale(0.97); } to { opacity: 1; transform: none; } }
+    html.reduced-motion .g24-card, html.reduced-motion .g24-expr-box::before, html.reduced-motion .g24-result, html.reduced-motion .g24-timer-fill.warn, html.reduced-motion .g24-buf { animation: none !important; }
+    @media (max-width: 420px) {
+      .g24-card { width: 66px; min-height: 94px; }
+      .g24-val { font-size: 18px; }
+      .g24-key { min-height: 46px; font-size: 13px; }
+      .g24-res-title { font-size: 13px; }
+      .g24-stage { gap: 6px; }
+      .g24-ring { flex: 0 0 58px; width: 58px; height: 58px; }
+      .g24-ring span { font-size: 11px; }
+      .g24-lb { padding: 6px; }
+      .g24-lb-grid { gap: 4px; }
+      .g24-lb-row { font-size: 9.5px; gap: 2px; }
+      .g24-lb-row .p { display: none; }
+    }
+    @media (max-height: 700px) {
+      .g24-wrap { gap: 6px; }
+      .g24-card { min-height: 86px; }
+      .g24-expr { min-height: 44px; }
+      .g24-key { min-height: 44px; }
+    }
+
+    /* 2026-11-18 浅色主题：模式条/统计胶囊不再用黑底 */
+    html[data-theme="light"] .g24-modes,
+    html:not([data-theme="dark"]) .g24-modes {
+      background: #ffffff; border-color: #d8dfec;
+      box-shadow: inset 0 1px 0 #fff, 0 1px 2px rgba(16,24,40,.06);
+    }
+    html[data-theme="light"] .g24-mode,
+    html:not([data-theme="dark"]) .g24-mode { color: #6b7280; }
+    html[data-theme="light"] .g24-mode.active,
+    html:not([data-theme="dark"]) .g24-mode.active {
+      color: #0f172a;
+      background: linear-gradient(120deg, #9fe9ff, #d8f6ff);
+      border-color: #7fd8f0;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.8), 0 1px 2px rgba(16,24,40,.10);
+    }
+    html[data-theme="light"] .g24-chip,
+    html:not([data-theme="dark"]) .g24-chip {
+      background: #ffffff; border-color: #d8dfec; color: #6b7280;
+      box-shadow: 0 1px 1px rgba(16,24,40,.05);
+    }
+    /* 2026-11-18 手机端：压缩纵向间距，换一题/提交进首屏 */
+    @media (max-width: 640px) {
+      .g24-wrap { gap: 6px; }
+      .g24-keys { gap: 4px; }
+      .g24-key { min-height: 44px; }
+      .g24-expr { min-height: 44px; }
+      .g24-stage { gap: 8px; }
+    }
+  </style>
+</head>
+<body data-game-id="game24" data-game-title="24点" data-best-mode="max">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">24点</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">24点：四张牌用加减乘除和括号凑出 24，越快越好。 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>目标</h3><p>用给出的 4 个数字各一次，通过加减乘除算出 24</p></li><li><h3>操作</h3><p>点数字牌或直接用屏幕/电脑键盘输入数字、运算符和括号，Backspace 删除，Enter 提交</p></li><li><h3>难度与提示</h3><p>简单/标准/大师按求解器指标分级（是否必须分数中间值、可用解数量），并改变时限与得分倍率；简单给完整解法，标准只给第一步，大师无提示</p></li><li><h3>计分</h3><p>答对得分 = （基础分 + 剩余时间奖励 + 连对加成）× 难度倍率；答错或超时连对清零。每日题首解记录连胜，竞速榜记录各档最快 5 次；对战三局两胜或五局三胜，先答对者得分。</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../minesweeper/">扫雷</a></li><li><a href="../shikaku/">方形分割</a></li><li><a href="../fillomino/">拼图填数</a></li><li><a href="../llk/">图案连线</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">24 Game — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Objective</h3><p>Use each of the 4 given numbers once with + − × ÷ to make 24</p></li><li><h3>Controls</h3><p>Tap cards or type digits, operators and parentheses on screen or keyboard; Backspace deletes, Enter submits</p></li><li><h3>Difficulty &amp; Hints</h3><p>Easy / Standard / Master are graded by solver metrics (fractional intermediates needed, number of solutions) and change the time limit and score multiplier; Easy reveals the full solution, Standard only the first step, Master gives no hints</p></li><li><h3>Scoring</h3><p>Correct score = (base + time bonus + streak bonus) × difficulty multiplier; a wrong answer or timeout resets the streak. The daily puzzle records your first clear and streak; the speed board keeps the fastest 5 per tier; versus is best of 3 or 5, first correct answer takes the round.</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../minesweeper/">扫雷</a></li><li><a href="../shikaku/">方形分割</a></li><li><a href="../fillomino/">拼图填数</a></li><li><a href="../llk/">图案连线</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261221a2"></script>
+  <script src="../../kit/game-storage.js?v=20261221a2"></script>
+  <script src="../../kit/game-input.js?v=20261221a2"></script>
+  <script src="../../kit/game-loop.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261221a2"></script>
+  <script src="game24-i18n.js?v=20261221a2"></script>
+  <script src="../../games.js?v=20261221a2"></script>
+  <script src="../../kit/game-extras.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261221a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261221a2"></script>
+  <script src="../../kit/game-shell.js?v=20261221a2"></script>
+  <script src="game24.js?v=20261221a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261221a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261221a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261221a2"></script>
+  <script src="../../shell/shell.js?v=20261221a2"></script>
+</body>
+</html>

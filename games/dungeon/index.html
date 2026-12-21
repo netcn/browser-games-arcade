@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();(function(){try{if(!("serviceWorker" in navigator))return;var sw=navigator.serviceWorker,c=sw.controller;if(!c)return;var done=false;sw.addEventListener("controllerchange",function(){if(done||sw.controller===c)return;done=true;setTimeout(function(){location.reload()},50)});if(sw.getRegistration)sw.getRegistration().then(function(r){if(r&&r.update){try{var p=r.update();if(p&&p.catch)p.catch(function(){})}catch(e){}}}).catch(function(){})}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">地牢探险 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 地牢探险：roguelike 回合制地牢，带 5 层随机生成地宫探索、拾取装备与最终 Boss 战。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/dungeon/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="地牢探险 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 地牢探险：roguelike 回合制地牢，带 5 层随机生成地宫探索、拾取装备与最终 Boss 战。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/dungeon/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="地牢探险 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 地牢探险：roguelike 回合制地牢，带 5 层随机生成地宫探索、拾取装备与最终 Boss 战。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "地牢探险",
+  "url": "https://game.netcn.org/games/dungeon/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 地牢探险：roguelike 回合制地牢，带 5 层随机生成地宫探索、拾取装备与最终 Boss 战。 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261221a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261221a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261221a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261221a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261221a2">
+  <style>
+    .dg-wrap { padding: 12px 10px 20px; width: min(560px, 100%); text-align: center; }
+    .dg-canvas {
+      width: 100%; height: auto; border-radius: 10px; background: #05050b;
+      box-shadow: var(--ui-shadow); touch-action: none; max-width: 100%; }
+    .dg-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 13px; margin: 8px 2px; color: var(--text-dim); }
+    .dg-top .hp { color: var(--neon-green); font-family: var(--font-pixel); text-shadow: 0 0 6px rgb(var(--nc-green-rgb) / .5); }
+    .dg-top .lv { color: var(--neon-purple); font-family: var(--font-pixel); text-shadow: 0 0 6px rgb(var(--nc-purple-rgb) / .5); }
+    .dg-top .atk { color: var(--neon-yellow); font-family: var(--font-pixel); text-shadow: 0 0 6px rgb(var(--nc-yellow-rgb) / .5); }
+    .dg-msg { min-height: 20px; font-size: 13px; color: var(--neon-pink); margin: 6px 0; line-height: 1.6; }
+    .dg-overlay {
+      position: absolute; inset: 0; z-index: 2; border-radius: 10px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px;
+      background: var(--nc-stage-2); text-align: center; padding: 18px;
+    }
+    .dg-overlay.hidden { display: none; }
+    .dg-stage { position: relative; }
+    .dg-ov-title { font-family: var(--font-pixel); font-size: 18px; color: var(--neon-pink); text-shadow: 0 0 10px rgb(var(--nc-pink-rgb) / .6); }
+    .dg-ov-title.win { color: var(--neon-green); text-shadow: 0 0 10px rgb(var(--nc-green-rgb) / .6); }
+    .dg-ov-sub { font-size: 13px; color: var(--text-dim); line-height: 1.8; }
+    .dg-ov-sub b { color: var(--neon-yellow); font-family: var(--font-pixel); font-size: 12px; }
+    .dg-leg { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; font-size: 11px; color: var(--text-dim); margin-top: 6px; }
+    .dg-leg span { display: inline-flex; align-items: center; gap: 4px; }
+    .dg-dot { display: inline-block; width: 10px; height: 10px; border-radius: 3px; }
+    .dg-top .hp, .dg-top .lv, .dg-top .atk { display: inline-block; }
+    .dg-hpwrap { display: inline-flex; align-items: center; gap: 5px; }
+    .dg-hpbar { display: inline-block; width: 58px; height: 7px; border-radius: 4px; background: rgba(24,32,52,0.08); border: 1px solid rgb(var(--nc-green-rgb) / 0.28); overflow: hidden; }
+    .dg-hpfill { display: block; height: 100%; width: 100%; background: linear-gradient(90deg, #39ff14, #b6ff9c); transition: width .18s ease; }
+    .dg-pausebtn { background: rgba(24,32,52,0.06); border: 1px solid rgb(var(--nc-cyan-rgb) / 0.35); color: var(--neon-cyan); border-radius: 8px; padding: 2px 8px; font-size: 13px; cursor: pointer; }
+    .dg-pause { position: absolute; inset: 0; z-index: 3; border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; background: var(--nc-stage-2); backdrop-filter: blur(2px); }
+    .dg-pause.hidden { display: none; }
+    .dg-pause-t { font-family: var(--font-pixel); font-size: 16px; color: var(--neon-yellow); text-shadow: 0 0 10px rgb(var(--nc-yellow-rgb) / .55); }
+    .dg-pause-d { font-size: 12px; color: var(--text-dim); }
+    .dg-ov-stats { font-size: 12px; color: var(--neon-yellow); min-height: 16px; letter-spacing: .4px; }
+    .dg-overlay .game-controls { flex-wrap: wrap; justify-content: center; }
+    .dg-pop { animation: dgPop .22s ease; }
+    @keyframes dgPop { 0%{transform:scale(1)} 40%{transform:scale(1.3);filter:brightness(1.8)} 100%{transform:scale(1)} }
+    @keyframes dgOvIn { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes dgOvCardIn { from { opacity: 0; transform: translateY(10px) scale(.95); } to { opacity: 1; transform: none; } }
+    .dg-overlay:not(.hidden), .dg-pause:not(.hidden) { animation: dgOvIn .2s ease-out both; }
+    .dg-overlay:not(.hidden) .dg-ov-title, .dg-overlay:not(.hidden) .dg-ov-stats,
+    .dg-pause:not(.hidden) .dg-pause-t, .dg-pause:not(.hidden) .dg-pause-btns {
+      animation: dgOvCardIn .26s cubic-bezier(.2,.9,.3,1.18) both;
+    }
+    .dg-stage.hidden, .dg-menu.hidden, .dg-equip.hidden, .dg-eqp.hidden, .dg-skillbar.hidden { display: none; }
+    .dg-canvas { display: block; margin: 0 auto; }
+    .dg-top .dg-lbl { font-size: 11px; letter-spacing: 1px; color: var(--text-dim); margin-right: 3px; }
+    .dg-top .dg-chip { display: inline-flex; align-items: center; gap: 2px; white-space: nowrap; }
+    .dg-pausebtn { width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: 3px; padding: 0; }
+    .dg-pausebtn i { display: block; width: 3px; height: 13px; background: var(--neon-cyan); box-shadow: var(--ui-shadow); }
+    .dg-menu { margin: 4px 0 10px; padding: 10px; border: 1px solid rgb(var(--nc-cyan-rgb) / .16); border-radius: 12px; background: var(--nc-stage-2); text-align: center; box-shadow: var(--ui-shadow); }
+    .dg-menu .nc-mv { width: min(330px, 100%); margin-bottom: 4px; }
+    .dg-menu-title { font-family: var(--font-pixel); font-size: 13px; color: var(--neon-cyan); text-shadow: 0 0 10px rgb(var(--nc-cyan-rgb) / .5); line-height: 1.7; }
+    .dg-menu-sub { font-size: 11px; color: var(--text-dim); line-height: 1.7; margin: 6px 0 8px; }
+    .dg-classes { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 6px; }
+    .dg-class { min-width: 0; min-height: 58px; padding: 6px 5px; border-radius: 10px; cursor: pointer; text-align: center;
+      background: rgba(24,32,52,.035); border: 1px solid rgba(24,32,52,.14); color: var(--text);
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; transition: .15s ease; }
+    .dg-class:hover, .dg-class:focus-visible { border-color: var(--cls-color); box-shadow: 0 0 12px -2px var(--cls-color); }
+    .dg-class.sel { border-color: var(--cls-color); box-shadow: inset 0 0 0 1px var(--cls-color), 0 0 16px -3px var(--cls-color); background: rgba(24,32,52,.07); }
+    .dg-class .dg-cn { display: block; font-family: var(--font-pixel); font-size: 11px; letter-spacing: .5px; }
+    .dg-class .dg-cs { display: block; font-size: 10px; color: var(--text-dim); line-height: 1.45; word-break: break-word; }
+    .dg-class .dg-cd { display: none; }
+    .dg-class .dg-ck { display: block; font-size: 10px; color: var(--neon-yellow); margin-top: 1px; }
+    .dg-menu-hint { font-size: 11px; color: var(--text-dim); margin: 8px 0 6px; letter-spacing: .5px; }
+    .dg-menu-btns { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+    .dg-menu-btns .btn { flex: 1 1 120px; min-height: 44px; }
+    .dg-equip { margin: 8px 0 4px; }
+    .dg-slots { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 6px; }
+    .dg-slot { min-width: 0; padding: 5px 7px; border-radius: 8px; text-align: left;
+      border: 1px solid rgba(24,32,52,.1); background: rgba(24,32,52,.03); }
+    .dg-slot-l { display: block; font-size: 10px; letter-spacing: 1px; color: var(--text-dim); }
+    .dg-slot-n { display: block; font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 1px; }
+    .dg-eq-sum { margin-top: 5px; font-size: 11px; color: var(--text-dim); line-height: 1.6; word-break: break-word; }
+    .dg-eqp { margin: 6px 0; padding: 8px; border-radius: 10px; border: 1px solid rgb(var(--nc-purple-rgb) / .5); background: rgb(var(--nc-purple-rgb) / .08); text-align: left; }
+    .dg-eqp-t { font-size: 12px; color: var(--neon-yellow); margin-bottom: 5px; font-weight: 700; }
+    .dg-eqp-compare { font-size: 11px; line-height: 1.55; }
+    .dg-eqp-row { display: flex; gap: 6px; align-items: baseline; margin: 2px 0; }
+    .dg-eqp-row > span:last-child { word-break: break-word; }
+    .dg-eqp-row.new > span:last-child { color: var(--neon-green); }
+    .dg-eqp-k { flex: 0 0 34px; color: var(--text-dim); }
+    .dg-eqp-total { margin-top: 4px; font-size: 11px; color: var(--text-dim); line-height: 1.6; }
+    .dg-eq-up { color: var(--neon-green); }
+    .dg-eq-down { color: var(--neon-pink); }
+    .dg-eq-same { color: var(--text-dim); }
+    .dg-eqp-btns { display: flex; gap: 8px; margin-top: 7px; }
+    .dg-eqp-btns .btn { flex: 1; min-height: 44px; }
+    .dg-skillbar { display: flex; gap: 10px; justify-content: center; margin: 8px 0 4px; }
+    .dg-skill { position: relative; min-width: 82px; min-height: 48px; padding: 6px 8px; border-radius: 10px; cursor: pointer;
+      color: var(--neon-cyan); background: rgb(var(--nc-cyan-rgb) / .06); border: 1px solid rgb(var(--nc-cyan-rgb) / .4);
+      font-family: inherit; display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; }
+    .dg-skill:hover:not(:disabled) { box-shadow: 0 0 12px -2px rgb(var(--nc-cyan-rgb) / .6); }
+    .dg-skill:disabled { opacity: .9; cursor: default; }
+    .dg-skill .dg-sk-key { font-family: var(--font-pixel); font-size: 10px; color: var(--neon-yellow); }
+    .dg-skill .dg-sk-name { font-size: 11px; letter-spacing: .5px; }
+    .dg-skill .dg-sk-cd { position: absolute; inset: 0; display: none; align-items: center; justify-content: center;
+      border-radius: 9px; background: var(--nc-stage-2); color: var(--text-main); font-family: var(--font-pixel); font-size: 13px; padding: 3px; text-align: center; }
+    .dg-skill.cooling .dg-sk-cd, .dg-skill.locked .dg-sk-cd { display: flex; }
+    .dg-skill.locked { color: var(--text-dim); border-color: rgba(24,32,52,.2); background: rgba(24,32,52,.03); }
+    .dg-skill.locked .dg-sk-cd { font-size: 9.5px; letter-spacing: 0; color: var(--text-dim); line-height: 1.3; }
+    #dg-dpad { display: flex; justify-content: center; margin: 8px 0 2px; }
+    #dg-dpad .dpad { margin: 0 auto; }
+    .dg-overlay { overflow: auto; }
+    .dg-pause { overflow: auto; }
+    .dg-ov-btns { gap: 8px; }
+    .dg-ov-btns .btn { min-height: 44px; }
+    .dg-newrec { color: var(--neon-green); }
+    @media (min-width: 641px) {
+      .dg-wrap { width: min(720px, 100%); }
+      .dg-menu .nc-mv { width: min(420px, 100%); }
+    }
+    @media (min-width: 1024px) {
+      .dg-wrap { width: min(840px, 100%); }
+      .dg-menu .nc-mv { width: min(480px, 100%); }
+    }
+    @media (max-width: 480px) {
+      .dg-top { font-size: 11px; }
+      .dg-top .dg-lbl { font-size: 10px; }
+      .dg-ov-title { font-size: 14px; }
+      .dg-ov-sub { font-size: 12px; line-height: 1.6; }
+      .dg-overlay { gap: 7px; padding: 9px; }
+      .dg-hpbar { width: 44px; }
+      .dg-menu { padding: 8px; }
+      .dg-menu-title { font-size: 12px; }
+      .dg-class .dg-cn { font-size: 11px; }
+      .dg-class .dg-cs { font-size: 9.5px; }
+      .dg-class .dg-ck { font-size: 9.5px; }
+      .dg-skill { min-width: 74px; min-height: 48px; }
+    }
+    @media (max-width: 340px) {
+      .dg-class .dg-cs { display: none; }
+      .dg-class { min-height: 52px; }
+      .dg-skill { min-width: 68px; }
+      .dg-eq-sum { font-size: 10px; }
+    }
+  </style>
+</head>
+<body data-game-id="dungeon" data-game-title="地牢探险" data-best-mode="max">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">地牢探险</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">地牢探险：roguelike 回合制地牢，带 5 层随机生成地宫探索、拾取装备与最终 Boss 战。 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>目标</h3><p>深入 5 层随机地牢，在第 3 层击败守层者，在第 5 层击败最终 Boss。越深敌人越强，最终 Boss 有两个阶段。</p></li><li><h3>操作</h3><p>方向键 / WASD 移动，撞上敌人即攻击。Q 释放职业技能，E 释放通用技能（第 2 层解锁），P 或 Esc 暂停。触屏可用方向键、滑动或点击格子；技能按钮带冷却遮罩。</p></li><li><h3>探索 · 装备 · 陷阱</h3><p>墙体遮挡视线：只有半径 6 内的区域明亮可见，探索过的区域以暗色记忆显示。拾取武器 / 护甲 / 饰品可对比并替换，装备会改变 ATK / DEF / HP / 技能强度。踩中尖刺、毒雾、传送或箭矢陷阱会受到伤害、中毒或位移。击杀加 10 分（Boss 更高）、金币 +5、每下一层 +25、通关 +100。</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../pixelbird/">像素穿云</a></li><li><a href="../catch/">接物大作战</a></li><li><a href="../bullethell/">弹幕射击</a></li><li><a href="../platformer/">平台跳跃</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">Dungeon Crawl — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Objective</h3><p>Descend 5 randomly generated floors, defeat the Floor Warden on floor 3 and the final Boss on floor 5. Deeper floors are deadlier, and the final Boss has two phases.</p></li><li><h3>Controls</h3><p>Arrow keys / WASD to move; bump into enemies to attack. Q casts your class skill, E casts the universal skill (unlocked on floor 2), P or Esc pauses. On touch use the d-pad, swipe, or tap a cell; skill buttons show cooldown masks.</p></li><li><h3>Explore · Gear · Traps</h3><p>Walls block sight: only tiles within radius 6 are brightly lit, while explored areas are remembered dimly. Pick up weapons, armor and trinkets to compare and replace them; gear changes ATK / DEF / HP / skill power. Spikes, poison mist, teleporters and arrow traps hurt, poison or displace you. Kills +10 (bosses more), coins +5, each floor +25, finishing +100.</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../pixelbird/">像素穿云</a></li><li><a href="../catch/">接物大作战</a></li><li><a href="../bullethell/">弹幕射击</a></li><li><a href="../platformer/">平台跳跃</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261221a2"></script>
+  <script src="../../kit/game-storage.js?v=20261221a2"></script>
+  <script src="../../kit/game-input.js?v=20261221a2"></script>
+  <script src="../../kit/game-loop.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261221a2"></script>
+  <script src="dungeon-i18n.js?v=20261221a2"></script>
+  <script src="../../games.js?v=20261221a2"></script>
+  <script src="../../kit/game-extras.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261221a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261221a2"></script>
+  <script src="../../kit/game-shell.js?v=20261221a2"></script>
+  <script src="dungeon.js?v=20261221a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261221a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261221a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261221a2"></script>
+  <script src="../../shell/shell.js?v=20261221a2"></script>
+</body>
+</html>

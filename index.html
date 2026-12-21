@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();(function(){try{if(!("serviceWorker" in navigator))return;var sw=navigator.serviceWorker,c=sw.controller;if(!c)return;var done=false;sw.addEventListener("controllerchange",function(){if(done||sw.controller===c)return;done=true;setTimeout(function(){location.reload()},50)});if(sw.getRegistration)sw.getRegistration().then(function(r){if(r&&r.update){try{var p=r.update();if(p&&p.catch)p.catch(function(){})}catch(e){}}}).catch(function(){})}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>游戏厅 · 44 款游戏 | netcn.org</title>
+<meta name="description" content="44 款经典小游戏——街机、逻辑、空间、动作、棋类、策略、球类，按分类挑一款，打开即玩，纪录仅存本地。">
+<meta name="theme-color" content="#7c5cff">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="游戏厅">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="游戏厅 · Arcade">
+<meta property="og:title" content="游戏厅 · Arcade">
+<meta property="og:description" content="44 款经典小游戏，按分类挑一款，打开即玩。">
+<meta property="og:url" content="https://game.netcn.org/">
+<meta property="og:image" content="https://game.netcn.org/assets/icons/og-share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="游戏厅 · Arcade">
+<meta name="twitter:description" content="44 款经典小游戏，按分类挑一款，打开即玩。">
+<meta name="twitter:image" content="https://game.netcn.org/assets/icons/og-share.png">
+<link rel="canonical" href="https://game.netcn.org/">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.ico" sizes="16x16 24x24 32x32 48x48">
+<link rel="icon" href="assets/icons/icon-512.png" type="image/png" sizes="512x512">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "游戏厅 · Arcade",
+  "url": "https://game.netcn.org/",
+  "inLanguage": "zh-CN",
+  "description": "44 款经典小游戏——街机、逻辑、空间、动作、棋类、策略、球类，全部打开即玩，纪录仅存本地。"
+}
+</script>
+<link rel="stylesheet" href="assets/css/theme.css?v=20261221a2">
+<link rel="stylesheet" href="shell/netcn-shell.css?v=20261221a2">
+<link rel="stylesheet" href="shell/netcn-ui.css?v=20261221a2">
+<script src="shell/shell.js?v=20261221a2"></script>
+<style>
+  :root{
+    --ui-ac-site:#7c5cff;
+    --g-bg:var(--ui-bg); --g-ac:var(--ui-ac); --g-cyan:var(--ui-ac);
+    --g-ink:var(--ui-ink); --g-dim:var(--ui-ink2); --g-line:var(--ui-line);
+  }
+  html,body{margin:0;min-height:100%;background:var(--g-bg);color:var(--g-ink)}
+  body{
+    font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;
+    background:radial-gradient(1100px 520px at 50% -12%,rgba(124,92,255,.18),transparent 62%),
+               radial-gradient(700px 420px at 100% 30%,rgba(0,240,255,.06),transparent 70%),
+               var(--g-bg);
+    background-attachment:fixed;
+  }
+  /* 顶栏/页脚由 netcn-ui.css 统一为全站纸感，不再在这里叠加深色街机皮肤 */
+  .nc-tools .lang-btn{border-radius:999px;min-width:38px}
+  .wrap{max-width:1120px;margin:0 auto;padding:24px 16px 52px}
+  /* ===== 重点推荐：一张地图图 + 简短介绍 ===== */
+  .featured{position:relative;display:grid;grid-template-columns:132px 1fr;align-items:center;gap:14px;
+    margin:0 0 18px;padding:10px 14px;border-radius:12px;overflow:hidden;text-decoration:none;color:inherit;
+    border:1px solid rgba(201,162,39,.55);
+    background:linear-gradient(135deg,rgba(36,29,22,.96),rgba(20,17,14,.98));
+    transition:transform .18s,border-color .18s,box-shadow .18s}
+  .featured:hover,.featured:focus-visible{transform:translateY(-2px);border-color:var(--gold,#c9a227)}
+  .featured::after{content:'';position:absolute;right:-30px;top:50%;width:460px;height:460px;transform:translateY(-50%);pointer-events:none;z-index:0;
+    background:
+      radial-gradient(circle at 50% 50%,rgba(201,162,39,.20),rgba(201,162,39,.05) 42%,transparent 62%),
+      repeating-radial-gradient(circle at 50% 50%,rgba(201,162,39,.16) 0 1px,transparent 1px 38px);
+    opacity:.8}
+  .featured-thumb{position:relative;z-index:2;display:block;width:132px;height:76px;border-radius:8px;background:#14110f
+    url('assets/covers/lingmai-map.jpg') center/cover no-repeat;border:1px solid rgba(201,162,39,.35)}
+  .featured-copy{position:relative;z-index:2;min-width:0;display:flex;flex-direction:column;gap:4px}
+  .featured-badge{display:inline-flex;align-items:center;align-self:flex-start;padding:2px 8px;border-radius:99px;
+    background:var(--gold,#c9a227);color:#1a150e;font-size:9px;font-weight:800;letter-spacing:.06em}
+  .featured-title{font-family:"Songti SC","SimSun",serif;font-size:20px;line-height:1.2;letter-spacing:.06em;color:#f4e8cc;margin:0}
+  .featured-desc{font-size:11.5px;line-height:1.6;color:#b9ad96;margin:0;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .featured-cta{display:inline-flex;align-items:center;align-self:flex-start;margin-top:2px;
+    padding:5px 12px;border-radius:8px;background:var(--gold,#c9a227);color:#1a150e;font-size:11px;font-weight:800}
+  @media(max-width:760px){
+    .featured{grid-template-columns:96px 1fr;gap:10px;padding:9px 10px;margin-bottom:14px}
+    .featured::after{width:240px;height:240px;right:-90px;opacity:.45}
+    .featured-thumb{width:96px;height:60px}
+    .featured-title{font-size:17px}
+    .featured-desc{font-size:10.5px;-webkit-line-clamp:2}
+    .featured-cta{font-size:10px;padding:4px 10px}
+  }
+  /* 分类筛选改由壳层 .nc-subnav 承担（见 head 内样式 / shell/netcn-shell.css），原 .chips 药丸已移除 */
+  .grp{margin:0 0 30px}
+  .grp h2{display:flex;align-items:center;gap:9px;margin:0 0 12px;
+    font-size:15px;font-weight:700;letter-spacing:.02em;color:var(--g-ink)}
+  .grp h2::before{content:'';width:4px;height:16px;border-radius:3px;
+    background:linear-gradient(180deg,var(--c,var(--g-ac)),var(--g-cyan))}
+  .grp h2 .num{font-size:11px;font-weight:400;color:var(--g-dim)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(212px,1fr));gap:12px}
+  .gc{
+    position:relative;display:flex;flex-direction:column;gap:8px;min-height:138px;padding:14px;
+    border-radius:14px;text-decoration:none;color:inherit;overflow:hidden;
+    background:linear-gradient(155deg,rgba(26,26,50,.88),rgba(11,11,22,.92));
+    border:1px solid var(--g-line);transition:transform .18s,border-color .18s,box-shadow .18s;
+  }
+  .gc::after{content:'';position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(190px 110px at 100% 0,color-mix(in srgb,var(--c,var(--g-ac)) 18%,transparent),transparent)}
+  .gc:hover,.gc:focus-visible{transform:translateY(-3px);border-color:var(--c,var(--g-ac));
+    box-shadow:0 12px 28px rgba(0,0,0,.45),0 0 18px color-mix(in srgb,var(--c,var(--g-ac)) 28%,transparent)}
+  .gc .ico{display:grid;place-items:center;width:38px;height:38px;border-radius:11px;
+    font-size:21px;line-height:1;background:color-mix(in srgb,var(--c,var(--g-ac)) 20%,transparent);
+    border:1px solid color-mix(in srgb,var(--c,var(--g-ac)) 45%,transparent)}
+  .gc .tt{font-size:14px;font-weight:700;letter-spacing:.01em}
+  .gc .ds{flex:1;font-size:11.5px;line-height:1.6;color:var(--g-dim);
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .gc .meta{display:flex;gap:6px;flex-wrap:wrap}
+  .gc .tag{font-size:10px;line-height:1.6;padding:1px 7px;border-radius:99px;
+    border:1px solid color-mix(in srgb,var(--c,var(--g-ac)) 42%,transparent);color:var(--c,var(--g-cyan))}
+  .gc .tag.dim{border-color:rgba(255,255,255,.12);color:var(--g-dim)}
+  .empty{display:none;padding:34px 12px;text-align:center;color:var(--g-dim);font-size:13px}
+  .empty.on{display:block}
+  .nc-foot{color:var(--g-dim)}
+  @media(max-width:640px){
+    .wrap{padding:18px 12px 40px}
+    .grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:9px}
+    .gc{min-height:128px;padding:12px}
+  }
+  @media(prefers-reduced-motion:reduce){.gc{transition:none}}
+</style>
+</head>
+<body data-ui-site="game">
+<a class="nc-skip" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+<nav class="nc-shell" aria-label="netcn 站点导航">
+  <a class="nc-brand" href="/" aria-label="返回首页"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt">游戏厅</span></a>
+  <nav class="nc-sw" aria-label="netcn 站点"><a href="https://netcn.org/" data-nc-to="nav" data-zh="导航" data-en="Nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask" data-zh="科学问答" data-en="Science Q&amp;A">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz" data-zh="头脑体操" data-en="Brain Teasers">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft" data-zh="软件库" data-en="Software">软件库</a><a href="https://tools.netcn.org/" data-nc-to="tools" data-zh="工具箱" data-en="Tools">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res" data-zh="素材库" data-en="Resources">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky" data-zh="火烧云" data-en="Sky Watch">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game" aria-current="page" data-zh="玩游戏" data-en="Games">玩游戏</a></nav>
+  <div class="nc-search has-icon">
+    <span class="search-icon" aria-hidden="true">⌕</span>
+    <input id="q" type="search" autocomplete="off" placeholder="搜索游戏…（按 / 聚焦）" aria-label="搜索游戏">
+  </div>
+  <div class="nc-tools">
+    <button class="nc-tool" id="ncTheme" type="button" aria-label="切换明暗">☾</button>
+    <button class="nc-tool" id="ncLang" type="button" aria-label="切换语言">EN</button>
+  </div>
+</nav>
+
+<nav class="nc-subnav" aria-label="游戏分类"><div class="nc-subnav-inner" id="subnavInner"></div></nav>
+
+<main id="main" class="wrap">
+  <h1 style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">游戏厅 - 44 款中文网页小游戏</h1>
+  <a class="featured" id="featured" href="games/sectorsiege/index.html" aria-label="灵脉争锋 · 重点推荐">
+    <span class="featured-thumb" role="img" aria-label="灵脉争锋自然地形地图"></span>
+    <span class="featured-copy">
+      <span class="featured-badge" data-i18n="feat.badge">重点推荐</span>
+      <span class="featured-title" data-i18n="feat.title">灵脉争锋</span>
+      <span class="featured-desc" data-i18n="feat.desc">山河地形占领策略：仙子/修士任选，九区闯关到 144 据点全域会战。</span>
+      <span class="featured-cta" data-i18n="feat.cta">开始游戏 →</span>
+    </span>
+  </a>
+  <div id="groups"></div>
+  <p class="empty" id="empty"></p>
+</main>
+
+<footer class="nc-foot"><nav class="nc-foot-nav" aria-label="netcn 站点"><a href="https://netcn.org/" data-nc-to="nav" data-zh="导航" data-en="Nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask" data-zh="科学问答" data-en="Science Q&amp;A">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz" data-zh="头脑体操" data-en="Brain Teasers">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft" data-zh="软件库" data-en="Software">软件库</a><a href="https://tools.netcn.org/" data-nc-to="tools" data-zh="工具箱" data-en="Tools">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res" data-zh="素材库" data-en="Resources">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky" data-zh="火烧云" data-en="Sky Watch">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game" aria-current="page" data-zh="玩游戏" data-en="Games">玩游戏</a></nav><span class="nc-foot-note" data-zh="内容 CC BY 4.0 · 代码 MIT · netcn.org" data-en="Content CC BY 4.0 · Code MIT · netcn.org">内容 CC BY 4.0 · 代码 MIT · netcn.org</span><a class="nc-foot-legal" href="https://netcn.org/disclaimer/" data-zh="免责声明" data-en="Disclaimer">免责声明</a><span class="nc-foot-site">44 款游戏</span></footer>
+
+<script src="assets/js/core/storage.js?v=20261221a2"></script>
+<script src="assets/js/core/i18n.js?v=20261221a2"></script>
+<script src="assets/js/core/i18n-dict.js?v=20261221a2"></script>
+<script src="games.js?v=20261221a2"></script>
+<script src="assets/js/pwa.js?v=20261221a2"></script>
+<script>
+(function () {
+  'use strict';
+  var GAMES = window.GAMES || [];
+  var CATS = window.GAME_CATEGORIES || [];
+  var COLORS = ['#00f0ff', '#b967ff', '#39ff14', '#ff9f1c', '#ff2d95', '#ffe600', '#7c5cff'];
+  var en = localStorage.getItem('arcade_lang') === 'en';
+  var L = en
+    ? { all: 'All', search: 'Search games...', none: 'No games matched. Try another word.',
+        searchAria: 'Search games', lang: '中' }
+    : { all: '全部', search: '搜索游戏…（按 / 聚焦）', none: '没有匹配的游戏，换个词试试。',
+        searchAria: '搜索游戏', lang: 'EN' };
+
+  function T(key, fallback) {
+    if (!window.Arcade || !Arcade.i18n) return fallback;
+    var v = Arcade.i18n.t(key);
+    return (v && v !== key) ? v : fallback;
+  }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function catName(zh, i) { return T('cat.' + zh, zh); }
+  function gameTitle(g) { return T('g.' + g.id + '.t', g.title); }
+  function gameDesc(g) { return T('g.' + g.id + '.d', g.desc); }
+
+  var groupsEl = document.getElementById('groups');
+  var subnavEl = document.getElementById('subnavInner');
+  var featuredEl = document.getElementById('featured');
+  var emptyEl = document.getElementById('empty');
+  var qEl = document.getElementById('q');
+  var activeCat = '';
+
+  /* 搜索索引同时收录中英游戏名与描述：EN 界面下用英文关键词也能搜到游戏 */
+  function haystack(g) {
+    var dd = (window.Arcade && Arcade.i18n && Arcade.i18n.dicts) || {};
+    var zh = dd.zh || {}, en = dd.en || {};
+    return [g.title, g.desc, g.id, g.category,
+      zh['g.' + g.id + '.t'] || '', zh['g.' + g.id + '.d'] || '',
+      en['g.' + g.id + '.t'] || '', en['g.' + g.id + '.d'] || '',
+      zh['cat.' + g.category] || '', en['cat.' + g.category] || ''
+    ].join(' ').toLowerCase();
+  }
+  function card(g, color) {
+    var meta = '<span class="tag">' + esc(T('cat.' + g.category, g.category)) + '</span>';
+    if (g.lvl) meta += '<span class="tag dim">' + esc(g.lvl) + '</span>';
+    if (g.time) meta += '<span class="tag dim">' + esc(g.time) + '</span>';
+    return '<a class="gc" href="' + esc(g.path) + '" data-id="' + esc(g.id) + '" ' +
+      'data-text="' + esc(haystack(g)) + '" ' +
+      'style="--c:' + esc(color) + '">' +
+      '<span class="ico" aria-hidden="true">' + esc(g.icon) + '</span>' +
+      '<span class="tt">' + esc(gameTitle(g)) + '</span>' +
+      '<span class="ds">' + esc(gameDesc(g)) + '</span>' +
+      '<span class="meta">' + meta + '</span></a>';
+  }
+
+  function render() {
+    var html = '';
+    CATS.forEach(function (zh, i) {
+      var list = GAMES.filter(function (g) { return g.category === zh; });
+      if (!list.length) return;
+      html += '<section class="grp" data-cat="' + esc(zh) + '" style="--c:' + COLORS[i % COLORS.length] + '">' +
+        '<h2>' + esc(catName(zh, i)) + '<span class="num">' + list.length + '</span></h2>' +
+        '<div class="grid">' + list.map(function (g) { return card(g, COLORS[i % COLORS.length]); }).join('') +
+        '</div></section>';
+    });
+    groupsEl.innerHTML = html;
+    /* 二级分类条（壳层 .nc-subnav）：全部 + 7 类；点哪个分类，页面就只显示哪一块游戏。
+       href 带 ?cat= 便于新标签打开 / 分享；无 JS 时退化为普通链接。 */
+    subnavEl.innerHTML = '<a href="./" data-cat=""' + (activeCat ? '' : ' aria-current="page"') + '>' + esc(L.all) + '</a>' +
+      CATS.map(function (zh, i) {
+        var on = activeCat === zh;
+        return '<a href="?cat=' + encodeURIComponent(zh) + '" data-cat="' + esc(zh) + '"' +
+          (on ? ' aria-current="page"' : '') + '>' + esc(catName(zh, i)) + '</a>';
+      }).join('');
+    filter();
+  }
+
+  /* 游戏内页顶栏搜索回车会带 ?q= 回大厅，这里接住关键词 */
+  (function fromQuery() {
+    try {
+      var m = new URLSearchParams(location.search).get('q');
+      if (m) qEl.value = m.slice(0, 80);
+    } catch (e) {}
+  })();
+  /* 分类条深链：?cat=<分类>（游戏内页 / 分享链接）→ 首屏直接只显示该分类块 */
+  (function fromCatParam() {
+    try {
+      var c = new URLSearchParams(location.search).get('cat');
+      if (c && CATS.indexOf(c) >= 0) activeCat = c;
+    } catch (e) {}
+  })();
+
+  function filter() {
+    var q = (qEl.value || '').trim().toLowerCase();
+    var shown = 0;
+    [].slice.call(groupsEl.querySelectorAll('.grp')).forEach(function (sec) {
+      var catOk = !activeCat || sec.getAttribute('data-cat') === activeCat;
+      var n = 0;
+      [].slice.call(sec.querySelectorAll('.gc')).forEach(function (a) {
+        var ok = catOk && (!q || a.getAttribute('data-text').indexOf(q) >= 0);
+        a.style.display = ok ? '' : 'none';
+        if (ok) n++;
+      });
+      sec.style.display = n ? '' : 'none';
+      shown += n;
+    });
+    if (featuredEl) featuredEl.style.display = activeCat ? 'none' : '';
+    emptyEl.textContent = L.none;
+    emptyEl.classList.toggle('on', shown === 0);
+  }
+
+  /* 点分类：只显示该分类块 + 更新药丸激活态 + 地址栏同步 ?cat=（可分享/可后退） */
+  function setActiveCat(cat) {
+    activeCat = CATS.indexOf(cat) >= 0 ? cat : '';
+    [].slice.call(subnavEl.querySelectorAll('a')).forEach(function (a) {
+      if ((a.getAttribute('data-cat') || '') === activeCat) a.setAttribute('aria-current', 'page');
+      else a.removeAttribute('aria-current');
+    });
+    try {
+      var u = new URL(location.href);
+      if (activeCat) u.searchParams.set('cat', activeCat); else u.searchParams.delete('cat');
+      history.replaceState(null, '', u.pathname + u.search + u.hash);
+    } catch (e) {}
+    filter();
+    var cur = subnavEl.querySelector('a[aria-current="page"]') || subnavEl.querySelector('a');
+    if (cur && subnavEl.scrollWidth > subnavEl.clientWidth + 2) {
+      var er = subnavEl.getBoundingClientRect(), ar = cur.getBoundingClientRect();
+      var target = ar.left - er.left + subnavEl.scrollLeft - (subnavEl.clientWidth - ar.width) / 2;
+      try {
+        subnavEl.scrollTo({ left: Math.max(0, Math.min(subnavEl.scrollWidth - subnavEl.clientWidth, target)), behavior: 'smooth' });
+      } catch (e) { subnavEl.scrollLeft = Math.max(0, target); }
+    }
+  }
+  subnavEl.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a') : null;
+    if (!a) return;
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+    e.preventDefault();
+    setActiveCat(a.getAttribute('data-cat') || '');
+  });
+  qEl.addEventListener('input', filter);
+  qEl.placeholder = L.search;
+  qEl.setAttribute('aria-label', L.searchAria);
+  document.addEventListener('keydown', function (e) {
+    if (e.key === '/' && document.activeElement !== qEl) { e.preventDefault(); qEl.focus(); }
+    if (e.key === 'Escape' && document.activeElement === qEl) { qEl.value = ''; filter(); qEl.blur(); }
+  });
+  /* 中英切换由 shell/shell.js 统一驱动：即时重算文案并重渲染，不整页刷新 */
+  function refreshLabels() {
+    en = localStorage.getItem('arcade_lang') === 'en';
+    L = en
+      ? { all: 'All', search: 'Search games...', none: 'No games matched. Try another word.',
+          searchAria: 'Search games', lang: '中' }
+      : { all: '全部', search: '搜索游戏…（按 / 聚焦）', none: '没有匹配的游戏，换个词试试。',
+          searchAria: '搜索游戏', lang: 'EN' };
+    qEl.placeholder = L.search;
+    qEl.setAttribute('aria-label', L.searchAria);
+    emptyEl.textContent = L.none;
+    render();
+  }
+  document.addEventListener('ncn:lang', function (e) {
+    if (window.Arcade && Arcade.i18n && Arcade.i18n.setLangLive) Arcade.i18n.setLangLive(e.detail.lang);
+    refreshLabels();
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();(function(){try{if(!("serviceWorker" in navigator))return;var sw=navigator.serviceWorker,c=sw.controller;if(!c)return;var done=false;sw.addEventListener("controllerchange",function(){if(done||sw.controller===c)return;done=true;setTimeout(function(){location.reload()},50)});if(sw.getRegistration)sw.getRegistration().then(function(r){if(r&&r.update){try{var p=r.update();if(p&&p.catch)p.catch(function(){})}catch(e){}}}).catch(function(){})}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">塔防 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 塔防：沿路造电塔与冰塔，升级火力守住 20 波进攻。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/towerdefense/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="塔防 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 塔防：沿路造电塔与冰塔，升级火力守住 20 波进攻。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/towerdefense/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="塔防 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 塔防：沿路造电塔与冰塔，升级火力守住 20 波进攻。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "塔防",
+  "url": "https://game.netcn.org/games/towerdefense/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 塔防：沿路造电塔与冰塔，升级火力守住 20 波进攻。 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261221a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261221a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261221a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261221a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261221a2">
+  <style>
+    .td-wrap { padding: 12px 10px 24px; width: min(720px, 100%); margin: 0 auto; text-align: center; }
+    .td-wrap .game-controls.is-hidden { display: none; }
+    .td-canvas { display: block; width: 100%; height: auto; border-radius: 10px; background: #0a120a;
+      border: 1px solid rgb(var(--nc-green-rgb) / 0.3); box-shadow: 0 0 18px rgb(var(--nc-green-rgb) / 0.15);
+      touch-action: none; max-width: 100%; }
+    .td-top { display: flex; justify-content: center; flex-wrap: wrap; gap: 5px 6px; font-size: 11px;
+      color: rgba(220,242,235,0.76); margin: 8px 2px; padding: 8px; border-radius: 12px;
+      background: linear-gradient(180deg, rgba(18,26,36,0.90), rgba(10,16,24,0.82));
+      border: 1px solid rgba(120,220,190,0.22);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.05), 0 6px 18px rgba(0,0,0,0.10); }
+    .td-top span { display: inline-flex; align-items: center; gap: 4px; min-height: 26px; padding: 3px 8px;
+      border-radius: 999px; background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(140,220,200,0.14); white-space: nowrap; }
+    .td-top b { color: var(--neon-yellow); font-family: var(--font-mono); font-size: 12px;
+      text-shadow: 0 0 7px rgba(255,230,0,0.35); }
+    .td-tray { display: flex; gap: 7px; justify-content: center; flex-wrap: wrap; margin: 9px 0; }
+    .td-tower { display: inline-flex; align-items: center; gap: 6px; border: 1px solid rgba(140,220,200,0.22);
+      border-radius: 11px; padding: 6px 10px 6px 7px; cursor: pointer;
+      background: linear-gradient(160deg, rgba(25,40,42,0.92), rgba(12,20,26,0.88));
+      font-size: 12px; color: #dcf7ee !important; -webkit-text-fill-color: #dcf7ee !important; transition: all 0.15s;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.05); }
+    .td-tower:hover { border-color: rgba(150,255,215,0.55); transform: translateY(-1px); }
+    .td-tower.sel { border-color: var(--neon-yellow); color: #fff6d8 !important; -webkit-text-fill-color: #fff6d8 !important;
+      background: linear-gradient(160deg, rgba(90,74,22,0.72), rgba(26,24,16,0.78));
+      box-shadow: 0 0 14px rgba(255,230,0,0.28), inset 0 1px 0 rgba(255,255,255,0.08); }
+    .td-tower b { color: var(--neon-green); font-family: var(--font-mono); text-shadow: 0 0 7px rgba(57,255,20,0.35); }
+    .td-ico { display: inline-grid; place-items: center; width: 22px; height: 22px; flex: none;
+      border-radius: 7px; font-size: 13px; line-height: 1; color: var(--tc, #00f0ff);
+      background: radial-gradient(circle at 35% 28%, rgba(255,255,255,0.16), rgba(0,0,0,0.28));
+      border: 1px solid var(--tc, #00f0ff);
+      box-shadow: 0 0 8px color-mix(in srgb, var(--tc, #00f0ff) 35%, transparent),
+        inset 0 0 6px rgba(0,0,0,0.35);
+      text-shadow: 0 0 8px var(--tc, #00f0ff); }
+    .td-stage { position: relative; width: 100%; max-width: 720px; margin: 8px auto; }
+    .td-wave-banner {
+      position: absolute; left: 50%; top: 16%; transform: translate(-50%, 10px) scale(.86);
+      z-index: 5; pointer-events: none; opacity: 0; white-space: nowrap;
+      font-family: var(--font-pixel); font-size: 14px; color: var(--neon-yellow);
+      text-shadow: none;
+      padding: 9px 16px; border-radius: 12px; text-align: center;
+      background: var(--nc-stage-2); border: 1px solid currentColor;
+      box-shadow: 0 0 24px currentColor;
+      transition: opacity .3s ease, transform .3s cubic-bezier(.2,1.5,.4,1);
+    }
+    .td-wave-banner.show { opacity: 1; transform: translate(-50%, 0) scale(1); }
+    .td-wave-banner small { display: block; font-family: var(--font-mono); font-size: 10px; color: var(--neon-cyan); margin-top: 4px; letter-spacing: .1em; }
+    .td-over { position: absolute; inset: 0; z-index: 6; display: flex; align-items: center; justify-content: center;
+      background: var(--nc-stage-2); border-radius: 10px;
+      -webkit-backdrop-filter: blur(5px); backdrop-filter: blur(5px); }
+    .td-card { width: min(360px, 92%); padding: 16px 14px; border-radius: 14px; text-align: center;
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      border: 1px solid rgb(var(--nc-green-rgb) / 0.32);
+      box-shadow: var(--ui-shadow); }
+    .td-title { font-family: var(--font-pixel); font-size: 15px; color: var(--neon-green);
+      text-shadow: 0 0 12px rgb(var(--nc-green-rgb) / 0.55); margin-bottom: 8px; }
+    .td-title.win { color: var(--neon-yellow); text-shadow: 0 0 12px rgb(var(--nc-yellow-rgb) / 0.6); }
+    .td-title.lose { color: var(--neon-pink); text-shadow: 0 0 12px rgb(var(--nc-pink-rgb) / 0.6); }
+    .td-hint { font-size: 12px; color: var(--text-dim); line-height: 1.7; margin-bottom: 8px; }
+    .td-res-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 12px;
+      color: var(--text-dim); margin: 6px 0 8px; }
+    .td-res-stats b { color: var(--neon-yellow); font-family: var(--font-mono); }
+    .td-card .btn { display: block; width: 100%; margin-top: 8px; }
+    .td-msg { min-height: 18px; font-size: 12px; color: var(--neon-green); margin: 8px 0; line-height: 1.6; }
+    .td-sel { display: flex; gap: 8px; justify-content: center; align-items: center; flex-wrap: wrap;
+      margin: 8px 0; padding: 8px; border-radius: 8px; background: rgba(24,32,52,0.04);
+      border: 1px solid rgba(24,32,52,0.12); }
+    .td-sel span { font-size: 12px; color: var(--neon-yellow); }
+    .td-sel .btn { padding: 7px 10px; font-size: 12px; }
+    #td-speed { min-width: 44px; }
+    #td-speed.on { border-color: var(--neon-yellow); color: var(--neon-yellow);
+      box-shadow: 0 0 10px rgb(var(--nc-yellow-rgb) / 0.3); }
+    @media (max-width: 480px) {
+      .td-wrap { padding: 10px 6px 20px; }
+      .td-top { font-size: 11px; gap: 4px 8px; padding: 7px 8px; }
+      .td-tower { font-size: 11px; padding: 5px 8px 5px 6px; gap: 5px; }
+      .td-ico { width: 19px; height: 19px; border-radius: 6px; font-size: 11px; }
+      .td-top span { min-height: 24px; padding: 3px 7px; }
+      .td-card { padding: 14px 10px; }
+      .td-sel .btn { font-size: 11px; padding: 6px 8px; }
+      .td-meta { padding: 6px 8px !important; margin: 4px 0 !important; }
+      .td-meta-head { margin-bottom: 4px !important; font-size: 10px !important; }
+      .td-meta-btn { min-height: 44px !important; padding: 3px 6px !important; }
+      .td-meta-btn small { display: none !important; }
+    }
+  </style>
+</head>
+<body data-game-id="towerdefense" data-game-title="塔防" data-best-mode="max">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">塔防</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">塔防：沿路造电塔与冰塔，升级火力守住 20 波进攻。 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>目标</h3><p>敌人沿着路径从起点走向基地，建造防御塔消灭它们，守住 30 波；第 10/20/30 波是 Boss 波。</p></li><li><h3>操作</h3><p>点下方塔类型选中，再点路径旁空格建塔；点已有塔可升级/选择分支/出售。键盘 1-6 选塔、方向键移动光标、Enter 放置、U 升级、S 出售、空格开始/暂停。</p></li><li><h3>塔种</h3><p>电塔近距高频 · 狙击塔远射重击 · 冰塔减速 40% · 毒塔叠层持续伤害 · 炮塔范围溅射 · 聚能塔慢速重炮。每种塔 3 级，2 级后可选择两条分支。</p></li><li><h3>敌人</h3><p>新增疾行者、重甲车、护盾兵、治疗者、分裂体与精英卫士；Boss 拥有护甲、护盾、召唤或减速免疫等机制。</p></li><li><h3>计分</h3><p>击杀 +10 分（Boss +150），每守住一波 +100 分，通关额外 +500；最高分与最高波次会存档。</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../sectorsiege/">灵脉争锋</a></li><li><a href="../tactics/">战棋对决</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">Tower Defense — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Objective</h3><p>Enemies march from the path start toward your base. Build towers to stop them and survive 30 waves; waves 10/20/30 are boss waves.</p></li><li><h3>Controls</h3><p>Pick a tower type, then tap an empty cell to build; tap a tower to upgrade/choose a branch/sell. Keys 1-6 select, arrows move the cursor, Enter places, U upgrades, S sells, Space starts/pauses.</p></li><li><h3>Towers</h3><p>Tesla: fast close-range · Sniper: long-range heavy · Ice: 40% slow · Poison: stacking damage over time · Cannon: splash · Battery: slow heavy cannon. Each tower has 3 levels; at level 2 choose one of two branches.</p></li><li><h3>Enemies</h3><p>New runners, juggernauts, shield troopers, medics, splitters and elite guards; bosses bring armor, shields, summons or slow immunity.</p></li><li><h3>Scoring</h3><p>Kills +10 (boss +150), each wave cleared +100, victory bonus +500; best score and best wave are saved.</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../sectorsiege/">灵脉争锋</a></li><li><a href="../tactics/">战棋对决</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261221a2"></script>
+  <script src="../../kit/game-storage.js?v=20261221a2"></script>
+  <script src="../../kit/game-input.js?v=20261221a2"></script>
+  <script src="../../kit/game-loop.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261221a2"></script>
+  <script src="towerdefense-i18n.js?v=20261221a2"></script>
+  <script src="../../games.js?v=20261221a2"></script>
+  <script src="../../kit/game-extras.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261221a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261221a2"></script>
+  <script src="../../kit/game-shell.js?v=20261221a2"></script>
+  <script src="towerdefense.js?v=20261221a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261221a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261221a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261221a2"></script>
+  <script src="../../shell/shell.js?v=20261221a2"></script>
+</body>
+</html>

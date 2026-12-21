@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();(function(){try{if(!("serviceWorker" in navigator))return;var sw=navigator.serviceWorker,c=sw.controller;if(!c)return;var done=false;sw.addEventListener("controllerchange",function(){if(done||sw.controller===c)return;done=true;setTimeout(function(){location.reload()},50)});if(sw.getRegistration)sw.getRegistration().then(function(r){if(r&&r.update){try{var p=r.update();if(p&&p.catch)p.catch(function(){})}catch(e){}}}).catch(function(){})}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">荒原奔跑 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 荒原奔跑：一键跳跃躲开仙人掌和飞鸟，跑得越远分数越高。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/pixeldino/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="荒原奔跑 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 荒原奔跑：一键跳跃躲开仙人掌和飞鸟，跑得越远分数越高。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/pixeldino/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="荒原奔跑 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 荒原奔跑：一键跳跃躲开仙人掌和飞鸟，跑得越远分数越高。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "荒原奔跑",
+  "url": "https://game.netcn.org/games/pixeldino/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 荒原奔跑：一键跳跃躲开仙人掌和飞鸟，跑得越远分数越高。 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261221a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261221a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261221a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261221a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261221a2">
+  <style>
+    .dn-wrap { position: relative; padding: 14px; width: min(640px, 100%); margin: 0 auto; text-align: center; box-sizing: border-box; }
+    .dn-stage { position: relative; width: 100%; max-width: 640px; margin: 0 auto; box-sizing: border-box;
+      filter: drop-shadow(0 0 16px rgb(var(--nc-green-rgb) / 0.14)); }
+    .dn-canvas { display: block; width: 100%; height: auto; border-radius: 12px; background: var(--nc-stage-2);
+      border: 1px solid rgb(var(--nc-green-rgb) / 0.28); touch-action: none; }
+    .dn-top { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 3px 10px;
+      font-size: 12px; color: var(--text-dim); margin: 0 0 8px; padding: 7px 10px; border-radius: 8px;
+      background: linear-gradient(90deg, rgb(var(--nc-green-rgb) / 0.08), rgb(var(--nc-cyan-rgb) / 0.05));
+      border: 1px solid rgb(var(--nc-green-rgb) / 0.22); }
+    .dn-top span { white-space: nowrap; }
+    .dn-top b { color: var(--neon-yellow); font-family: 'Consolas', 'Courier New', monospace; }
+    .dn-weather { color: var(--neon-cyan); }
+    .dn-weather b { color: var(--neon-cyan); }
+
+    /* 自绘图标（纯 CSS，不用 emoji 当美术） */
+    .dn-ico { display: inline-block; position: relative; width: 14px; height: 14px; flex: none; vertical-align: -2px; }
+    .dn-ico-coin { border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff9c4, #ffe600 48%, #c58f00 100%);
+      box-shadow: 0 0 6px rgb(var(--nc-yellow-rgb) / 0.65), inset 0 0 0 1px rgba(110,74,0,0.55); }
+    .dn-ico-coin::after { content: ''; position: absolute; left: 6px; top: 3px; width: 2px; height: 5px;
+      background: var(--nc-stage-2); border-radius: 1px; }
+    .dn-ico-magnet::before { content: ''; position: absolute; inset: 1px 1px 2px; border: 3px solid #ff2d95;
+      border-top: 0; border-radius: 0 0 7px 7px; box-shadow: 0 0 6px rgb(var(--nc-pink-rgb) / 0.55); }
+    .dn-ico-magnet::after { content: ''; position: absolute; left: 0; right: 0; top: 1px; height: 4px;
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2)); border-radius: 2px; }
+    .dn-ico-shield::before { content: ''; position: absolute; inset: 0;
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      clip-path: polygon(50% 0, 96% 20%, 96% 56%, 50% 100%, 4% 56%, 4% 20%);
+      box-shadow: var(--ui-shadow); }
+    .dn-ico-shield::after { content: ''; position: absolute; left: 6px; top: 4px; width: 2px; height: 6px;
+      background: var(--nc-stage-2); border-radius: 1px; }
+    .dn-ico-slow::before { content: ''; position: absolute; inset: 0; border-radius: 50%;
+      border: 2px solid #b967ff; background: rgb(var(--nc-purple-rgb) / 0.16); box-shadow: 0 0 6px rgb(var(--nc-purple-rgb) / 0.7); }
+    .dn-ico-slow::after { content: ''; position: absolute; left: 6px; top: 3px; width: 2px; height: 5px;
+      background: #ddc0ff; transform-origin: 50% 100%; transform: rotate(28deg);
+      box-shadow: 2px 4px 0 -1px #ddc0ff; }
+    .dn-ico-w-sunny { border-radius: 50%; background: radial-gradient(circle, #fff8c0, #ffd400 72%);
+      box-shadow: 0 0 6px rgba(255,212,0,0.7), 0 -5px 0 -3px #ffd400, 0 5px 0 -3px #ffd400, -5px 0 0 -3px #ffd400, 5px 0 0 -3px #ffd400; }
+    .dn-ico-w-rain { background: repeating-linear-gradient(90deg, #6fd0ff 0 2px, transparent 2px 5px);
+      background-size: 5px 14px; border-radius: 2px; box-shadow: 0 0 5px rgba(111,208,255,0.5); }
+    .dn-ico-w-sand { background: repeating-linear-gradient(160deg, #e0a75c 0 2px, transparent 2px 5px);
+      border-radius: 3px; box-shadow: 0 0 5px rgba(224,167,92,0.5); }
+    .dn-ico-w-night { border-radius: 50%; background: #dce8ff;
+      box-shadow: inset 5px -2px 0 0 #0a0a12, 0 0 6px rgba(200,225,255,0.6); }
+
+    .dn-msg { min-height: 18px; font-size: 12px; color: var(--neon-green); margin: 8px 0; line-height: 1.6; }
+
+    /* 道具 HUD */
+    .dn-power { display: flex; justify-content: center; align-items: center; gap: 8px; margin: 8px 2px 0; flex-wrap: wrap; }
+    .dn-pw { display: inline-flex; align-items: center; gap: 5px; padding: 3px 7px; border-radius: 8px;
+      border: 1px solid rgba(24,32,52,0.12); background: rgba(24,32,52,0.03);
+      opacity: 0.32; transition: opacity 0.2s, border-color 0.2s, box-shadow 0.2s; }
+    .dn-pw.on { opacity: 1; }
+    .dn-pw[data-pw="magnet"].on { border-color: #ff2d95; box-shadow: 0 0 8px rgb(var(--nc-pink-rgb) / 0.3) inset; }
+    .dn-pw[data-pw="shield"].on { border-color: #00f0ff; box-shadow: var(--ui-shadow); }
+    .dn-pw[data-pw="slow"].on { border-color: #b967ff; box-shadow: 0 0 8px rgb(var(--nc-purple-rgb) / 0.3) inset; }
+    .dn-pw i { display: block; width: 24px; height: 3px; border-radius: 2px; background: rgba(24,32,52,0.16); overflow: hidden; }
+    .dn-pw i em { display: block; height: 100%; width: 0; background: currentColor; }
+    .dn-pw[data-pw="magnet"] { color: #ff2d95; }
+    .dn-pw[data-pw="shield"] { color: #00f0ff; }
+    .dn-pw[data-pw="slow"] { color: #b967ff; }
+
+    /* Boss 血条 / 追逐进度 */
+    .dn-boss { margin: 8px 2px 0; padding: 6px 8px; border-radius: 8px; text-align: left;
+      background: var(--nc-stage-2); border: 1px solid rgb(var(--nc-pink-rgb) / 0.45);
+      box-shadow: 0 0 14px rgb(var(--nc-pink-rgb) / 0.18) inset; }
+    .dn-boss-top { display: flex; justify-content: space-between; align-items: center; font-size: 11px;
+      letter-spacing: 1px; color: var(--neon-pink); margin-bottom: 4px; }
+    .dn-boss-top b { color: var(--neon-yellow); font-family: 'Consolas', 'Courier New', monospace; }
+    .dn-boss-bar { height: 6px; border-radius: 999px; background: rgba(24,32,52,0.1); overflow: hidden; }
+    .dn-boss-bar + .dn-boss-bar { margin-top: 3px; height: 3px; }
+    .dn-boss-bar i { display: block; height: 100%; width: 100%; }
+    .dn-boss-hp i { background: linear-gradient(90deg, #ff2d95, #ff9f1c); transition: width 0.16s ease-out; }
+    .dn-boss-chase i { background: linear-gradient(90deg, rgb(var(--nc-yellow-rgb) / 0.55), #ffe600); transition: width 0.12s linear; }
+
+    /* 任务面板 */
+    .dn-tasks { display: flex; flex-direction: column; gap: 4px; margin: 8px 2px 0; text-align: left; }
+    .dn-tasks.idle { display: none; }
+    .dn-task { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 1px 8px;
+      padding: 4px 7px; border-radius: 6px; font-size: 11px; color: var(--text-dim);
+      background: rgba(24,32,52,0.03); border: 1px solid rgb(var(--nc-cyan-rgb) / 0.12); }
+    .dn-task-nm { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .dn-task-val { color: var(--neon-cyan); font-family: 'Consolas', 'Courier New', monospace; }
+    .dn-task-bar { grid-column: 1 / -1; height: 4px; border-radius: 999px; background: rgba(24,32,52,0.1); overflow: hidden; }
+    .dn-task-bar i { display: block; height: 100%; width: 0; border-radius: 999px;
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2)); transition: width 0.18s ease-out; }
+    .dn-task.done { border-color: rgb(var(--nc-green-rgb) / 0.5); color: var(--neon-green); }
+    .dn-task.done .dn-task-val { color: var(--neon-green); }
+    .dn-task.done .dn-task-bar i { background: var(--neon-green); }
+
+    .dn-over { position: absolute; inset: 0; z-index: 6; display: flex; align-items: flex-start; justify-content: center;
+      padding: 10px; overflow-y: auto; overscroll-behavior: contain;
+      background: color-mix(in srgb, var(--nc-stage) 38%, transparent); border-radius: 12px;
+      -webkit-backdrop-filter: blur(2px) saturate(1.08); backdrop-filter: blur(2px) saturate(1.08); }
+    .dn-card { margin: auto; width: min(360px, 92%); padding: 16px 14px; border-radius: 14px; text-align: center;
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      border: 1px solid rgb(var(--nc-green-rgb) / 0.32);
+      box-shadow: var(--ui-shadow); }
+    .dn-title { font-family: var(--font-pixel); font-size: 15px; color: var(--neon-green);
+      text-shadow: 0 0 12px rgb(var(--nc-green-rgb) / 0.55); margin-bottom: 8px; }
+    .dn-hint { font-size: 12px; color: var(--text-dim); line-height: 1.7; margin-bottom: 8px; }
+    .dn-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 8px; font-size: 12px;
+      color: var(--text-dim); margin: 4px 0; }
+    .dn-stats span { display: flex; align-items: center; justify-content: center; gap: 4px; }
+    .dn-stats b { color: var(--neon-yellow); font-family: 'Consolas', 'Courier New', monospace; }
+    .dn-ov-tasks { margin: 6px 0 2px; }
+    .dn-ov-lbl { font-size: 11px; letter-spacing: 1px; color: var(--text-dim); text-align: left; margin: 6px 2px 4px; }
+    .dn-diff { display: flex; gap: 6px; justify-content: center; flex-wrap: wrap; align-items: center; margin: 10px 0; }
+    .dn-diff-lbl { font-size: 11px; color: var(--text-dim); width: 100%; }
+    .dn-diff .mode-btn { padding: 8px 12px; font-size: 11px; min-height: 44px; min-width: 44px; }
+    .dn-diff .mode-btn.selected { border-color: var(--neon-yellow); color: var(--neon-yellow);
+      box-shadow: 0 0 10px rgb(var(--nc-yellow-rgb) / 0.25) inset; }
+    .dn-card > .btn { display: block; width: 100%; margin-top: 8px; min-height: 44px; }
+    .dn-touch { display: none; gap: 12px; justify-content: center; margin: 10px 0 4px; }
+    .dn-touch.show { display: flex; }
+    .dn-touch .btn { min-width: 110px; min-height: 44px; padding: 12px 10px; font-size: 13px; }
+    @media (max-width: 480px) {
+      .dn-top { font-size: 11px; padding: 6px 8px; gap: 3px 9px; }
+      .dn-touch { display: flex; }
+      .dn-card { padding: 14px 10px; }
+    }
+    @media (max-width: 360px) {
+      .dn-wrap { padding: 10px; width: 100%; }
+      .dn-top { font-size: 11px; gap: 3px 7px; }
+      .dn-card { padding: 12px 9px; }
+      .dn-title { font-size: 13px; }
+      .dn-hint { font-size: 11px; }
+      .dn-stats { font-size: 11px; }
+      .dn-ov-lbl { margin-top: 4px; }
+      .dn-touch .btn { min-width: 92px; }
+      .dn-task { font-size: 11px; padding: 3px 6px; }
+      .dn-diff { gap: 4px; margin: 8px 0; }
+    }
+  </style>
+</head>
+<body data-game-id="pixeldino" data-game-title="荒原奔跑" data-best-mode="max">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">荒原奔跑</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">荒原奔跑：一键跳跃躲开仙人掌和飞鸟，跑得越远分数越高。 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>目标</h3><p>一路向右奔跑：跳过仙人掌、躲开低飞鸟，跑得越远分越高；沿途金币记得带上。</p></li><li><h3>操作</h3><p>空格 / ↑ / 点击 = 跳跃（空中再按二段跳）；↓ / 长按下蹲躲飞鸟；P 暂停。</p></li><li><h3>道具与首领</h3><p>磁铁吸金币、护盾抵挡一次撞击、时缓让世界变慢；每隔一段距离暴龙首领从后方追赶并吐火球，躲过火球削减它的血量。</p></li><li><h3>计分</h3><p>分数 = 距离 + 金币 ×10 + 任务/首领奖励；每局随机 3 个任务，最高分保存在本地。</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../snake/">贪吃蛇</a></li><li><a href="../g2048/">2048</a></li><li><a href="../blocks/">四连方块</a></li><li><a href="../match3/">果冻三连</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">Dune Runner — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Objective</h3><p>Run right, jump cacti, duck under low birds, and grab coins along the way — the farther you go, the higher your score!</p></li><li><h3>Controls</h3><p>Space / ↑ / tap = jump (press again mid-air to double jump); ↓ / hold to duck under birds; P pause.</p></li><li><h3>Power-ups &amp; Boss</h3><p>Magnet pulls coins, shield blocks one hit, slow-motion eases the pace. Every so often the boss charges from behind and spits fireballs — dodge them to wear it down.</p></li><li><h3>Scoring</h3><p>Score = distance + coins ×10 + mission/boss bonuses. Three random missions each run; best score saved locally.</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../snake/">贪吃蛇</a></li><li><a href="../g2048/">2048</a></li><li><a href="../blocks/">四连方块</a></li><li><a href="../match3/">果冻三连</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261221a2"></script>
+  <script src="../../kit/game-storage.js?v=20261221a2"></script>
+  <script src="../../kit/game-input.js?v=20261221a2"></script>
+  <script src="../../kit/game-loop.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261221a2"></script>
+  <script src="pixeldino-i18n.js?v=20261221a2"></script>
+  <script src="../../games.js?v=20261221a2"></script>
+  <script src="../../kit/game-extras.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261221a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261221a2"></script>
+  <script src="../../kit/game-shell.js?v=20261221a2"></script>
+  <script src="pixeldino.js?v=20261221a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261221a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261221a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261221a2"></script>
+  <script src="../../shell/shell.js?v=20261221a2"></script>
+</body>
+</html>

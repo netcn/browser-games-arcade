@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();(function(){try{if(!("serviceWorker" in navigator))return;var sw=navigator.serviceWorker,c=sw.controller;if(!c)return;var done=false;sw.addEventListener("controllerchange",function(){if(done||sw.controller===c)return;done=true;setTimeout(function(){location.reload()},50)});if(sw.getRegistration)sw.getRegistration().then(function(r){if(r&&r.update){try{var p=r.update();if(p&&p.catch)p.catch(function(){})}catch(e){}}}).catch(function(){})}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">小行星 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 小行星：操控飞船转向射击，把大块小行星打成碎片，别被撞上。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/asteroidf/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="小行星 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 小行星：操控飞船转向射击，把大块小行星打成碎片，别被撞上。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/asteroidf/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="小行星 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 小行星：操控飞船转向射击，把大块小行星打成碎片，别被撞上。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "小行星",
+  "url": "https://game.netcn.org/games/asteroidf/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 小行星：操控飞船转向射击，把大块小行星打成碎片，别被撞上。 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261221a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261221a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261221a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261221a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261221a2">
+  <style>
+    .as-wrap { padding: 10px 10px 16px; width: min(660px, 100%); margin: 0 auto; text-align: center; }
+    .as-hud {
+      padding: 7px 9px; margin-bottom: 7px; border-radius: 10px;
+      background: linear-gradient(90deg, rgb(var(--nc-cyan-rgb) / 0.07), rgb(var(--nc-purple-rgb) / 0.09));
+      border: 1px solid rgb(var(--nc-cyan-rgb) / 0.28);
+      display: flex; flex-direction: column; gap: 5px;
+    }
+    .as-hud-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+    .as-stat { font-size: 11px; color: var(--text-dim); white-space: nowrap; letter-spacing: .02em; }
+    .as-stat b { color: var(--neon-yellow); font-family: Consolas, 'Courier New', monospace; font-size: 13px; margin-left: 3px; }
+    .as-best-wrap b { color: var(--neon-purple); }
+    .as-pause-mini {
+      flex: 0 0 auto; width: 44px; height: 44px; min-width: 44px; min-height: 44px; padding: 0;
+      display: flex; align-items: center; justify-content: center; border-radius: 9px; cursor: pointer;
+      border: 1px solid rgb(var(--nc-cyan-rgb) / 0.32); background: rgb(var(--nc-cyan-rgb) / 0.06); touch-action: manipulation;
+    }
+    .as-pause-mini:active { transform: scale(0.94); background: rgb(var(--nc-cyan-rgb) / 0.16); }
+    .as-pause-ico { position: relative; display: block; width: 13px; height: 15px; }
+    .as-pause-ico::before, .as-pause-ico::after {
+      content: ''; position: absolute; top: 0; width: 5px; height: 100%; border-radius: 1px;
+      background: var(--neon-cyan); box-shadow: var(--ui-shadow);
+    }
+    .as-pause-ico::before { left: 0; }
+    .as-pause-ico::after { right: 0; }
+    .as-meters { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 11px; color: var(--text-dim); }
+    .as-meter { display: inline-flex; align-items: center; gap: 4px; letter-spacing: .04em; }
+    .as-meter em { font-style: normal; }
+    .as-meter b { font-family: Consolas, 'Courier New', monospace; font-size: 11px; color: var(--neon-cyan); min-width: 26px; text-align: left; }
+    .as-meter.spread b { color: var(--neon-purple); }
+    .as-meter.rapid b { color: var(--neon-orange); }
+    .as-shield-bar { width: 70px; height: 7px; border-radius: 4px; overflow: hidden; background: rgba(24,32,52,0.07); border: 1px solid rgb(var(--nc-cyan-rgb) / 0.28); }
+    .as-shield-fill { display: block; height: 100%; width: 0%; background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2)); box-shadow: var(--ui-shadow); transition: width .12s linear; }
+    .as-dot-shield { width: 9px; height: 11px; border: 1px solid var(--neon-cyan); border-radius: 50% 50% 42% 42% / 26% 26% 74% 74%; box-shadow: var(--ui-shadow); }
+    .as-stage {
+      position: relative; width: 100%; max-width: 640px; margin: 0 auto; border-radius: 12px;
+      overflow: hidden; filter: drop-shadow(0 0 16px rgb(var(--nc-cyan-rgb) / 0.10));
+    }
+    .as-canvas {
+      display: block; width: 100%; height: auto; border-radius: 12px;
+      background-color: #05060f !important;
+      background-image:
+        radial-gradient(1px 1px at 28px 36px, rgba(255, 255, 255, .85), transparent 1.6px),
+        radial-gradient(1px 1px at 92px 120px, rgba(170, 220, 255, .65), transparent 1.6px),
+        radial-gradient(2px 2px at 150px 70px, rgba(255, 245, 210, .8), transparent 2.5px),
+        linear-gradient(180deg, #05060f, #0b1226) !important;
+      background-size: 200px 200px, 260px 260px, 340px 340px, 100% 100%;
+      background-repeat: repeat, repeat, repeat, no-repeat;
+      border: 1px solid rgb(var(--nc-cyan-rgb) / 0.30); box-shadow: var(--ui-shadow);
+      touch-action: none; max-width: 100%;
+    }
+    .as-wave-banner {
+      position: absolute; left: 50%; top: 15%; transform: translate(-50%, 10px) scale(0.86);
+      z-index: 4; pointer-events: none; opacity: 0; white-space: nowrap; text-align: center;
+      font-family: var(--font-pixel); font-size: 12px; color: var(--neon-yellow);
+      text-shadow: none;
+      padding: 8px 14px; border-radius: 12px; background: var(--nc-stage-2);
+      border: 1px solid currentColor; box-shadow: 0 0 22px currentColor;
+      transition: opacity .28s ease, transform .28s cubic-bezier(.2,1.5,.4,1);
+    }
+    .as-wave-banner.show { opacity: 1; transform: translate(-50%, 0) scale(1); }
+    .as-wave-banner small { display: block; margin-top: 4px; font-family: Consolas, monospace; font-size: 10px; color: var(--neon-cyan); letter-spacing: .1em; }
+    #game-root .as-overlay {
+      position: absolute; inset: 0; z-index: 5; display: flex; align-items: center; justify-content: center;
+      background: rgba(5, 8, 18, .52) !important; border-radius: 12px;
+      -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px);
+    }
+    .as-card {
+      width: min(330px, 92%); max-height: 94%; overflow: auto; padding: 15px 14px; text-align: center;
+      border-radius: 14px; border: 1px solid rgb(var(--nc-cyan-rgb) / 0.35);
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      box-shadow: var(--ui-shadow);
+    }
+    #as-start .as-card {
+      background: radial-gradient(ellipse at 50% 0%, rgba(28,48,86,.94), rgba(4,7,16,.98));
+      border-color: rgb(var(--nc-cyan-rgb) / .42); box-shadow: 0 18px 46px rgba(0,0,0,.58), inset 0 0 24px rgba(0,240,255,.05);
+    }
+    #as-start .nc-mv { width: min(240px, 100%); margin: 0 auto 9px; }
+    #as-start .as-card p { color: #cfe2f5; }
+    #as-start .as-diffs .mode-btn { background: rgba(8,18,34,.7) !important; border-color: rgb(var(--nc-cyan-rgb) / .28) !important; color: #e8f6ff !important; }
+    #as-start .as-diffs small { color: #a9c0db !important; }
+    #as-start .as-ctl-help { display: none; }
+    @media (min-width: 641px) {
+      #as-start .as-card { width: min(480px, 94%); }
+      #as-start .nc-mv { width: min(300px, 100%); }
+    }
+    @media (min-width: 1024px) {
+      #as-start .as-card { width: min(560px, 90%); }
+      #as-start .nc-mv { width: min(340px, 100%); }
+    }
+    .as-card h2 {
+      margin: 0 0 8px; font-family: var(--font-pixel); font-size: 14px; line-height: 1.5;
+      color: var(--neon-pink); text-shadow: 0 0 12px rgb(var(--nc-pink-rgb) / 0.55);
+    }
+    .as-card h2.win { color: var(--neon-yellow); text-shadow: 0 0 12px rgb(var(--nc-yellow-rgb) / 0.6); }
+    .as-card p { margin: 0 0 10px; font-size: 12px; color: var(--text-dim); line-height: 1.7; }
+    .as-card .btn { display: block; width: 100%; margin-top: 8px; }
+    .as-diffs { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin: 10px 0 6px; }
+    .as-diffs .mode-btn { display: flex; flex-direction: column; align-items: center; gap: 3px; width: auto; flex: 1 1 0; min-width: 0; padding: 9px 6px; }
+    .as-diffs small { font-size: 11px; color: var(--text-dim); }
+    .as-ctl-help { margin-top: 9px; padding: 7px 9px; text-align: left; font-size: 11px; line-height: 1.55; color: var(--text-dim); background: rgb(var(--nc-cyan-rgb) / 0.05); border: 1px solid rgb(var(--nc-cyan-rgb) / 0.16); border-radius: 8px; }
+    .as-ctl-help b { display: block; margin-bottom: 2px; font-family: var(--font-pixel); font-size: 10px; letter-spacing: .06em; color: var(--neon-cyan); }
+    .as-ctl-help div + div { margin-top: 6px; }
+    .as-pick-hint { margin-top: 8px; font-size: 11px; letter-spacing: .1em; color: var(--neon-cyan); opacity: .8; }
+    .as-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 7px 8px; margin: 8px 0; font-size: 11px; color: var(--text-dim); }
+    .as-stats b { display: block; margin-top: 2px; color: var(--neon-yellow); font-family: Consolas, monospace; font-size: 14px; }
+    .as-new { margin: 2px 0 8px; font-family: var(--font-pixel); font-size: 11px; color: var(--neon-yellow); text-shadow: 0 0 10px rgb(var(--nc-yellow-rgb) / 0.7); animation: asPulse 1.1s ease-in-out infinite; }
+    .as-btns { display: flex; gap: 8px; margin-top: 8px; }
+    .as-card .as-btns .btn { flex: 1; width: auto; margin-top: 0; padding-left: 6px; padding-right: 6px; }
+    @keyframes asPulse { 0%,100% { transform: scale(1); opacity: .85; } 50% { transform: scale(1.06); opacity: 1; } }
+    .as-deck { display: flex; align-items: flex-end; justify-content: space-between; gap: 8px; margin-top: 8px; touch-action: none; -webkit-user-select: none; user-select: none; }
+    .as-stick {
+      position: relative; width: 132px; height: 132px; min-width: 120px; min-height: 120px; border-radius: 50%;
+      touch-action: none; background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      border: 2px solid rgb(var(--nc-cyan-rgb) / 0.30); box-shadow: var(--ui-shadow);
+    }
+    .as-stick::before { content: ''; position: absolute; inset: 20px; border-radius: 50%; border: 1px dashed rgb(var(--nc-cyan-rgb) / 0.22); }
+    .as-stick::after { content: ''; position: absolute; left: 50%; top: 50%; width: 86px; height: 86px; margin: -43px 0 0 -43px; border-radius: 50%; border: 1px solid rgb(var(--nc-purple-rgb) / 0.14); }
+    .as-stick.active { border-color: rgb(var(--nc-cyan-rgb) / 0.72); box-shadow: var(--ui-shadow); }
+    .as-stick-knob {
+      position: absolute; left: 50%; top: 50%; width: 56px; height: 56px; margin: -28px 0 0 -28px; border-radius: 50%;
+      touch-action: none; pointer-events: none; will-change: transform;
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      border: 1px solid rgba(170,252,255,0.9); box-shadow: var(--ui-shadow);
+    }
+    .as-stick-knob::after { content: ''; position: absolute; left: 50%; top: 50%; width: 8px; height: 8px; margin: -4px 0 0 -4px; border-radius: 50%; background: var(--nc-stage-2); box-shadow: 0 0 8px #fff; }
+    .as-acts { display: grid; grid-template-columns: 76px 60px; grid-template-rows: 70px 70px; gap: 8px; touch-action: none; }
+    .as-act {
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
+      min-width: 56px; min-height: 56px; padding: 0; border-radius: 12px; touch-action: none; cursor: pointer;
+      font-family: var(--font-pixel); font-size: 10px; letter-spacing: .08em;
+      color: var(--neon-yellow); border: 2px solid var(--neon-yellow);
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      box-shadow: 0 0 10px rgb(var(--nc-yellow-rgb) / 0.26), inset 0 0 12px rgb(var(--nc-yellow-rgb) / 0.10);
+      transition: transform .08s ease, box-shadow .1s ease, background .1s ease;
+      -webkit-user-select: none; user-select: none;
+    }
+    .as-act.fire { grid-row: 1 / span 2; }
+    .as-act.shield { grid-column: 2; grid-row: 1; color: var(--neon-cyan); border-color: var(--neon-cyan); background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2)); box-shadow: var(--ui-shadow); }
+    .as-act.dash { grid-column: 2; grid-row: 2; color: var(--neon-purple); border-color: var(--neon-purple); background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2)); box-shadow: 0 0 10px rgb(var(--nc-purple-rgb) / 0.26), inset 0 0 12px rgb(var(--nc-purple-rgb) / 0.10); }
+    .as-act.pressed { transform: scale(0.93); box-shadow: 0 0 24px currentColor, inset 0 0 20px rgba(24,32,52,0.18); }
+    .as-act span { pointer-events: none; line-height: 1; }
+    .as-ico-fire { position: relative; width: 9px; height: 24px; border-radius: 5px; background: linear-gradient(180deg, #ffffff, #ffe600 45%, #ff8a00); box-shadow: 0 0 12px rgb(var(--nc-yellow-rgb) / 0.9); }
+    .as-ico-fire::before, .as-ico-fire::after { content: ''; position: absolute; left: -9px; width: 6px; height: 16px; border-radius: 3px; background: linear-gradient(180deg, rgb(var(--nc-yellow-rgb) / 0.85), rgba(255,120,0,0.25)); }
+    .as-ico-fire::before { top: 1px; transform: rotate(-24deg); }
+    .as-ico-fire::after { top: 7px; transform: rotate(24deg); }
+    .as-ico-shield { width: 20px; height: 24px; border: 2px solid var(--neon-cyan); border-radius: 50% 50% 42% 42% / 26% 26% 74% 74%; box-shadow: var(--ui-shadow); }
+    .as-ico-dash { position: relative; width: 26px; height: 20px; }
+    .as-ico-dash::before, .as-ico-dash::after { content: ''; position: absolute; top: 50%; left: 2px; width: 12px; height: 12px; margin-top: -6px; border-top: 2px solid var(--neon-purple); border-right: 2px solid var(--neon-purple); transform: rotate(45deg); box-shadow: 3px -3px 8px rgb(var(--nc-purple-rgb) / 0.5); }
+    .as-ico-dash::after { left: 11px; opacity: .55; }
+    .as-msg { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+    .as-help {
+      margin-top: 12px; padding: 10px 12px; font-size: 12px; line-height: 1.8; text-align: left;
+      color: var(--text-dim); background: rgba(24,32,52,0.04); border-radius: 8px;
+    }
+    @media (max-width: 420px) {
+      .as-wrap { padding: 6px 6px 12px; }
+      .as-hud { padding: 6px 7px; gap: 4px; }
+      .as-stat { font-size: 11px; }
+      .as-stat b { font-size: 12px; }
+      .as-meters { gap: 7px; font-size: 10px; }
+      .as-shield-bar { width: 54px; }
+      .as-stick { width: 124px; height: 124px; }
+      .as-stick-knob { width: 50px; height: 50px; margin: -25px 0 0 -25px; }
+      .as-acts { grid-template-columns: 70px 60px; grid-template-rows: 66px 66px; gap: 6px; }
+      .as-card { padding: 11px 10px; }
+      .as-card h2 { font-size: 12px; }
+      .as-card p { font-size: 11px; }
+      .as-diffs small { display: none; }
+      .as-diffs .mode-btn { padding: 8px 9px; }
+      .as-help { display: none; }
+    }
+  </style>
+</head>
+<body data-game-id="asteroidf" data-game-title="小行星" data-best-mode="max">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">小行星</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">小行星：操控飞船转向射击，把大块小行星打成碎片，别被撞上。 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>目标</h3><p>击碎所有小行星并击落 UFO，撑过全部波次。最后一波会出现巨型陨石。</p></li><li><h3>操作</h3><p>键盘：←→ / A D 转向，↑ / W 推进，↓ / S 刹车或反向，空格开火，Shift 护盾，E 冲刺，P 暂停。触屏：左摇杆控制转向与推进，右侧 FIRE 开火、SHIELD 护盾、DASH 冲刺。</p></li><li><h3>技巧</h3><p>大行星裂成中行星，中行星再裂成小行星；装甲陨石要多次命中，冰晶陨石会炸出高速冰碎片。护盾能量吸收伤害，也可主动爆发换取短暂无敌。</p></li><li><h3>计分</h3><p>大 20 / 中 40 / 小 60，装甲 90，冰晶 70，冰碎片 25，UFO 150，巨型陨石 400。击毁 UFO 必掉道具。</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../snake/">贪吃蛇</a></li><li><a href="../g2048/">2048</a></li><li><a href="../blocks/">四连方块</a></li><li><a href="../match3/">果冻三连</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">Asteroid Field — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Objective</h3><p>Shatter every asteroid and down the UFOs to survive all waves. The final wave brings a giant asteroid.</p></li><li><h3>Controls</h3><p>Keyboard: ←→ / A D turn, ↑ / W thrust, ↓ / S brake or reverse, Space fire, Shift shield, E dash, P pause. Touch: left stick steers and thrusts; right FIRE / SHIELD / DASH buttons.</p></li><li><h3>Tips</h3><p>Large asteroids split into medium, medium split into small; armored rocks need several hits, ice crystals burst into fast shards. Shield energy absorbs hits and can burst for brief invulnerability.</p></li><li><h3>Scoring</h3><p>Large 20 / medium 40 / small 60, armored 90, ice 70, shard 25, UFO 150, giant 400. UFOs always drop a power-up.</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../snake/">贪吃蛇</a></li><li><a href="../g2048/">2048</a></li><li><a href="../blocks/">四连方块</a></li><li><a href="../match3/">果冻三连</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261221a2"></script>
+  <script src="../../kit/game-storage.js?v=20261221a2"></script>
+  <script src="../../kit/game-input.js?v=20261221a2"></script>
+  <script src="../../kit/game-loop.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261221a2"></script>
+  <script src="asteroidf-i18n.js?v=20261221a2"></script>
+  <script src="../../games.js?v=20261221a2"></script>
+  <script src="../../kit/game-extras.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261221a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261221a2"></script>
+  <script src="../../kit/game-shell.js?v=20261221a2"></script>
+  <script src="asteroidf.js?v=20261221a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261221a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261221a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261221a2"></script>
+  <script src="../../shell/shell.js?v=20261221a2"></script>
+</body>
+</html>

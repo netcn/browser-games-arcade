@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();(function(){try{if(!("serviceWorker" in navigator))return;var sw=navigator.serviceWorker,c=sw.controller;if(!c)return;var done=false;sw.addEventListener("controllerchange",function(){if(done||sw.controller===c)return;done=true;setTimeout(function(){location.reload()},50)});if(sw.getRegistration)sw.getRegistration().then(function(r){if(r&&r.update){try{var p=r.update();if(p&&p.catch)p.catch(function(){})}catch(e){}}}).catch(function(){})}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">五子棋 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 五子棋：黑白轮流落子，先连成五子者胜，支持双人同屏。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/gomoku/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="五子棋 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 五子棋：黑白轮流落子，先连成五子者胜，支持双人同屏。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/gomoku/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="五子棋 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 五子棋：黑白轮流落子，先连成五子者胜，支持双人同屏。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "五子棋",
+  "url": "https://game.netcn.org/games/gomoku/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 五子棋：黑白轮流落子，先连成五子者胜，支持双人同屏。 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261221a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261221a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261221a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261221a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261221a2">
+  <style>
+    /* ---------- 布局 ---------- */
+    #game-root { overflow-x: clip; }
+    .gk-wrap { width: 100%; max-width: 660px; margin: 0 auto; box-sizing: border-box; }
+    @media (min-width: 1100px) {
+      .gk-wrap { max-width: 980px; }
+      .gk-board-wrap { max-width: 540px !important; }
+    }
+    .gk-top { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 0 0 8px; }
+    .gk-pill {
+      display: inline-flex; align-items: center; gap: 6px; min-height: 28px;
+      font-size: 11px; color: var(--text-dim); line-height: 1.25; white-space: nowrap;
+      border: 1px solid rgba(24,32,52,.12); border-radius: 999px; padding: 4px 10px;
+      background: rgba(24,32,52,.03);
+    }
+    .gk-pill b { font-family: var(--font-pixel); font-size: 11px; color: var(--neon-cyan); }
+    .gk-pill.streak b { color: var(--neon-yellow); }
+    .gk-pill.best b { color: var(--neon-green); }
+    .gk-dot { width: 10px; height: 10px; border-radius: 50%; flex: 0 0 auto; }
+    .gk-dot.black { background: radial-gradient(circle at 34% 30%, #7a7a7a, #050505 72%); border: 1px solid rgba(24,32,52,.4); }
+    .gk-dot.white { background: radial-gradient(circle at 34% 30%, #ffffff, #b9bec9 78%); border: 1px solid rgba(0,0,0,.35); }
+
+    .gk-board-wrap { position: relative; width: 100%; max-width: 600px; margin: 0 auto; }
+    .gomoku-canvas {
+      width: 100%; max-width: 100%; height: auto; display: block; margin: 0 auto;
+      cursor: crosshair; border-radius: 12px;
+      box-shadow: var(--ui-shadow);
+      touch-action: none; -webkit-user-select: none; user-select: none;
+      background:
+        repeating-linear-gradient(90deg, rgba(120, 80, 40, .055) 0 1px, transparent 1px 15px),
+        repeating-linear-gradient(0deg, rgba(120, 80, 40, .035) 0 1px, transparent 1px 23px),
+        radial-gradient(130% 110% at 50% 0%, #f7e7ca 0%, #ecd6af 52%, #d9bb8d 100%) !important;
+      border-color: #d8c09a !important;
+    }
+    html[data-theme="dark"] .gomoku-canvas {
+      background:
+        repeating-linear-gradient(90deg, rgba(0, 0, 0, .20) 0 1px, transparent 1px 15px),
+        repeating-linear-gradient(0deg, rgba(0, 0, 0, .12) 0 1px, transparent 1px 23px),
+        radial-gradient(130% 110% at 50% 0%, #3a2716 0%, #2c1c0f 55%, #201308 100%) !important;
+      border-color: rgba(0, 240, 255, .28) !important;
+    }
+    .gomoku-canvas.thinking { animation: gkThink 1.1s ease-in-out infinite; }
+    @keyframes gkThink {
+      50% { box-shadow: var(--ui-shadow); filter: brightness(1.1); }
+    }
+    .gk-badge {
+      position: absolute; left: 8px; top: 8px; pointer-events: none;
+      font-family: var(--font-pixel); font-size: 10px; line-height: 1.4; color: var(--neon-yellow);
+      background: var(--nc-stage-2); border: 1px solid rgb(var(--nc-yellow-rgb) / .45); border-radius: 6px;
+      padding: 4px 8px; max-width: calc(100% - 16px); text-shadow: 0 0 6px rgb(var(--nc-yellow-rgb) / .5);
+    }
+    .gk-badge[hidden] { display: none; }
+    .gk-badge .sub { display: block; font-family: inherit; font-size: 9.5px; color: var(--text-dim); text-shadow: none; }
+
+    .gk-sub { min-height: 17px; font-size: 11px; line-height: 1.6; color: var(--text-dim); text-align: center; margin: 7px 0 0; }
+
+    .gk-modes { gap: 8px; margin: 10px 0 6px; }
+    .gk-modes .mode-btn { min-height: 44px; min-width: 76px; font-size: 11px; padding: 8px 11px; }
+    .gk-modes .mode-btn.gk-puzzle-btn { border-color: rgb(var(--nc-purple-rgb) / .6); color: var(--neon-purple); }
+    .gk-acts { gap: 8px; margin: 8px 0 2px; }
+    .gk-acts .btn { min-height: 44px; font-size: 11px; padding: 9px 14px; }
+    .gk-modal .game-controls .btn { min-height: 44px; }
+    #undo-btn:disabled { opacity: .4; cursor: default; pointer-events: none; }
+    #forbidden-btn[aria-pressed="true"] {
+      color: var(--neon-pink); border-color: var(--neon-pink);
+      box-shadow: 0 0 14px rgb(var(--nc-pink-rgb) / .55), inset 0 0 10px rgb(var(--nc-pink-rgb) / .16);
+      text-shadow: 0 0 8px rgb(var(--nc-pink-rgb) / .7);
+    }
+    #forbidden-btn[hidden] { display: none; }
+    .gk-modes.gk-flash { animation: gkFlash 1.4s ease; border-radius: 10px; }
+    @keyframes gkFlash {
+      0%, 100% { box-shadow: none; }
+      45% { box-shadow: var(--ui-shadow); }
+    }
+    .gk-keyhint { text-align: center; font-size: 11px; line-height: 1.7; color: var(--text-dim); margin-top: 8px; opacity: .9; }
+    .gs-streak.on { color: var(--neon-yellow); text-shadow: 0 0 10px rgb(var(--nc-yellow-rgb) / .7); }
+
+    /* ---------- 结算 / 选题目 浮层 ---------- */
+    .gk-overlay {
+      position: fixed; inset: 0; z-index: 70; display: flex; align-items: center; justify-content: center;
+      background: var(--nc-stage-2); padding: 14px;
+    }
+    .gk-overlay.hidden { display: none; }
+    .gk-modal {
+      width: min(430px, 100%); max-height: 88vh; overflow-y: auto; box-sizing: border-box;
+      background: var(--bg-panel); border: 1px solid rgb(var(--nc-cyan-rgb) / .55); border-radius: 12px;
+      padding: 18px 16px; text-align: center; box-shadow: var(--ui-shadow);
+    }
+    .gk-res-title { font-family: var(--font-pixel); font-size: 15px; line-height: 1.6; color: var(--neon-cyan); margin-bottom: 6px; }
+    .gk-res-title.win { color: var(--neon-green); text-shadow: 0 0 12px rgb(var(--nc-green-rgb) / .6); }
+    .gk-res-title.lose { color: var(--neon-pink); text-shadow: 0 0 12px rgb(var(--nc-pink-rgb) / .6); }
+    .gk-res-title.draw { color: var(--neon-yellow); text-shadow: 0 0 12px rgb(var(--nc-yellow-rgb) / .6); }
+    .gk-res-sub { font-size: 11px; line-height: 1.75; color: var(--text-dim); min-height: 18px; margin-bottom: 8px; }
+    .gk-res-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 10px 0 14px; }
+    .gk-res-grid > div { border: 1px solid rgba(24,32,52,.12); border-radius: 8px; padding: 7px 8px; font-size: 11px; color: var(--text-dim); line-height: 1.4; text-align: left; }
+    .gk-res-grid b { display: block; font-family: var(--font-pixel); font-size: 13px; color: var(--neon-yellow); margin-top: 3px; }
+    .gk-res-grid .rec b { color: var(--neon-green); }
+    .gk-res-actions { gap: 8px; margin: 0; }
+    .gk-res-actions .btn { flex: 1 1 92px; min-height: 44px; font-size: 11px; padding: 10px 8px; }
+
+    .gk-pk-list { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 10px 0 14px; }
+    .gk-pk {
+      display: flex; align-items: center; gap: 8px; min-height: 46px; padding: 7px 9px; box-sizing: border-box;
+      border: 1px solid rgb(var(--nc-cyan-rgb) / .35); border-radius: 8px; background: rgb(var(--nc-cyan-rgb) / .06);
+      color: var(--text-main); font-family: inherit; font-size: 11px; text-align: left; cursor: pointer;
+      transition: border-color .15s, box-shadow .15s, transform .12s;
+    }
+    .gk-pk:hover { border-color: var(--neon-cyan); box-shadow: var(--ui-shadow); }
+    .gk-pk:active { transform: scale(.97); }
+    .gk-pk .tierbar { width: 5px; height: 20px; border-radius: 2px; flex: 0 0 auto; background: var(--neon-cyan); }
+    .gk-pk.t2 .tierbar { background: var(--neon-yellow); }
+    .gk-pk.t3 .tierbar { background: var(--neon-pink); }
+    .gk-pk .num { font-family: var(--font-pixel); font-size: 11px; color: var(--neon-cyan); }
+    .gk-pk .meta { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+    .gk-pk .meta small { font-size: 10px; color: var(--text-dim); }
+    .gk-pk .st { margin-left: auto; font-size: 10px; color: var(--text-dim); white-space: nowrap; }
+    .gk-pk.done { border-color: rgb(var(--nc-green-rgb) / .5); background: rgb(var(--nc-green-rgb) / .06); }
+    .gk-pk.done .st { color: var(--neon-green); }
+    .gk-pk.cur { box-shadow: 0 0 0 2px rgb(var(--nc-yellow-rgb) / .5) inset; }
+    @media (max-width: 420px) {
+      .gk-modes .mode-btn { min-width: 70px; font-size: 11px; padding: 7px 9px; }
+      .gk-pill { font-size: 11px; padding: 4px 8px; }
+      .gk-badge { font-size: 9.5px; }
+      .gk-res-title { font-size: 13px; }
+      .gk-res-grid b { font-size: 11px; }
+      .gk-pk-list { gap: 6px; }
+      .gk-pk { min-height: 44px; padding: 6px 7px; gap: 6px; font-size: 11px; }
+    }
+  </style>
+</head>
+<body data-game-id="gomoku" data-game-title="五子棋" data-best-mode="max">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">五子棋</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">五子棋：黑白轮流落子，先连成五子者胜，支持双人同屏。 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>目标</h3><p>黑白双方轮流落子，先连成五子者胜；开启禁手后，黑棋长连、双四、双三会直接判负</p></li><li><h3>操作</h3><p>点击或轻触交叉点落子；方向键移动光标，Enter/Space 落子，U 悔棋，R 重开，Esc 取消</p></li><li><h3>模式</h3><p>人机三档（简单/中等/困难）会按棋型搜索应手；残局挑战收录十二道黑先三手内必胜题</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../chess/">国际象棋</a></li><li><a href="../checkers/">跳棋</a></li><li><a href="../reversi/">黑白棋</a></li><li><a href="../fourline/">四子棋</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">Gomoku — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Objective</h3><p>Take turns placing stones; the first to make five in a row wins. With the foul rule on, black loses instantly on an overline, double four, or double three</p></li><li><h3>Controls</h3><p>Tap an intersection to place a stone. Arrow keys move the cursor, Enter/Space places, U undoes, R restarts, Esc cancels</p></li><li><h3>Modes</h3><p>Three AI levels (Easy/Medium/Hard) search real patterns. Puzzle mode has twelve black-to-move wins within three moves</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../chess/">国际象棋</a></li><li><a href="../checkers/">跳棋</a></li><li><a href="../reversi/">黑白棋</a></li><li><a href="../fourline/">四子棋</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261221a2"></script>
+  <script src="../../kit/game-storage.js?v=20261221a2"></script>
+  <script src="../../kit/game-input.js?v=20261221a2"></script>
+  <script src="../../kit/game-loop.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261221a2"></script>
+  <script src="gomoku-i18n.js?v=20261221a2"></script>
+  <script src="../../games.js?v=20261221a2"></script>
+  <script src="../../kit/game-extras.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261221a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261221a2"></script>
+  <script src="../../kit/game-shell.js?v=20261221a2"></script>
+  <script src="gomoku.js?v=20261221a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261221a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261221a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261221a2"></script>
+  <script src="../../shell/shell.js?v=20261221a2"></script>
+</body>
+</html>

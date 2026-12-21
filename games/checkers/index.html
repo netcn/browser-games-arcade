@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();(function(){try{if(!("serviceWorker" in navigator))return;var sw=navigator.serviceWorker,c=sw.controller;if(!c)return;var done=false;sw.addEventListener("controllerchange",function(){if(done||sw.controller===c)return;done=true;setTimeout(function(){location.reload()},50)});if(sw.getRegistration)sw.getRegistration().then(function(r){if(r&&r.update){try{var p=r.update();if(p&&p.catch)p.catch(function(){})}catch(e){}}}).catch(function(){})}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">跳棋 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 跳棋：斜向走子、跳吃升王，把对手的棋子全部吃光。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/checkers/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="跳棋 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 跳棋：斜向走子、跳吃升王，把对手的棋子全部吃光。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/checkers/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="跳棋 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 跳棋：斜向走子、跳吃升王，把对手的棋子全部吃光。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "跳棋",
+  "url": "https://game.netcn.org/games/checkers/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 跳棋：斜向走子、跳吃升王，把对手的棋子全部吃光。 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261221a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261221a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261221a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261221a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261221a2">
+  <style>
+    .ck-wrap { padding: 12px 10px calc(24px + env(safe-area-inset-bottom)); width: min(560px, 100%); box-sizing: border-box; margin: 0 auto; text-align: center; }
+    .ck-topbar { display: flex; gap: 6px; justify-content: center; margin: 0 auto 7px; width: 100%; }
+    .ck-mode-btn { flex: 1 1 0; min-width: 0; min-height: 44px; padding: 6px 4px; border-radius: 10px;
+      border: 1px solid rgb(var(--nc-cyan-rgb) / .20); background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      color: var(--text-dim); font-size: 11px; font-family: inherit; letter-spacing: .02em; cursor: pointer;
+      transition: border-color .18s, color .18s, box-shadow .18s, background .18s; }
+    .ck-mode-btn:active { transform: translateY(1px); }
+    .ck-mode-btn.active { color: var(--neon-cyan); border-color: rgb(var(--nc-cyan-rgb) / .8);
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      box-shadow: var(--ui-shadow); }
+    .ck-diff { display: none; gap: 6px; justify-content: center; margin: 0 auto 8px; }
+    .ck-diff.on { display: flex; }
+    .ck-diff-btn { flex: 1 1 0; min-height: 44px; padding: 6px 10px; border-radius: 9px; cursor: pointer;
+      border: 1px solid rgba(24,32,52,.12); background: rgba(24,32,52,.035); color: var(--text-dim);
+      font-size: 11px; font-family: inherit; transition: all .18s; }
+    .ck-diff-btn.active { color: var(--neon-yellow); border-color: rgb(var(--nc-yellow-rgb) / .55);
+      background: rgb(var(--nc-yellow-rgb) / .09); box-shadow: 0 0 12px rgb(var(--nc-yellow-rgb) / .14); }
+    .ck-hud { display: grid; grid-template-columns: 1.35fr .8fr .9fr 1.1fr; gap: 4px; width: min(520px, 100%); box-sizing: border-box;
+      margin: 0 auto 9px; padding: 8px 5px; border-radius: 12px;
+      background: linear-gradient(90deg, rgb(var(--nc-cyan-rgb) / .08), rgb(var(--nc-pink-rgb) / .05));
+      border: 1px solid rgb(var(--nc-cyan-rgb) / .25); box-shadow: inset 0 1px 0 rgba(24,32,52,.05); }
+    .ck-stat { display: flex; flex-direction: column; align-items: center; gap: 3px; min-width: 0; }
+    .ck-stat span { font-size: 10px; color: var(--text-dim); letter-spacing: .08em; white-space: nowrap; }
+    .ck-stat b { font-family: var(--font-pixel); font-size: 12px; color: var(--neon-cyan); max-width: 100%;
+      overflow: hidden; text-overflow: ellipsis; white-space: nowrap; line-height: 1.5; }
+    .ck-stat:nth-child(2) b { color: var(--neon-yellow); }
+    .ck-stat:nth-child(3) b { color: var(--neon-green); }
+    .ck-stat:nth-child(4) b { color: var(--neon-pink); font-size: 11px; }
+    #ck-mode-label { font-size: 11px; font-family: inherit; color: var(--neon-cyan); }
+    .ck-stage { position: relative; width: min(520px, 94vw); margin: 0 auto; border-radius: 16px;
+      filter: drop-shadow(0 10px 26px rgba(0,0,0,.55)); }
+    .ck-stage::after { content: ''; position: absolute; inset: -5px; border-radius: 21px; pointer-events: none;
+      border: 1px solid rgba(0,240,255,.22);
+      box-shadow: 0 0 18px rgba(0,240,255,.12), inset 0 0 0 1px rgba(255,215,130,.12); }
+    .ck-canvas { display: block; width: 100%; aspect-ratio: 1 / 1; border-radius: 16px; touch-action: manipulation;
+      cursor: crosshair; -webkit-tap-highlight-color: transparent; }
+    .ck-stage.ck-shake { animation: ckShake .36s cubic-bezier(.36,.07,.19,.97); }
+    @keyframes ckShake {
+      0%,100% { transform: translate(0,0) rotate(0); }
+      20% { transform: translate(-5px,2px) rotate(-.6deg); }
+      40% { transform: translate(4px,-3px) rotate(.5deg); }
+      60% { transform: translate(-3px,-2px) rotate(-.3deg); }
+      80% { transform: translate(2px,3px) rotate(.2deg); }
+    }
+    .ck-turnbar { display: flex; align-items: center; justify-content: center; gap: 7px; margin: 9px 0 2px;
+      font-size: 11px; color: var(--text-dim); letter-spacing: .04em; }
+    .ck-dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; box-shadow: 0 0 10px currentColor; }
+    .ck-dot.red { background: #ff5b7f; color: #ff5b7f; }
+    .ck-dot.black { background: #9fb4ff; color: #9fb4ff; }
+    #ck-steps { opacity: .72; }
+    .ck-msg { min-height: 20px; font-size: 13px; color: var(--neon-green); margin: 4px 0 8px; line-height: 1.5; }
+    .ck-actions { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+    .ck-act { flex: 1 1 0; min-width: 88px; min-height: 44px; padding: 8px 12px; border-radius: 10px; cursor: pointer;
+      border: 1px solid rgb(var(--nc-cyan-rgb) / .28); background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      color: var(--text-main); font-size: 13px; font-family: inherit; transition: all .18s; }
+    .ck-act:active:not(:disabled) { transform: translateY(1px); }
+    .ck-act:disabled { opacity: .38; cursor: not-allowed; }
+    .ck-act:hover:not(:disabled) { border-color: rgb(var(--nc-cyan-rgb) / .7); box-shadow: var(--ui-shadow); }
+    .ck-puzbar { display: none; align-items: center; justify-content: space-between; gap: 8px;
+      width: min(520px, 100%); margin: 9px auto 0; padding: 8px 10px; border-radius: 10px;
+      border: 1px solid rgb(var(--nc-yellow-rgb) / .25); background: rgb(var(--nc-yellow-rgb) / .06); font-size: 11px; color: var(--text-dim); text-align: left; }
+    .ck-puzbar.on { display: flex; }
+    .ck-puz-btns { display: flex; gap: 6px; flex: 0 0 auto; }
+    .ck-mini { min-height: 44px; padding: 5px 10px; border-radius: 8px; cursor: pointer;
+      border: 1px solid rgb(var(--nc-yellow-rgb) / .35); background: rgb(var(--nc-yellow-rgb) / .08); color: var(--neon-yellow);
+      font-size: 11px; font-family: inherit; }
+    .ck-help { font-size: 12px; color: var(--text-dim); line-height: 1.7; margin: 10px auto 0; text-align: left;
+      width: min(520px, 100%); box-sizing: border-box; background: rgba(24,32,52,.035); border: 1px solid rgba(24,32,52,.06);
+      border-radius: 10px; padding: 9px 12px; }
+    .ck-lore { margin-top: 7px; font-size: 11px; line-height: 1.75; opacity: .9; }
+    .ck-overlay { position: fixed; inset: 0; z-index: 60; display: flex; align-items: center; justify-content: center;
+      padding: 16px; overflow-y: auto; background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      animation: ckFade .26s ease-out; }
+    .ck-overlay.hidden { display: none !important; }
+    @keyframes ckFade { from { opacity: 0; } to { opacity: 1; } }
+    .ck-ov-card { width: min(400px, 92vw); max-height: 88vh; overflow-y: auto; text-align: center;
+      padding: 20px 16px; border-radius: 16px; border: 1px solid rgb(var(--nc-cyan-rgb) / .35);
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      box-shadow: var(--ui-shadow);
+      animation: ckCard .3s cubic-bezier(.2,.9,.3,1.25); }
+    @keyframes ckCard { from { opacity: 0; transform: translateY(14px) scale(.96); } to { opacity: 1; transform: none; } }
+    .ck-small { width: min(360px, 90vw); }
+    .ck-ov-icon { width: 64px; height: 64px; margin: 0 auto 6px; animation: ckPop .42s cubic-bezier(.2,.9,.3,1.5); }
+    .ck-ov-icon svg { width: 100%; height: 100%; display: block; }
+    @keyframes ckPop { 0% { transform: scale(.3); opacity: 0; } 70% { transform: scale(1.12); opacity: 1; } 100% { transform: scale(1); } }
+    #ck-res-title { margin: 0 0 8px; font-family: var(--font-pixel); font-size: clamp(15px, 4.4vw, 20px);
+      letter-spacing: 1px; color: var(--neon-pink); text-shadow: 0 0 14px rgb(var(--nc-pink-rgb) / .55); }
+    #ck-res-title.win { color: var(--neon-green); text-shadow: 0 0 14px rgb(var(--nc-green-rgb) / .6); }
+    #ck-res-sub, #ck-do-sub, #ck-pk-sub { margin: 0; font-size: 13px; color: var(--text-dim); line-height: 1.85; }
+    .ck-res-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; margin: 14px 0 2px; }
+    .ck-res-cell { display: flex; flex-direction: column; gap: 2px; padding: 7px 8px; border-radius: 9px;
+      background: rgba(24,32,52,.045); border: 1px solid rgba(24,32,52,.07); min-width: 0; }
+    .ck-res-cell span { font-size: 10px; letter-spacing: .09em; color: var(--text-dim); }
+    .ck-res-cell b { font-size: 12px; color: var(--text-main); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .ck-res-cell b.new { color: var(--neon-yellow); text-shadow: 0 0 10px rgb(var(--nc-yellow-rgb) / .5); }
+    .ck-res-grid > .ck-res-cell:last-child:nth-child(odd) { grid-column: 1 / -1; }
+    .ck-ov-btns { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-top: 16px; }
+    .ck-ov-btns .btn { flex: 1 1 auto; min-width: 96px; min-height: 44px; font-size: 12px; padding: 9px 14px; }
+    .ck-pk-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .ck-pk-head h2 { margin: 0; font-family: var(--font-pixel); font-size: 16px; color: var(--neon-cyan);
+      text-shadow: 0 0 12px rgb(var(--nc-cyan-rgb) / .4); }
+    .ck-pk-close { width: 44px; height: 44px; flex: 0 0 44px; border-radius: 9px; cursor: pointer;
+      border: 1px solid rgba(24,32,52,.14); background: rgba(24,32,52,.05); color: var(--text-main); font-size: 18px; }
+    .ck-pk-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; margin-top: 10px;
+      max-height: 56vh; overflow-y: auto; padding: 2px; }
+    .ck-pk-card { display: flex; flex-direction: column; gap: 2px; min-height: 78px; padding: 9px 10px; text-align: left;
+      border-radius: 10px; cursor: pointer; border: 1px solid rgb(var(--nc-cyan-rgb) / .22);
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2)); color: var(--text-main); font-family: inherit; }
+    .ck-pk-card:hover { border-color: rgb(var(--nc-cyan-rgb) / .65); }
+    .ck-pk-card b { font-size: 12px; }
+    .ck-pk-tier { font-size: 10px; letter-spacing: .1em; color: var(--neon-green); }
+    .ck-pk-card.tier-2 .ck-pk-tier { color: var(--neon-yellow); }
+    .ck-pk-card.tier-3 .ck-pk-tier { color: var(--neon-pink); }
+    .ck-pk-board { font-size: 10px; color: var(--text-dim); }
+    .ck-pk-state { font-size: 10px; color: var(--text-dim); opacity: .85; }
+    .ck-pk-state.done { color: var(--neon-green); }
+    @media (max-width: 380px) {
+      .ck-wrap { padding-left: 6px; padding-right: 6px; }
+      .ck-mode-btn { font-size: 11px; min-height: 44px; }
+      .ck-act { min-width: 80px; font-size: 12px; }
+      .ck-help { font-size: 11px; }
+    }
+    @media (max-width: 640px) {
+      .ck-wrap { padding: 4px 6px calc(10px + env(safe-area-inset-bottom)); }
+      .ck-topbar { margin-bottom: 5px; }
+      .ck-mode-btn { min-height: 44px; padding: 4px 2px; font-size: 11px; }
+      .ck-diff { margin-bottom: 6px; }
+      .ck-diff-btn { min-height: 44px; padding: 4px 8px; }
+      .ck-hud { padding: 4px 5px; gap: 3px; }
+      .ck-stat span { font-size: 9px; }
+      .ck-stat b { font-size: 11px; }
+      #ck-mode-label { font-size: 10px; }
+      .ck-stage { width: 100%; }
+      .ck-turnbar { margin: 4px 0 0; }
+      .ck-msg { display: none; }
+      .ck-act { min-height: 44px; }
+    }
+    @media (min-width: 641px) {
+      .ck-wrap { width: min(680px, 100%); }
+      .ck-hud, .ck-stage { width: min(620px, 100%); }
+    }
+    /* 1280 桌面：模式/HUD 左栏 + 棋盘右栏 */
+    @media (min-width: 1100px) {
+      main#game-root:has(.ck-wrap) { width: min(980px, calc(100% - 40px)) !important; }
+      .ck-wrap {
+        display: grid;
+        grid-template-columns: minmax(280px, 320px) minmax(0, 1fr);
+        grid-template-areas:
+          "modes board"
+          "diff board"
+          "hud board"
+          "turn board"
+          "msg board"
+          "actions board"
+          "puz board"
+          "help board";
+        column-gap: 26px;
+        align-items: start;
+        width: 100%;
+      }
+      .ck-topbar { grid-area: modes; width: 100%; }
+      .ck-diff { grid-area: diff; width: 100%; }
+      .ck-hud { grid-area: hud; width: 100%; }
+      .ck-turnbar { grid-area: turn; width: 100%; }
+      .ck-msg { grid-area: msg; width: 100%; }
+      .ck-actions { grid-area: actions; width: 100%; }
+      .ck-puzbar { grid-area: puz; width: 100%; }
+      .ck-help { grid-area: help; width: 100%; }
+      .ck-help.ck-lore { display: none; }
+      .ck-stage { grid-area: board; width: min(560px, 64vh); align-self: center; margin: 0 auto; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .ck-stage.ck-shake, .ck-ov-card, .ck-ov-icon { animation: none; }
+    }
+  </style>
+</head>
+<body data-game-id="checkers" data-game-title="跳棋" data-best-mode="max">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">跳棋</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">跳棋：斜向走子、跳吃升王，把对手的棋子全部吃光。 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>目标</h3><p>人机 8×8 与双人同屏 8×8 遵循英式跳棋；国际跳棋 10×10 使用飞王规则。吃掉对方全部棋子，或让对方无子可走，即可获胜。</p></li><li><h3>操作</h3><p>点选己方棋子，再点目标格。方向键移动光标，Enter 选中/落子，Esc 取消选择，U 悔棋，R 重开，D 求和。模式切换会立即重开。</p></li><li><h3>规则</h3><p>英式：兵斜进一步，只能前进；跳吃可向前或向后，有跳必跳；跳吃链全部结束后才在底线升王，王四向各走一步。国际 10×10：兵斜进且可后退吃；升王后王可任意距离滑行与飞吃；有跳必跳。</p></li><li><h3>计分与残局</h3><p>每吃一子 +1，升王 +2，获胜 +5。连续 50 手无吃子判和。求和时 AI 领先会拒绝、落后或均势会接受；均势且久无吃子时 AI 也可能主动提议和棋。残局题库红先 2–4 步必胜，答对自动记录进度。</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../chess/">国际象棋</a></li><li><a href="../gomoku/">五子棋</a></li><li><a href="../reversi/">黑白棋</a></li><li><a href="../fourline/">四子棋</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">Checkers — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Objective</h3><p>AI 8×8 and local 8×8 follow English draughts; international 10×10 uses flying kings. Capture every enemy piece, or leave the opponent with no legal move, to win.</p></li><li><h3>Controls</h3><p>Tap one of your pieces, then tap a target square. Arrow keys move the cursor, Enter selects or moves, Esc clears the selection, U undoes, R restarts, D offers a draw. Switching modes restarts at once.</p></li><li><h3>Rules</h3><p>English: men step one square diagonally forward; captures go forwards or backwards and are mandatory; promotion happens only after the whole jump chain ends, and kings move one square in any diagonal direction. International 10×10: men step forward and may capture backwards; kings slide and capture at any distance; jumps are mandatory.</p></li><li><h3>Scoring &amp; Puzzles</h3><p>+1 per capture, +2 per crowning, +5 for a win. Fifty moves without a capture is a draw. When you offer a draw, the AI declines while ahead and accepts when behind or level; when level and quiet for long, the AI may also offer one. Puzzle studies are red-to-move wins in 2–4 moves, and progress is saved automatically.</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../chess/">国际象棋</a></li><li><a href="../gomoku/">五子棋</a></li><li><a href="../reversi/">黑白棋</a></li><li><a href="../fourline/">四子棋</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261221a2"></script>
+  <script src="../../kit/game-storage.js?v=20261221a2"></script>
+  <script src="../../kit/game-input.js?v=20261221a2"></script>
+  <script src="../../kit/game-loop.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261221a2"></script>
+  <script src="checkers-i18n.js?v=20261221a2"></script>
+  <script src="../../games.js?v=20261221a2"></script>
+  <script src="../../kit/game-extras.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261221a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261221a2"></script>
+  <script src="../../kit/game-shell.js?v=20261221a2"></script>
+  <script src="checkers.js?v=20261221a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261221a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261221a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261221a2"></script>
+  <script src="../../shell/shell.js?v=20261221a2"></script>
+</body>
+</html>

@@ -1,0 +1,372 @@
+/* ============================================================
+   kit/appshell.css — 游戏全屏「App 模式」样式（game-fullscreen.js 驱动）
+   ------------------------------------------------------------
+   目标：全屏后像原生 App 游戏，而不是「带站点的网页被放大」。
+   1) 隐藏站点壳层（顶栏/分类条/页头/快捷条/页脚/提示条）；
+   2) #game-root 铺满 100dvh 视口，安全区（刘海/底部横条）内缩；
+   3) 顶部一条轻量悬浮工具条：退出 / 游戏名 / 重开 / 玩法；
+   4) 内容舞台由 JS 等比缩放居中（见 game-fullscreen.js layout()）；
+   5) 禁止页面滚动、回弹与双指缩放误触。
+   加载位置：kit.css → pageskin.css → 旧 bundle → netcn-shell.css →
+             appshell.css → 页面内联 <style>。
+   选择器统一带 html.fs-active 前缀 + !important，压过旧层 !important。
+   ============================================================ */
+
+/* ---------- 0. 常规页层级：站群导航 → 分类条 → 游戏工具条 ---------- */
+/* 工具条在文档流中位于分类条之后；吸顶时贴在站群导航（约 49px）下方，避免互相遮挡 */
+body:not(.fs-active) .shell-header { top: 49px; z-index: 90; }
+@media (max-width: 480px) {
+  body:not(.fs-active) .shell-header { top: calc(49px + env(safe-area-inset-top, 0px)); }
+}
+
+/* ---------- 1. 根层：锁滚动、铺底色、去装饰 ---------- */
+/* 全屏强制深色街机 App 皮肤：站点处于浅色主题时，页面 token 是白卡/深字，
+   直接放到深色全屏背景上会出现「白按钮 + 浅粉结算卡」的割裂感。此处统一覆盖
+   舞台/纸感/壳层变量，让全屏内的 HUD、按钮、弹层、教程都切换为深色玻璃质感。 */
+html.fs-active,
+html.fs-active body {
+  --ui-bg: #0b0e18;
+  --ui-card: #151b2a;
+  --ui-surface: #1b2334;
+  --ui-line: rgba(255, 255, 255, .14);
+  --ui-line-soft: rgba(255, 255, 255, .08);
+  --ui-ink: #eef2ff;
+  --ui-ink2: #b2bbd0;
+  --ui-ink3: #7d879d;
+  --ui-shadow: 0 1px 2px rgba(0, 0, 0, .35);
+  --ui-shadow-up: 0 12px 32px rgba(0, 0, 0, .5);
+  --ui-ac: #8fd7ff;
+  --ui-ac-soft: rgba(143, 215, 255, .12);
+  --nc-stage: #121826;
+  --nc-stage-2: #1a2233;
+  --nc-stage-line: rgba(255, 255, 255, .14);
+  --bg-deep: #0b0e18;
+  --bg-panel: #1a2233;
+  --bg-panel-2: #232d42;
+  --text-main: #eef2ff;
+  --text-dim: #b2bbd0;
+  --card-border: rgba(255, 255, 255, .14);
+  --neon-cyan: #8fd7ff;
+  --neon-purple: #c4b5fd;
+  --neon-pink: #f7a8c6;
+  --neon-green: #8ee6bd;
+  --neon-yellow: #f3d48a;
+  --neon-orange: #f7b884;
+  --nc-cyan-rgb: 143 215 255;
+  --nc-purple-rgb: 196 181 253;
+  --nc-pink-rgb: 247 168 198;
+  --nc-green-rgb: 142 230 189;
+  --nc-yellow-rgb: 243 212 138;
+  --nc-orange-rgb: 247 184 132;
+  --accent: #8fd7ff;
+  --on-accent: #07131c;
+  --skin-bg-deep: #0b0e18;
+  --skin-bg-panel: #151b2a;
+  --skin-bg-panel-2: #1b2334;
+  --skin-text-main: #eef2ff;
+  --skin-text-dim: #b2bbd0;
+  --skin-accent: #8fd7ff;
+  --skin-on-accent: #07131c;
+  --skin-border: rgba(255, 255, 255, .16);
+  --skin-border-soft: rgba(255, 255, 255, .08);
+  --skin-stage: #121826;
+  --skin-stage-2: #1a2233;
+  --skin-stage-line: rgba(255, 255, 255, .14);
+}
+
+html.fs-active,
+html.fs-active body {
+  width: 100% !important;
+  height: 100% !important;
+  overflow: hidden !important;
+  overscroll-behavior: none !important;
+  background: var(--skin-bg-deep, #0a0a12) !important;
+}
+html.fs-active {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+html.fs-active::-webkit-scrollbar,
+html.fs-active body::-webkit-scrollbar {
+  width: 0 !important;
+  height: 0 !important;
+  display: none !important;
+}
+html.fs-active body {
+  position: fixed !important;
+  inset: 0 !important;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+/* 全屏内若游戏自带滚动容器（关卡列表等）：细滚动条、不抢戏 */
+html.fs-active #game-root * {
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, var(--skin-text-main, #e8e8f0) 26%, transparent) transparent;
+}
+html.fs-active #game-root *::-webkit-scrollbar { width: 4px; height: 4px; }
+html.fs-active #game-root *::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--skin-text-main, #e8e8f0) 26%, transparent);
+  border-radius: 4px;
+}
+html.fs-active #game-root *::-webkit-scrollbar-track { background: transparent; }
+/* 全屏下隐藏站点氛围层（CRT 扫描线/光斑），舞台更干净 */
+html.fs-active body::before,
+html.fs-active body::after {
+  content: none !important;
+  display: none !important;
+}
+
+/* ---------- 2. 隐藏站点壳层与网页骨架 ---------- */
+html.fs-active .nc-shell,
+html.fs-active .nc-subnav,
+html.fs-active .nc-foot,
+html.fs-active .nc-tabbar,
+html.fs-active .nc-install,
+html.fs-active .nc-sitemenu,
+html.fs-active .shell-header,
+html.fs-active .skip-link,
+html.fs-active .nc-skip,
+html.fs-active #arcade-quickbar,
+html.fs-active #arcade-nav,
+html.fs-active .fs-banner {
+  display: none !important;
+}
+
+/* ---------- 3. 游戏舞台铺满视口 ---------- */
+html.fs-active main#game-root {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 9100 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100vw !important;
+  max-width: none !important;
+  height: 100vh !important;
+  height: 100dvh !important;
+  margin: 0 !important;
+  padding:
+    calc(env(safe-area-inset-top, 0px) + 58px)
+    calc(env(safe-area-inset-right, 0px) + 14px)
+    calc(env(safe-area-inset-bottom, 0px) + 14px)
+    calc(env(safe-area-inset-left, 0px) + 14px) !important;
+  box-sizing: border-box !important;
+  overflow: hidden !important;
+  background:
+    radial-gradient(120% 70% at 50% 0%, rgb(var(--skin-cyan-rgb) / 0.10), transparent 62%),
+    radial-gradient(90% 60% at 50% 100%, rgb(var(--skin-purple-rgb) / 0.08), transparent 60%),
+    var(--skin-bg-deep, #0a0a12) !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  color: var(--skin-text-main);
+}
+/* 舞台内被缩放的那一层由 JS 设置 transform；这里只保证不会触发横向滚动 */
+html.fs-active main#game-root > * {
+  backface-visibility: hidden;
+}
+
+/* 全屏里去掉画布外框的大圆角/投影（更像游戏视口） */
+html.fs-active #game-root canvas {
+  box-shadow: none !important;
+}
+/* 全屏下隐藏网页说明件（玩法帮助段落 / 简介脚注块），把空间还给游戏本体 */
+html.fs-active #game-root .help-text,
+html.fs-active #game-root > [data-fs-aux] {
+  display: none !important;
+}
+
+/* ---------- 4. 全屏 App 顶栏 ---------- */
+.fs-appbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-sizing: border-box;
+  padding:
+    calc(env(safe-area-inset-top, 0px) + 8px)
+    calc(env(safe-area-inset-right, 0px) + 12px)
+    8px
+    calc(env(safe-area-inset-left, 0px) + 12px);
+  min-height: calc(52px + env(safe-area-inset-top, 0px));
+  pointer-events: none;
+  background: rgba(8, 11, 18, 0.62);
+  background: linear-gradient(
+    to bottom,
+    color-mix(in srgb, var(--skin-bg-deep, #0a0a12) 82%, transparent) 0%,
+    color-mix(in srgb, var(--skin-bg-deep, #0a0a12) 42%, transparent) 68%,
+    transparent 100%
+  );
+  opacity: 1;
+  transition: opacity 0.35s ease;
+}
+.fs-appbar.is-idle { opacity: 0.34; }
+
+.fs-ab-btn {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex: 0 0 auto;
+  box-sizing: border-box;
+  height: 38px;
+  min-width: 38px;
+  padding: 0 12px;
+  margin: 0;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-color: color-mix(in srgb, var(--skin-text-main, #e8e8f0) 22%, transparent);
+  background: rgba(18, 20, 32, 0.62);
+  background: color-mix(in srgb, var(--skin-bg-panel, #12121f) 68%, transparent);
+  color: var(--skin-text-main, #e8e8f0);
+  font-family: var(--skin-font-body, 'Microsoft YaHei', 'PingFang SC', sans-serif);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  backdrop-filter: blur(10px) saturate(1.2);
+  -webkit-backdrop-filter: blur(10px) saturate(1.2);
+  transition: border-color 0.15s, background 0.15s, transform 0.1s, opacity 0.15s;
+}
+.fs-ab-btn:hover {
+  border-color: var(--skin-accent, #00f0ff);
+  color: var(--skin-text-main, #e8e8f0);
+}
+.fs-ab-btn:active { transform: scale(0.94); }
+.fs-ab-btn:focus-visible {
+  outline: 2px solid var(--skin-accent, #00f0ff);
+  outline-offset: 2px;
+}
+.fs-ab-btn svg {
+  display: block;
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+}
+.fs-ab-exit { padding: 0 14px 0 10px; }
+.fs-ab-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: 0 0 auto;
+  pointer-events: auto;
+}
+.fs-ab-icon { width: 38px; padding: 0; }
+
+.fs-ab-title {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 0 4px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: center;
+  font-family: var(--skin-font-body, 'Microsoft YaHei', 'PingFang SC', sans-serif);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--skin-text-main, #e8e8f0);
+  opacity: 0.92;
+  pointer-events: none;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+@media (max-width: 420px) {
+  .fs-appbar { gap: 6px; padding-left: calc(env(safe-area-inset-left, 0px) + 8px); padding-right: calc(env(safe-area-inset-right, 0px) + 8px); }
+  .fs-ab-btn { height: 36px; min-width: 36px; }
+  .fs-ab-icon { width: 36px; }
+  .fs-ab-exit { padding: 0 11px 0 8px; font-size: 12px; }
+  .fs-ab-title { font-size: 13px; }
+}
+
+/* ---------- 5. 横屏提示（竖握手机玩横版游戏时短暂出现） ---------- */
+.fs-rotate {
+  position: fixed;
+  left: 50%;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 18px);
+  transform: translateX(-50%);
+  z-index: 9650;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 88vw;
+  padding: 9px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-color: color-mix(in srgb, var(--skin-text-main, #e8e8f0) 22%, transparent);
+  background: rgba(14, 17, 28, 0.82);
+  background: color-mix(in srgb, var(--skin-bg-panel, #12121f) 86%, transparent);
+  color: var(--skin-text-main, #e8e8f0);
+  font-family: var(--skin-font-body, 'Microsoft YaHei', 'PingFang SC', sans-serif);
+  font-size: 13px;
+  line-height: 1.4;
+  white-space: nowrap;
+  pointer-events: none;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  animation: fs-rotate-in 0.25s ease both;
+}
+.fs-rotate svg { width: 18px; height: 18px; flex: 0 0 auto; animation: fs-rotate-wiggle 1.6s ease-in-out infinite; }
+@keyframes fs-rotate-in { from { opacity: 0; transform: translate(-50%, 8px); } to { opacity: 1; transform: translate(-50%, 0); } }
+@keyframes fs-rotate-wiggle { 0%, 55%, 100% { transform: rotate(0deg); } 25%, 75% { transform: rotate(90deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .fs-rotate svg { animation: none; }
+}
+
+/* ---------- 6. 全屏内的其它浮层：保证浮在舞台之上 ---------- */
+html.fs-active #arcade-toast,
+html.fs-active #arcade-fx-layer { z-index: 9700 !important; }
+html.fs-active .tut-overlay { z-index: 9800 !important; }
+/* 全屏沉浸模式：静态玩法说明留给页面浏览，不占用游戏视口 */
+html.fs-active .game-guide { display: none !important; }
+
+/* 桌面键鼠环境：全屏时隐藏屏幕方向键，把视口让给棋盘/舞台，更接近原生桌面游戏 */
+@media (min-width: 900px) {
+  html.fs-active.fs-desktop #game-root #dpad-holder,
+  html.fs-active.fs-desktop #game-root #duo-pads,
+  html.fs-active.fs-desktop #game-root .dpad-holder,
+  html.fs-active.fs-desktop #game-root .duo-pads { display: none !important; }
+}
+/* 桌面键鼠环境（含非全屏）：隐藏只给触屏用的摇杆/方向键，避免桌面端出现手机操作条 */
+html.game-fine #game-root .as-deck,
+html.game-fine #game-root #dpad-holder,
+html.game-fine #game-root #duo-pads,
+html.game-fine #game-root .duo-pads,
+html.game-fine #game-root .tk-dpad { display: none !important; }
+
+/* 全屏内的通用按钮/选项在深色舞台上的最低对比兜底（游戏自带样式优先） */
+html.fs-active #game-root .btn,
+html.fs-active #game-root .mode-btn {
+  background: rgba(255, 255, 255, .08);
+  border-color: rgba(255, 255, 255, .18);
+  color: var(--text-main);
+}
+html.fs-active #game-root .btn.green,
+html.fs-active #game-root .mode-btn.selected {
+  background: var(--neon-purple);
+  border-color: var(--neon-purple);
+  color: #0b0e18;
+}
+
+/* 两栏桌面布局（国际象棋/跳棋/扫雷）：全屏时把 1fr 右栏收成内容宽并整体居中，
+   避免 1920 宽屏把棋盘推到最右、侧栏与棋盘之间出现大片空白。 */
+@media (min-width: 1100px) {
+  html.fs-active .ch-wrap,
+  html.fs-active .ck-wrap {
+    width: max-content !important;
+    max-width: 100% !important;
+    grid-template-columns: 320px max-content !important;
+    justify-content: center;
+  }
+  /* 扫雷棋盘是按难度百分比的响应式宽度，保留 980 容器 + 1fr 列，避免 max-content 把棋盘压塌 */
+  html.fs-active .ms-wrap { width: min(980px, 100%) !important; }
+}

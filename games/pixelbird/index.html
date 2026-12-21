@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();(function(){try{if(!("serviceWorker" in navigator))return;var sw=navigator.serviceWorker,c=sw.controller;if(!c)return;var done=false;sw.addEventListener("controllerchange",function(){if(done||sw.controller===c)return;done=true;setTimeout(function(){location.reload()},50)});if(sw.getRegistration)sw.getRegistration().then(function(r){if(r&&r.update){try{var p=r.update();if(p&&p.catch)p.catch(function(){})}catch(e){}}}).catch(function(){})}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">像素穿云 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 像素穿云：点一下升一点，在管道缝隙里保持节奏，撞到就重来。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/pixelbird/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="像素穿云 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 像素穿云：点一下升一点，在管道缝隙里保持节奏，撞到就重来。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/pixelbird/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="像素穿云 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 像素穿云：点一下升一点，在管道缝隙里保持节奏，撞到就重来。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "像素穿云",
+  "url": "https://game.netcn.org/games/pixelbird/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 像素穿云：点一下升一点，在管道缝隙里保持节奏，撞到就重来。 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261221a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261221a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261221a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261221a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261221a2">
+  <style>
+    .pb-wrap { width: min(400px, 92vw); margin: 0 auto; padding: 4px 0 14px; text-align: center; }
+    .pixelbird-stage, .pb-stage { position: relative; width: 100%; }
+    .pb-canvas { display: block; width: 100%; height: auto; aspect-ratio: 400/500;
+      max-width: 100%; border-radius: 12px; touch-action: none; cursor: pointer;
+      box-shadow: var(--ui-shadow); }
+    .pb-pause { position: absolute; right: 8px; top: 8px; z-index: 6;
+      width: 44px; height: 44px; min-width: 44px; min-height: 44px;
+      border-radius: 8px; border: 1px solid rgb(var(--nc-cyan-rgb) / 0.45);
+      background: var(--nc-stage-2); color: var(--neon-cyan);
+      font-family: var(--font-pixel); font-size: 13px; cursor: pointer; }
+    .pb-pause[hidden] { display: none; }
+    .pb-overlay { position: absolute; inset: 0; z-index: 5; display: flex; flex-direction: column;
+      align-items: center; justify-content: flex-start; gap: 8px; padding: 14px 12px;
+      overflow-y: auto; overscroll-behavior: contain;
+      background: linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      border-radius: 12px; border: 1px solid rgb(var(--nc-cyan-rgb) / 0.22); box-sizing: border-box;
+      text-align: center; }
+    .pb-overlay[hidden], .pb-pause-veil[hidden] { display: none; }
+    .pb-title { font-family: var(--font-pixel); font-size: 18px; line-height: 1.4;
+      color: var(--neon-pink); text-shadow: 0 0 14px rgb(var(--nc-pink-rgb) / 0.8); letter-spacing: 1px; }
+    .pb-sub { font-size: 11px; color: var(--text-dim); line-height: 1.6; }
+    .pb-bestline { font-size: 11px; color: var(--neon-yellow); font-family: var(--font-pixel);
+      line-height: 1.6; }
+    .pb-daily { width: 100%; max-width: 330px; display: flex; flex-direction: column; gap: 2px;
+      padding: 7px 9px; border-radius: 8px; background: rgb(var(--nc-yellow-rgb) / 0.06);
+      border: 1px solid rgb(var(--nc-yellow-rgb) / 0.28); font-size: 11px; color: var(--text-dim); line-height: 1.5; }
+    .pb-daily b { color: var(--neon-yellow); font-family: var(--font-pixel); font-size: 11px; }
+    .pb-daily span { color: var(--text-main); }
+    .pb-daily em { font-style: normal; color: var(--neon-green); }
+    .pb-missions { width: 100%; max-width: 330px; display: flex; flex-direction: column; gap: 4px; }
+    .pb-task { display: flex; justify-content: space-between; align-items: center; gap: 8px;
+      padding: 5px 9px; border-radius: 6px; background: rgba(24,32,52,0.04);
+      border: 1px solid rgba(24,32,52,0.08); font-size: 11px; color: var(--text-dim); line-height: 1.4; }
+    .pb-task em { font-style: normal; color: var(--neon-cyan); font-family: var(--font-pixel); font-size: 10px; }
+    .pb-task.done { border-color: rgb(var(--nc-green-rgb) / 0.5); color: var(--neon-green); }
+    .pb-task.done em { color: var(--neon-green); }
+    .pb-btns { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 3px; }
+    .pb-btns .btn { min-height: 44px; min-width: 110px; }
+    .pb-how { font-size: 11px; color: var(--text-dim); line-height: 1.6; max-width: 320px; }
+    .pb-scorebig { display: flex; align-items: baseline; gap: 8px; font-size: 11px; color: var(--text-dim); }
+    .pb-scorebig b { font-family: var(--font-pixel); font-size: 26px; color: var(--neon-yellow);
+      text-shadow: 0 0 12px rgb(var(--nc-yellow-rgb) / 0.7); }
+    .pb-res-line { font-size: 11px; color: var(--text-dim); line-height: 1.5; }
+    .pb-medal { font-size: 11px; color: var(--neon-green); font-family: var(--font-pixel);
+      line-height: 1.5; }
+    .pb-pause-veil { position: absolute; inset: 0; z-index: 7; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 12px; padding: 18px;
+      background: var(--nc-stage-2); border-radius: 12px; text-align: center; }
+    .pb-firehud { display: flex; align-items: center; justify-content: center; gap: 8px;
+      width: fit-content; max-width: 100%; margin: 8px auto 0; padding: 3px 4px 3px 10px;
+      border-radius: 10px; border: 1px solid rgb(var(--nc-pink-rgb) / 0.3);
+      background: rgb(var(--nc-pink-rgb) / 0.08); }
+    .pb-firehud[hidden] { display: none; }
+    .pb-ammo { display: flex; gap: 4px; }
+    .pb-ammo i { display: block; width: 9px; height: 12px; border-radius: 2px;
+      background: #ff2d95; box-shadow: 0 0 6px rgb(var(--nc-pink-rgb) / 0.7); }
+    .pb-ammo i.off { background: rgba(24,32,52,0.14); box-shadow: none; }
+    .pb-fire { display: block; min-width: 96px; min-height: 44px; margin: 0;
+      padding: 0 12px; border-radius: 8px; box-sizing: border-box;
+      border: 1px solid rgb(var(--nc-pink-rgb) / 0.55); background: rgb(var(--nc-pink-rgb) / 0.14);
+      color: var(--neon-pink); font-family: var(--font-pixel); font-size: 12px;
+      letter-spacing: 1px; cursor: pointer; touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent; }
+    .pb-fire:active { background: rgb(var(--nc-pink-rgb) / 0.3); }
+    .pb-fire.empty { color: var(--text-dim); border-color: rgba(24,32,52,0.18);
+      background: rgba(24,32,52,0.04); }
+    .pb-fire:disabled { opacity: .45; cursor: default; }
+    .pb-taskbar { display: flex; flex-direction: column; gap: 4px; margin: 8px 2px 4px; }
+    .pb-taskbar .pb-task { justify-content: space-between; }
+    .pb-help { font-size: 11px; color: var(--text-dim); line-height: 1.7;
+      background: rgba(24,32,52,0.03); border-radius: 8px; padding: 8px 10px; text-align: left; }
+    @media (max-width: 420px) {
+      .pb-wrap { width: 100%; padding: 4px 6px 12px; }
+      .pb-title { font-size: 15px; }
+      .pb-overlay { padding: 10px 9px; gap: 6px; }
+      .pb-daily, .pb-missions, .pb-taskbar { max-width: 100%; }
+      .pb-btns .btn { min-width: 96px; }
+    }
+  </style>
+</head>
+<body data-game-id="pixelbird" data-game-title="像素穿云" data-best-mode="max">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">像素穿云</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">像素穿云：点一下升一点，在管道缝隙里保持节奏，撞到就重来。 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>目标</h3><p>穿过 20 对管道即通关；吃金币、完成 3 个任务、坚持更久都能拿分。</p></li><li><h3>操作</h3><p>点击 / 空格 / 触屏点按让小鸟拍翼，P 或暂停按钮可暂停。</p></li><li><h3>道具与敌人</h3><p>护盾抵挡一次敌人撞击，磁铁吸金币，减速让管道变慢。无人机、追踪鸟、投弹机出现前会有红色预警。</p></li><li><h3>每日挑战</h3><p>每局随机 3 个任务，完成立刻加 40 分；每日挑战按日期轮换，完成计入连胜。</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../catch/">接物大作战</a></li><li><a href="../bullethell/">弹幕射击</a></li><li><a href="../platformer/">平台跳跃</a></li><li><a href="../spaceshooter/">太空射击</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">Sky Hopper — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Objective</h3><p>Clear 20 pipe pairs to win; coins, 3 missions and survival time all add score.</p></li><li><h3>Controls</h3><p>Tap, Space or touch to flap. P or the pause button pauses.</p></li><li><h3>Items &amp; Enemies</h3><p>Shield blocks one enemy hit, magnet pulls coins, slow reduces speed. Drones, chasers and bombers show a red warning before entering.</p></li><li><h3>Daily Challenge</h3><p>Each run assigns 3 missions worth +40 each; the daily challenge rotates by date and counts toward your streak.</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../catch/">接物大作战</a></li><li><a href="../bullethell/">弹幕射击</a></li><li><a href="../platformer/">平台跳跃</a></li><li><a href="../spaceshooter/">太空射击</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261221a2"></script>
+  <script src="../../kit/game-storage.js?v=20261221a2"></script>
+  <script src="../../kit/game-input.js?v=20261221a2"></script>
+  <script src="../../kit/game-loop.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261221a2"></script>
+  <script src="pixelbird-i18n.js?v=20261221a2"></script>
+  <script src="../../games.js?v=20261221a2"></script>
+  <script src="../../kit/game-extras.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261221a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261221a2"></script>
+  <script src="../../kit/game-shell.js?v=20261221a2"></script>
+  <script src="pixelbird.js?v=20261221a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261221a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261221a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261221a2"></script>
+  <script src="../../shell/shell.js?v=20261221a2"></script>
+</body>
+</html>

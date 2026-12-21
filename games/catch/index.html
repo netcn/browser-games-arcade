@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();(function(){try{if(!("serviceWorker" in navigator))return;var sw=navigator.serviceWorker,c=sw.controller;if(!c)return;var done=false;sw.addEventListener("controllerchange",function(){if(done||sw.controller===c)return;done=true;setTimeout(function(){location.reload()},50)});if(sw.getRegistration)sw.getRegistration().then(function(r){if(r&&r.update){try{var p=r.update();if(p&&p.catch)p.catch(function(){})}catch(e){}}}).catch(function(){})}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-seo="title">接物大作战 · 游戏厅</title>
+  <meta name="description" content="游戏厅 · 接物大作战：左右移动篮子接住掉落的好物，炸弹和坏货要躲开。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://game.netcn.org/games/catch/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="游戏厅 · Arcade">
+  <meta property="og:title" content="接物大作战 · 游戏厅">
+  <meta property="og:description" content="游戏厅 · 接物大作战：左右移动篮子接住掉落的好物，炸弹和坏货要躲开。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta property="og:url" content="https://game.netcn.org/games/catch/">
+  <meta property="og:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="接物大作战 · 游戏厅">
+  <meta name="twitter:description" content="游戏厅 · 接物大作战：左右移动篮子接住掉落的好物，炸弹和坏货要躲开。 打开即玩，最高分记录保存在本地浏览器。">
+  <meta name="twitter:image" content="https://game.netcn.org/assets/icons/icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="游戏厅">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/press-start-2p.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/fusion-pixel-site.woff2?v=20261221a2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "接物大作战",
+  "url": "https://game.netcn.org/games/catch/",
+  "applicationCategory": "Game",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "游戏厅 · Arcade",
+    "url": "https://game.netcn.org/"
+  },
+  "description": "游戏厅 · 接物大作战：左右移动篮子接住掉落的好物，炸弹和坏货要躲开。 打开即玩，最高分记录保存在本地浏览器。"
+}
+  </script>
+  <script>window.__KIT_MANIFEST__ = {"engine":"netcn-arcade","engineVersion":"20261214a","shell":{"brand":"游戏厅","tagline":"44 款游戏","lang":"zh-CN","theme":"dark","domain":"https://game.netcn.org"},"nav":{"source":"shell","note":"本站 nav.source=shell：站群导航 + 工具按钮由 kit 注入（内容全部来自本配置，kit 零硬编码）；迁移到其他站时改本配置即可","sites":[{"to":"nav","label":"导航","url":"https://netcn.org/"},{"to":"ask","label":"科学问答","url":"https://ask.netcn.org/"},{"to":"quiz","label":"头脑体操","url":"https://quiz.netcn.org/"},{"to":"soft","label":"软件库","url":"https://soft.netcn.org/"},{"to":"tools","label":"工具箱","url":"https://tools.netcn.org/"},{"to":"res","label":"素材库","url":"https://res.netcn.org/"},{"to":"sky","label":"火烧云","url":"https://sky.netcn.org/"},{"to":"game","label":"玩游戏","url":"https://game.netcn.org/"}],"searchPlaceholder":"搜游戏（回车回大厅）","footLegal":"https://netcn.org/disclaimer/","footNote":"内容 CC BY 4.0 · 代码 MIT · netcn.org","footSite":"44 款游戏"},"assets":{"fonts":["press-start-2p.woff2","fusion-pixel-site.woff2"]}};</script>
+  <link rel="stylesheet" href="../../kit/kit.css?v=20261221a2">
+  <link rel="stylesheet" href="../../kit/pageskin.css?v=20261221a2">
+  <!-- 旧 6 层骨架/设计层（bundle 由 tools/build_css_bundle.py 重建）：顶栏、快捷条、菜单舞台样式依赖 -->
+  <link rel="stylesheet" href="../../assets/css/game-core.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/game-ui.css?v=20261221a2">
+  <link rel="stylesheet" href="../../assets/css/menu-vignette.css?v=20261221a2">
+  <!-- 站群壳层 b1（须在旧 bundle 之后，覆盖 bundle 内嵌的旧 netcn-shell 副本） -->
+  <link rel="stylesheet" href="../../shell/netcn-shell.css?v=20261221a2">
+  <!-- App 全屏模式（html.fs-active 时生效）：隐藏站点壳层 / 铺满视口 / 悬浮工具条 -->
+  <link rel="stylesheet" href="../../kit/appshell.css?v=20261221a2">
+  <style>
+    .catch-wrap{width:min(420px,92vw);margin:0 auto;padding-top:16px;text-align:center;}
+    .ct-hud{
+      display:grid;grid-template-columns:repeat(5,1fr);gap:3px;
+      margin:0 0 6px;padding:7px 4px;border:1px solid rgb(var(--nc-cyan-rgb) / 0.18);
+      border-radius:10px;background:rgba(24,32,52,0.035);
+    }
+    .ct-item{display:flex;flex-direction:column;gap:2px;min-width:0;}
+    .ct-lab{font-size: 10px;letter-spacing:.06em;color:var(--text-dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+    .ct-val{font-family:var(--font-pixel);font-size:11px;color:var(--neon-cyan);text-shadow:0 0 6px rgb(var(--nc-cyan-rgb) / 0.5);white-space:nowrap;overflow:hidden;}
+    .ct-val.gold{color:var(--neon-yellow);text-shadow:0 0 6px rgb(var(--nc-yellow-rgb) / 0.5);}
+    .ct-val.warn{color:var(--neon-pink);text-shadow:0 0 6px rgb(var(--nc-pink-rgb) / 0.6);}
+    .ct-meta{display:flex;justify-content:space-between;gap:8px;font-size: 11px;color:var(--text-dim);margin:0 2px 6px;}
+    .ct-meta b{color:var(--neon-purple);font-weight:400;}
+    .ct-buffs{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin:0 2px 6px;}
+    .ct-buff{display:inline-flex;align-items:center;gap:4px;padding:3px 8px;border-radius:999px;
+      font-size: 10px;color:var(--c,#fff);border:1px solid var(--c);background:rgba(24,32,52,0.05);}
+    .ct-buff i{width:6px;height:6px;border-radius:50%;background:var(--c);box-shadow:0 0 7px var(--c);}
+    .ct-miss{display:flex;flex-direction:column;gap:2px;margin:0 2px 6px;text-align:left;font-size: 11px;line-height:1.55;}
+    .ct-miss-row{display:flex;align-items:center;gap:5px;color:var(--text-dim);}
+    .ct-miss-row .ico{width:12px;flex:0 0 12px;text-align:center;font-family:var(--font-pixel);font-size: 10px;color:rgba(24,32,52,0.32);}
+    .ct-miss-row.done{color:var(--neon-green);text-shadow:0 0 8px rgb(var(--nc-green-rgb) / 0.35);}
+    .ct-miss-row.done .ico{color:var(--neon-green);}
+    .ct-miss-row.fail{color:rgba(255,92,122,0.85);}
+    .ct-miss-row.fail .ico{color:var(--neon-pink);}
+    .ct-miss-prog{margin-left:auto;font-family:var(--font-pixel);font-size: 9.5px;opacity:.85;white-space:nowrap;}
+    .ct-miss-res{margin-top:7px;font-size: 11px;letter-spacing:.04em;color:var(--neon-cyan);text-align:left;}
+    .ct-lb{margin-top:8px;padding-top:7px;border-top:1px solid rgb(var(--nc-cyan-rgb) / 0.16);text-align:left;}
+    .ct-lb-title{font-size: 10px;letter-spacing:.08em;color:var(--text-dim);margin-bottom:4px;}
+    .ct-lb-row{display:flex;align-items:center;gap:6px;padding:1px 5px;border-radius:5px;font-size: 11px;line-height:1.75;}
+    .ct-lb-row .rk{width:14px;flex:0 0 14px;font-family:var(--font-pixel);font-size: 10px;color:var(--neon-purple);}
+    .ct-lb-row .sc{font-family:var(--font-pixel);font-size: 11px;color:var(--neon-yellow);}
+    .ct-lb-row .dt{margin-left:auto;font-size: 10px;color:var(--text-dim);white-space:nowrap;}
+    .ct-lb-row.cur{background:rgb(var(--nc-green-rgb) / 0.12);box-shadow:inset 0 0 0 1px rgb(var(--nc-green-rgb) / 0.35);}
+    .ct-lb-row.cur .sc{color:var(--neon-green);}
+    .ct-lb-empty{font-size: 11px;color:var(--text-dim);}
+    .ct-stage{position:relative;border-radius:14px;overflow:hidden;background:var(--nc-stage-2);
+      box-shadow: var(--ui-shadow);}
+    .ct-stage canvas{display:block;width:100%;height:auto;max-width:100%;margin:0 auto;touch-action:none;background:var(--nc-stage-2);}
+    .ct-stage.fx-shake{animation:fxshake .4s ease;}
+    .ct-pause{
+      position:absolute;top:8px;right:8px;z-index:7;
+      width:48px;height:48px;min-width:48px;min-height:48px;
+      display:inline-flex;align-items:center;justify-content:center;
+      font-size:19px;line-height:1;cursor:pointer;
+      color:var(--neon-cyan);background: var(--nc-stage-2);
+      border:2px solid rgb(var(--nc-cyan-rgb) / 0.65);border-radius:10px;
+      box-shadow: var(--ui-shadow);
+      -webkit-tap-highlight-color:transparent;
+    }
+    .ct-pause-ic{position:relative;display:block;width:14px;height:16px;}
+    .ct-pause-ic::before,.ct-pause-ic::after{content:"";position:absolute;top:0;width:4px;height:16px;border-radius:1px;background:var(--neon-cyan);}
+    .ct-pause-ic::before{left:0;}
+    .ct-pause-ic::after{right:0;}
+    .ct-life{display:inline-block;width:12px;height:11px;margin:0 2px;vertical-align:-1px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 11'%3E%3Cpath d='M6,10.2C3.2,7.6,.6,5.6,.6,3.2C.6,1.4,2,.2,3.6,.2C4.6,.2,5.4,.8,6,1.6C6.6,.8,7.4,.2,8.4,.2C10,.2,11.4,1.4,11.4,3.2C11.4,5.6,8.8,7.6,6,10.2Z' fill='%23ff2d95'/%3E%3C/svg%3E") center/contain no-repeat;filter:drop-shadow(0 0 3px rgb(var(--nc-pink-rgb) / .55));}
+    .ct-move{display:flex;align-items:center;justify-content:center;padding:0;}
+    .ct-move::before{content:"";display:block;width:0;height:0;border-top:9px solid transparent;border-bottom:9px solid transparent;}
+    #ct-left::before{border-right:13px solid currentColor;}
+    #ct-right::before{border-left:13px solid currentColor;}
+    .ct-pause:active{transform:scale(0.94);background:rgb(var(--nc-cyan-rgb) / 0.18);}
+    .ct-pause[hidden]{display:none;}
+    .ct-ov{
+      position:absolute;inset:0;z-index:8;display:flex;align-items:center;justify-content:center;
+      padding:12px;background: color-mix(in srgb, var(--nc-stage) 38%, transparent);backdrop-filter:blur(2px) saturate(1.08);-webkit-backdrop-filter:blur(2px) saturate(1.08);
+    }
+    .ct-ov[hidden]{display:none;}
+    .ct-card{
+      width:min(320px,100%);padding:16px 14px;border-radius:14px;
+      background:linear-gradient(160deg,var(--nc-stage),var(--nc-stage-2));
+      border:1px solid rgb(var(--nc-cyan-rgb) / 0.3);
+      box-shadow:0 14px 38px rgba(0,0,0,0.6),inset 0 1px 0 rgba(24,32,52,0.06);
+    }
+    .ct-card h2{
+      font-family:var(--font-pixel);font-size:14px;line-height:1.55;letter-spacing:.5px;
+      color:var(--neon-pink);text-shadow:0 0 12px rgb(var(--nc-pink-rgb) / 0.75);margin-bottom:6px;
+    }
+    .ct-card h2.win{color:var(--neon-green);text-shadow:0 0 12px rgb(var(--nc-green-rgb) / 0.7);}
+    .ct-card p{font-size:11px;line-height:1.7;color:var(--text-dim);}
+    .ct-diffs{display:flex;flex-direction:column;gap:8px;margin-top:12px;}
+    .ct-diff{
+      display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+      width:100%;min-height:52px;padding:6px 10px;cursor:pointer;
+      font-family:var(--font-pixel);font-size:12px;color:var(--neon-purple);
+      background:rgba(24,32,52,0.045);border:1px solid rgb(var(--nc-purple-rgb) / 0.45);
+      border-radius:10px;transition:background .15s,color .15s,box-shadow .15s;
+    }
+    .ct-diff small{font-family:var(--font-body);font-size: 11px;color:var(--text-dim);line-height:1.5;}
+    .ct-diff:hover,.ct-diff:focus-visible{background:rgb(var(--nc-purple-rgb) / 0.2);color:var(--text-main);box-shadow:0 0 14px rgb(var(--nc-purple-rgb) / 0.35);}
+    .ct-diff:active{transform:scale(0.97);}
+    .ct-btns{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:12px;}
+    .ct-btns .btn{min-height:44px;padding:10px 14px;font-size:11px;}
+    .ct-stats{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:10px 0 2px;}
+    .ct-stat{padding:6px 8px;border-radius:8px;background:rgba(24,32,52,0.05);font-size: 10px;color:var(--text-dim);text-align:left;}
+    .ct-stat b{display:block;margin-top:3px;font-family:var(--font-pixel);font-size:12px;color:var(--neon-yellow);}
+    .ct-record{min-height:16px;margin-top:7px;font-size:11px;color:var(--neon-green);text-shadow:0 0 8px rgb(var(--nc-green-rgb) / 0.55);}
+    .ct-touch{display:flex;gap:10px;margin:9px 0 0;}
+    .ct-touch .btn{flex:1;min-height:56px;font-size:18px;font-family:var(--font-pixel);touch-action:none;padding:0;}
+    .ct-touch .btn.on{background:rgb(var(--nc-cyan-rgb) / 0.22);}
+    .ct-hint{font-size:11px;color:var(--text-dim);line-height:1.6;margin:7px 0 0;}
+    .ct-help{font-size:12px;color:var(--text-dim);line-height:1.8;margin-top:10px;text-align:left;
+      background:rgba(24,32,52,0.04);border-radius:8px;padding:10px 12px;}
+    @media (max-width:400px){
+      .ct-lab{font-size: 9.5px;letter-spacing:0;}
+      .ct-val{font-size: 11px;}
+      .ct-card h2{font-size:13px;}
+      .ct-card{padding:14px 11px;}
+      .ct-btns .btn{padding:10px 10px;font-size: 11px;}
+    }
+  </style>
+</head>
+<body data-game-id="catch" data-game-title="接物大作战" data-best-mode="max">
+  <a class="nc-skip" href="#game-root">跳到主要内容</a>
+  <!-- 静态 h1 供无 JS/爬虫读取；nav/footer 由 kit.js 运行时从内联 manifest + 注册表注入 -->
+  <h1 class="seo-h1">接物大作战</h1>
+  <main id="game-root"></main>
+  <section class="game-guide" id="guide">
+    <div class="gg-zh" lang="zh-CN">
+      <h2>玩法与操作</h2>
+      <p class="gg-lead">接物大作战：左右移动篮子接住掉落的好物，炸弹和坏货要躲开。 打开即玩，无需下载；最高分记录保存在本地浏览器。下面是本作的玩法与操作要点（与游戏内教程一致）。</p>
+      <ol class="gg-steps"><li><h3>目标</h3><p>在限时内接住下落好物，先达到目标分即获胜</p></li><li><h3>操作</h3><p>←→ / AD 移动篮子，也可拖动篮子或按左右大按钮；P 或 Esc 暂停</p></li><li><h3>注意</h3><p>金币 +10、宝石 +30、时钟 +20 并加 2 秒；连续接住有连击加成。接到炸弹或漏接好物会掉一条命</p></li><li><h3>增益与 Boss</h3><p>接住磁铁（5 秒吸附）、冻结（4 秒减速）、双倍（8 秒得分翻倍）。每 3 级出现 Boss 波，用接到的关键道具削减它的血量，撑住或击破都有大额奖励；每局还有 3 个随机任务可拿额外分。</p></li></ol>
+      <div class="gg-extra">
+        <h3>打开、全屏与记录</h3>
+        <p>点击游戏页右上角或游戏内的「全屏」按钮进入沉浸模式，画布会铺满浏览器视口；按 Esc 或「退出全屏」即可返回。手机端可直接触控操作，部分游戏在竖屏或横屏下的布局不同，请按画面提示调整。成绩与设置只保存在本机浏览器中，无需注册或登录。</p>
+        <h3>同类游戏</h3><ul class="gg-related"><li><a href="../pixelbird/">像素穿云</a></li><li><a href="../bullethell/">弹幕射击</a></li><li><a href="../platformer/">平台跳跃</a></li><li><a href="../spaceshooter/">太空射击</a></li></ul>
+      </div>
+    </div>
+    <div class="gg-en" lang="en">
+      <h2>How to Play &amp; Controls</h2>
+      <p class="gg-lead">Catch &amp; Collect — play instantly in your browser, no download needed; your best score is stored locally. Below are the key rules and controls, matching the in-game tutorial.</p>
+      <ol class="gg-steps"><li><h3>Objective</h3><p>Catch falling goodies before time runs out — reach the target score to win</p></li><li><h3>Controls</h3><p>Move with ←→ / AD, drag the basket or tap the big arrows; P or Esc to pause</p></li><li><h3>Watch Out</h3><p>Coin +10, gem +30, clock +20 &amp; +2s; consecutive catches build a combo. A bomb or a missed goodie costs a life</p></li><li><h3>Power-ups &amp; Boss</h3><p>Catch Magnet (5s pull), Freeze (4s slow) and Double (8s score x2). Every 3 levels a Boss wave appears — catch key items to drain its HP; surviving or defeating it pays a big bonus. Each run also rolls 3 missions for extra points.</p></li></ol>
+      <div class="gg-extra">
+        <h3>Launch, fullscreen &amp; records</h3>
+        <p>Use the Fullscreen button at the top-right of the page or inside the game to enter immersive mode; the stage fills the viewport. Press Esc or Exit Fullscreen to return. Touch controls are supported on phones; some games play best in a particular orientation. Scores and settings stay in this browser — no sign-up required.</p>
+        <h3>More in this category</h3><ul class="gg-related"><li><a href="../pixelbird/">像素穿云</a></li><li><a href="../bullethell/">弹幕射击</a></li><li><a href="../platformer/">平台跳跃</a></li><li><a href="../spaceshooter/">太空射击</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <script src="../../kit/kit.js?v=20261221a2"></script>
+  <script src="../../kit/game-storage.js?v=20261221a2"></script>
+  <script src="../../kit/game-input.js?v=20261221a2"></script>
+  <script src="../../kit/game-loop.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-dict.js?v=20261221a2"></script>
+  <script src="catch-i18n.js?v=20261221a2"></script>
+  <script src="../../games.js?v=20261221a2"></script>
+  <script src="../../kit/game-extras.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-extra.js?v=20261221a2"></script>
+  <script src="../../kit/game-i18n-live.js?v=20261221a2"></script>
+  <script src="../../kit/game-canvas.js?v=20261221a2"></script>
+  <script src="../../kit/game-shell.js?v=20261221a2"></script>
+  <script src="catch.js?v=20261221a2"></script>
+  <script src="../../kit/game-fullscreen.js?v=20261221a2"></script>
+  <script src="../../kit/game-pwa.js?v=20261221a2"></script>
+  <script src="../../kit/game-family-bridge.js?v=20261221a2"></script>
+  <script src="../../shell/shell.js?v=20261221a2"></script>
+</body>
+</html>

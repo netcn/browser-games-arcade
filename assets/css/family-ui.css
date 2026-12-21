@@ -1,0 +1,589 @@
+/* ============================================================
+   family-ui.css — 53 个游戏内页共用的一整套 UI
+   ------------------------------------------------------------
+   设计原则：
+   1) 页面框架（顶栏 / 游戏工具条 / 页脚 / 按钮 / 卡片 / 浮层 /
+      字体 / 圆角 / 边框）全部复用全站 netcn-ui.css 的纸感 tokens，
+      不再有街机霓虹第二套视觉语言。
+   2) 游戏画面本身装进一张统一规格的「舞台卡片」：画布由游戏自行绘制，
+      舞台底色/边框/文字亮度随全站明暗一起切换。
+   3) 53 页只靠这一个文件 + netcn-ui.css 换肤，不在单页里写特例。
+   加载顺序（2026-11-12 起）：assets/css/game-core.css → game-ui.css
+   两个 bundle 由 tools/build_css_bundle.py 从 6 个源文件按原顺序生成，
+   顺序语义不变；首页 / 404 仍直接引用源文件。
+   ============================================================ */
+
+/* ---------- 1. 站点主色：与游戏厅首页保持一致 ---------- */
+:root { --ui-ac-site: #7c5cff; }
+
+/* ---------- 2. 把游戏旧变量接到全站 token / 舞台 token ----------
+   游戏页内联 <style> 大量使用 --neon-* / --text-* / --bg-*，
+   这里一次性重定义，53 页自动换肤；明暗只由 html.dark /
+   html[data-theme] 驱动，与其余四站同一个开关。 */
+:root,
+html[data-theme="light"] {
+  /* 纸感舞台（2026-11-11）：浅色主题下是白色卡片，与全站 --ui-* 同源；
+     深色主题下是深灰卡片。两者都不再有霓虹底/扫描线/发光。 */
+  --nc-stage: #ffffff;
+  --nc-stage-2: #f4f6fa;
+  --nc-stage-line: rgba(24, 32, 52, .12);
+  --bg-deep: var(--ui-bg, #fafbfc);
+  --bg-panel: var(--nc-stage-2);
+  --bg-panel-2: #e9ecf4;
+  --text-main: #1b2030;
+  --text-dim: #5b6478;
+  --card-border: var(--nc-stage-line);
+  --neon-cyan: #6a4fd0;
+  --neon-purple: #7c5cff;
+  --neon-pink: #cf4f87;
+  --neon-green: #16855c;
+  --neon-yellow: #9c6b12;
+  --neon-orange: #bd6120;
+  /* 53 页内联 CSS 里的硬编码霓虹 rgba 统一改写成 rgb(var(--nc-*-rgb) / a)，
+     明暗两态自动跟随，不再需要逐页写第二套颜色。 */
+  --nc-cyan-rgb: 106 79 208;
+  --nc-purple-rgb: 124 92 255;
+  --nc-pink-rgb: 207 79 135;
+  --nc-green-rgb: 22 133 92;
+  --nc-yellow-rgb: 156 107 18;
+  --nc-orange-rgb: 189 97 32;
+  --accent: var(--ui-ac, #7c5cff);
+  --on-accent: #fff;
+  --font-pixel: var(--ui-font);
+  --font-body: var(--ui-font);
+  --radius: var(--ui-r-card, 12px);
+}
+html.dark,
+html[data-theme="dark"],
+.dark {
+  --nc-stage: #1b2130;
+  --nc-stage-2: #232c3e;
+  --nc-stage-line: rgba(255, 255, 255, .12);
+  --bg-deep: #121821;
+  --bg-panel: var(--nc-stage-2);
+  --bg-panel-2: #2b3549;
+  --text-main: #eef1f7;
+  --text-dim: #b2bdd0;
+  --neon-cyan: #c0a8ff;
+  --neon-purple: #cbb8ff;
+  --neon-pink: #f7a8c6;
+  --neon-green: #86e3bb;
+  --neon-yellow: #f0cc7c;
+  --neon-orange: #f7b884;
+  --nc-cyan-rgb: 192 168 255;
+  --nc-purple-rgb: 203 184 255;
+  --nc-pink-rgb: 247 168 198;
+  --nc-green-rgb: 134 227 187;
+  --nc-yellow-rgb: 240 204 124;
+  --nc-orange-rgb: 247 184 132;
+}
+
+/* ---------- 3. 清掉街机氛围：扫描线 / 光晕 / 像素字 / 发光 ---------- */
+body::before, body::after { display: none !important; }
+#game-root, #game-root *, #game-root *::before, #game-root *::after,
+.shell-header, .shell-header *, .shell-header *::before, .shell-header *::after,
+[class$="-overlay"], [class$="-overlay"] *,
+.game-overlay, .game-overlay *,
+.tut-overlay, .tut-overlay *,
+.search-overlay, .search-overlay *,
+.toast-item {
+  font-family: var(--ui-font) !important;
+  text-shadow: none !important;
+}
+/* body 也可能被 theme.css 的 [class$="-overlay"] 误命中（game-phase-overlay），
+   这里把它复位成全站纸感，避免结算时整页突然变黑。 */
+body[class$="-overlay"], body.game-overlay, body.overlay {
+  background: var(--ui-bg) !important;
+  color: var(--ui-ink) !important;
+  position: static !important;
+  inset: auto !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  justify-content: flex-start !important;
+  padding: 0 !important;
+  gap: 0 !important;
+}
+
+/* ---------- 4. 游戏舞台：一张规格统一的卡片，嵌在纸感页面里 ---------- */
+main#game-root {
+  position: relative;
+  z-index: 1;
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  width: auto !important;
+  box-sizing: border-box !important;
+  max-width: 960px !important;
+  margin: 16px auto 28px !important;
+  padding: 18px var(--ui-gutter) 24px !important;
+  flex: 0 1 auto !important;
+  background: var(--nc-stage) !important;
+  background-image: none !important;
+  color: var(--text-main) !important;
+  border: 1px solid var(--ui-line) !important;
+  border-radius: var(--ui-r-lg, 14px) !important;
+  box-shadow: var(--ui-shadow-up) !important;
+  scroll-margin-top: 60px;
+}
+/* 画布置于纸感舞台：外框/底色跟随主题，绘制内容由游戏自绘 */
+canvas {
+  background: var(--nc-stage-2) !important;
+  border-color: var(--nc-stage-line) !important;
+  border-radius: var(--ui-r-card, 12px) !important;
+  outline: 1px solid var(--nc-stage-line);
+  box-shadow: var(--ui-shadow) !important;
+}
+
+/* ---------- 5. 游戏工具条：与全站顶栏同一套纸感 ---------- */
+.shell-header {
+  position: relative !important;
+  top: auto !important;
+  /* 开局 / 结算浮层（body 级 fixed，z 60~90）不能盖住共享工具条，
+     否则「玩法 / 重开 / BEST / 全屏」在弹层期间全部点不到。
+     200 仍低于 extras.js 的全局弹层（9800），那些弹层照常覆盖。 */
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: 100% !important;
+  box-sizing: border-box !important;
+  padding: 7px var(--ui-pad) !important;
+  margin: 0 !important;
+  background: var(--ui-card) !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--ui-line) !important;
+  border-radius: 0 !important;
+  color: var(--ui-ink2);
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+.shell-title {
+  font-family: var(--ui-font) !important;
+  font-size: 15px !important;
+  font-weight: 800;
+  color: var(--ui-ink) !important;
+  text-shadow: none !important;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.shell-back, .shell-help, .shell-restart, .shell-fs, .shell-more-btn, .shell-best {
+  font-family: var(--ui-font) !important;
+  font-size: 12px !important;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--ui-ink2) !important;
+  background: var(--ui-card) !important;
+  border: 1px solid var(--ui-line) !important;
+  border-radius: var(--ui-r-pill, 999px) !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+  padding: 6px 13px !important;
+  min-height: 34px;
+  transition: color .16s, border-color .16s, background .16s;
+}
+.shell-back:hover, .shell-help:hover, .shell-restart:hover,
+.shell-fs:hover, .shell-more-btn:hover {
+  color: var(--ui-ac) !important;
+  border-color: var(--ui-ac) !important;
+  background: var(--ui-ac-soft) !important;
+  text-shadow: none !important;
+}
+.shell-best {
+  font-size: 11px !important;
+  color: var(--ui-ink3) !important;
+  background: var(--ui-surface) !important;
+  border-style: solid !important;
+}
+.shell-fs .ui-ic { background-color: currentColor; }
+.shell-more-panel {
+  background: var(--ui-card) !important;
+  border: 1px solid var(--ui-line) !important;
+  border-radius: var(--ui-r-card, 12px) !important;
+  box-shadow: var(--ui-shadow-up) !important;
+  padding: 8px !important;
+}
+.shell-more-panel .shell-help,
+.shell-more-panel .shell-restart,
+.shell-more-panel .shell-fs {
+  background: var(--ui-card) !important;
+  color: var(--ui-ink2) !important;
+  border-color: var(--ui-line) !important;
+}
+
+/* ---------- 6. 快捷图标条：并入工具条的家族胶囊按钮 ---------- */
+#arcade-quickbar { gap: 5px; }
+#arcade-quickbar .qb-btn {
+  width: 34px !important;
+  height: 34px !important;
+  min-width: 34px !important;
+  min-height: 34px !important;
+  color: var(--ui-ink2) !important;
+  background: var(--ui-card) !important;
+  border: 1px solid var(--ui-line) !important;
+  border-radius: var(--ui-r-pill, 999px) !important;
+  box-shadow: none !important;
+  font-family: var(--ui-font) !important;
+}
+#arcade-quickbar .qb-btn:hover {
+  color: var(--ui-ac) !important;
+  border-color: var(--ui-ac) !important;
+  background: var(--ui-ac-soft) !important;
+}
+#arcade-quickbar .qb-btn::before { background-color: var(--ui-ac) !important; }
+#arcade-quickbar .qb-btn .qb-tip,
+.qb-btn .qb-tip {
+  background: var(--ui-card) !important;
+  color: var(--ui-ink2) !important;
+  border: 1px solid var(--ui-line) !important;
+  border-radius: 8px !important;
+  font-family: var(--ui-font) !important;
+}
+body:not(.has-nav) #arcade-quickbar {
+  position: static !important;
+  top: auto !important; left: auto !important;
+  transform: none !important;
+  margin-left: auto;
+}
+body:not(.has-nav) .qb-btn {
+  background: var(--ui-card) !important;
+  border: 1px solid var(--ui-line) !important;
+  box-shadow: none !important;
+  border-radius: var(--ui-r-pill, 999px) !important;
+}
+/* 顶栏已有明暗 / 中英 / 搜索；游戏快捷条里的重复项与背景乐开关不再显示 */
+
+/* ---------- 7. 通用组件：按钮 / 卡片 / 徽章 / 输入 / 胶囊 ---------- */
+.btn, button.btn, .nc-btn {
+  font-family: var(--ui-font) !important;
+  border-radius: var(--ui-r, 10px) !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+  font-weight: 700;
+}
+.btn:hover, button.btn:hover {
+  background: var(--ui-ac-soft) !important;
+  color: var(--ui-ac) !important;
+  border-color: var(--ui-ac) !important;
+  text-shadow: none !important;
+}
+.btn.pink:hover, .btn.green:hover, .btn.yellow:hover, .btn.purple:hover {
+  background: var(--ui-ac-soft) !important;
+  color: var(--ui-ac) !important;
+  border-color: var(--ui-ac) !important;
+}
+.card, .grid-board, .recent-card {
+  background: var(--bg-panel) !important;
+  border: 1px solid var(--nc-stage-line) !important;
+  border-radius: var(--ui-r-card, 12px) !important;
+  box-shadow: var(--ui-shadow) !important;
+  color: var(--text-main) !important;
+}
+.card.hoverable:hover {
+  border-color: var(--ui-ac) !important;
+  box-shadow: var(--ui-shadow-up) !important;
+  transform: translateY(-2px);
+}
+.badge {
+  font-family: var(--ui-font) !important;
+  background: var(--ui-surface) !important;
+  border-color: var(--ui-line) !important;
+  color: var(--ui-ink2) !important;
+  border-radius: var(--ui-r-pill, 999px) !important;
+}
+.badge.best { color: var(--neon-yellow) !important; }
+.mode-btn, .dpad-btn {
+  font-family: var(--ui-font) !important;
+  background: var(--ui-card) !important;
+  color: var(--ui-ink2) !important;
+  border: 1px solid var(--ui-line) !important;
+  border-radius: var(--ui-r, 10px) !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+  font-weight: 600;
+}
+.chip {
+  font-family: var(--ui-font) !important;
+  background: var(--ui-card) !important;
+  color: var(--ui-ink2) !important;
+  border: 1px solid var(--ui-line) !important;
+  border-radius: var(--ui-r-pill, 999px) !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+  font-weight: 600;
+}
+.mode-btn:hover, .chip:hover, .dpad-btn:hover {
+  color: var(--ui-ac) !important;
+  border-color: var(--ui-ac) !important;
+  background: var(--ui-ac-soft) !important;
+}
+.mode-btn.selected, .mode-btn.active, .chip.active, .chip.on {
+  background: var(--ui-ac) !important;
+  color: #fff !important;
+  border-color: var(--ui-ac) !important;
+  box-shadow: none !important;
+}
+.dpad-btn:active { background: var(--ui-ac) !important; color: #fff !important; }
+input[type="search"], input[type="text"], input[type="number"], select, .search-input {
+  font-family: var(--ui-font) !important;
+  background: var(--ui-card) !important;
+  color: var(--ui-ink) !important;
+  border: 1px solid var(--ui-line) !important;
+  border-radius: var(--ui-r, 10px) !important;
+  box-shadow: none !important;
+}
+
+/* ---------- 8. 通用文字 / 数据 / 帮助区 ---------- */
+.game-message, .game-stats, .help-text, .stat-value {
+  color: var(--text-dim) !important;
+  text-shadow: none !important;
+}
+.game-message, .game-stats .stat-value {
+  font-family: var(--ui-font) !important;
+  color: var(--neon-cyan) !important;
+}
+.game-canvas {
+  background: var(--nc-stage-2) !important;
+  border-color: var(--nc-stage-line) !important;
+  border-radius: var(--ui-r-card, 12px) !important;
+  box-shadow: var(--ui-shadow) !important;
+}
+/* 纸感化：游戏内联样式里的霓虹发光与彩色描边光晕，在纸底上一律收敛 */
+#game-root [class*="-hud"], #game-root [class*="-panel"],
+#game-root [class*="-stage"], #game-root [class*="-card"],
+#game-root [class*="-board"], #game-root [class*="-info"],
+#game-root [class*="-btn"], #game-root [class*="-cell"] {
+  text-shadow: none !important;
+}
+#game-root [class*="-hud"], #game-root [class*="-panel"],
+#game-root [class*="-stage"], #game-root [class*="-board"] {
+  filter: none !important;
+}
+.skip-link {
+  background: var(--ui-card) !important;
+  color: var(--ui-ink) !important;
+  border: 1px solid var(--ui-line) !important;
+  border-radius: 8px !important;
+  font-family: var(--ui-font) !important;
+}
+
+/* ---------- 9. 浮层：教程 / 搜索 / 结算 / Toast ---------- */
+[class$="-overlay"], .game-overlay, .overlay, .tut-overlay, .search-overlay {
+  background: var(--ui-bg) !important;
+  color: var(--ui-ink) !important;
+  font-family: var(--ui-font) !important;
+}
+/* 舞台内的游戏结算浮层是「盖在画布上」的，家族卡片式样 */
+#game-root [class$="-overlay"], #game-root .game-overlay {
+  background: color-mix(in srgb, var(--nc-stage) 88%, transparent) !important;
+  -webkit-backdrop-filter: blur(9px) saturate(1.05);
+  backdrop-filter: blur(9px) saturate(1.05);
+  color: var(--text-main) !important;
+}
+[class$="-overlay"] h2, .game-overlay h2, .overlay h2 {
+  font-family: var(--ui-font) !important;
+  letter-spacing: 0;
+  color: var(--ui-ink);
+}
+[class$="-overlay"] p, .game-overlay p, .overlay p { color: var(--ui-ink2); }
+.tut-modal, .search-box {
+  background: var(--ui-card) !important;
+  border: 1px solid var(--ui-line) !important;
+  border-radius: var(--ui-r-lg, 14px) !important;
+  box-shadow: var(--ui-shadow-up) !important;
+  font-family: var(--ui-font) !important;
+}
+.tut-title, .search-head, .search-group {
+  font-family: var(--ui-font) !important;
+  color: var(--ui-ink) !important;
+}
+.tut-list li { border-bottom: 1px solid var(--ui-line) !important; color: var(--ui-ink2) !important; }
+.tut-list li b { color: var(--ui-ink) !important; }
+.search-item, .search-hint, .search-empty { color: var(--ui-ink2) !important; }
+.toast-item {
+  background: var(--ui-card) !important;
+  border: 1px solid var(--ui-line) !important;
+  color: var(--ui-ink) !important;
+  border-radius: var(--ui-r, 10px) !important;
+  box-shadow: var(--ui-shadow-up) !important;
+  font-family: var(--ui-font) !important;
+}
+.toast-item.win { color: #2f9e6b !important; border-color: #2f9e6b !important; }
+.toast-item.warn { color: #b58412 !important; border-color: #b58412 !important; }
+
+/* ---------- 10. 顺手完善：全站一致的减弱动效偏好 ----------
+   45 个游戏页此前没有 prefers-reduced-motion 处理，这里一处覆盖 53 页；
+   只收敛动画时长，不改游戏逻辑与计时器。 */
+@media (prefers-reduced-motion: reduce) {
+  #game-root *, #game-root *::before, #game-root *::after,
+  .shell-header *, .shell-header *::before, .shell-header *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ---------- 11. 响应式：手机 / 平板 / 横屏统一节奏 ----------
+   2026-11-18 移动端重构：
+   · 手机上把舞台贴到屏幕边缘，把宽度和高度还给游戏本体；
+   · 工具条收薄，快捷图标条缩到 36px，标题不再被挤成两行；
+   · 平板放宽舞台上限，画布类游戏有更大的绘制区；
+   · 底部固定 Tab 的高度进 token，内容与浮层统一避让；
+   · 8~10px 的迷你标签统一抬到 10.5px 可读下限。 */
+:root {
+  --nc-safe-t: env(safe-area-inset-top, 0px);
+  --nc-safe-b: env(safe-area-inset-bottom, 0px);
+  --nc-tabbar-h: 62px;
+}
+
+/* 舞台表面：从纯色改为极轻的上光渐变，画布/卡片不再像贴在白纸上 */
+main#game-root {
+  background:
+    radial-gradient(120% 55% at 50% -8%, rgb(var(--nc-cyan-rgb) / .07), transparent 62%),
+    linear-gradient(180deg, var(--nc-stage) 0%, color-mix(in srgb, var(--nc-stage) 93%, var(--nc-stage-2)) 100%) !important;
+}
+html.dark main#game-root,
+html[data-theme="dark"] main#game-root {
+  background:
+    radial-gradient(120% 55% at 50% -8%, rgb(var(--nc-cyan-rgb) / .10), transparent 62%),
+    linear-gradient(180deg, var(--nc-stage) 0%, color-mix(in srgb, var(--nc-stage) 90%, #0b0f16) 100%) !important;
+}
+canvas {
+  border: 1px solid var(--nc-stage-line) !important;
+  box-shadow:
+    0 8px 24px rgba(16, 24, 40, .10),
+    inset 0 1px 0 rgba(255, 255, 255, .04) !important;
+}
+html.dark canvas, html[data-theme="dark"] canvas {
+  box-shadow: 0 10px 28px rgba(0, 0, 0, .38), inset 0 1px 0 rgba(255, 255, 255, .05) !important;
+}
+
+/* 平板 / 窄桌面：舞台上限从 960 提到 1000，内边距更从容 */
+@media (min-width: 641px) and (max-width: 1100px) {
+  main#game-root {
+    max-width: 1000px !important;
+    margin: 16px auto 24px !important;
+    padding: 18px 18px 22px !important;
+  }
+}
+
+/* 平板/桌面：舞台实际宽度锁到 720，避免内容按手机宽度缩成一条 */
+@media (min-width: 641px) {
+  main#game-root {
+    width: min(720px, calc(100% - 32px)) !important;
+  }
+}
+
+/* 手机：全面贴边 + 工具条收薄 */
+@media (max-width: 640px) {
+  /* 页面级横向滚动一律禁用：棋盘/牌桌需要横移时由内部容器自己滚 */
+  html, body { overflow-x: hidden !important; max-width: 100% !important; }
+  main#game-root {
+    margin: 8px 6px 12px !important;
+    padding: 12px 9px calc(14px + var(--nc-safe-b)) !important;
+    border-radius: 16px !important;
+    box-shadow: 0 2px 10px rgba(16, 24, 40, .06) !important;
+  }
+  .shell-header {
+    padding: 4px 8px !important;
+    gap: 5px !important;
+  }
+  .shell-title { font-size: 13.5px !important; }
+  .shell-back, .shell-help, .shell-restart, .shell-fs, .shell-more-btn {
+    padding: 4px 9px !important;
+    min-height: 40px;
+    font-size: 11.5px !important;
+  }
+  #arcade-quickbar { gap: 4px !important; }
+  #arcade-quickbar .qb-btn {
+    width: 36px !important;
+    height: 36px !important;
+    min-width: 36px !important;
+    min-height: 36px !important;
+    font-size: 14px !important;
+  }
+  /* 迷你标签可读下限：8~9px 的 HOLD/NEXT/提示语统一抬到 10.5px */
+  #game-root [class$="-label"], #game-root [class$="-hint"],
+  #game-root [class$="-tip"], #game-root [class$="-note"],
+  #game-root .help-text, #game-root .game-stats, #game-root .hint {
+    font-size: max(10.5px, .82em);
+  }
+}
+
+/* 超窄机（320/360）：再让 2px */
+@media (max-width: 380px) {
+  main#game-root {
+    margin: 6px 4px 10px !important;
+    padding: 10px 7px calc(12px + var(--nc-safe-b)) !important;
+    border-radius: 14px !important;
+  }
+  .shell-header { padding: 3px 6px !important; gap: 4px !important; }
+  .shell-title { font-size: 12.5px !important; }
+  .shell-back, .shell-more-btn { padding: 3px 7px !important; font-size: 11px !important; }
+  #arcade-quickbar .qb-btn {
+    width: 32px !important; height: 32px !important;
+    min-width: 32px !important; min-height: 32px !important;
+    font-size: 13px !important;
+  }
+}
+
+/* 横屏手机：把非游戏高度压到最低，游戏区最大化 */
+@media (max-height: 560px) and (orientation: landscape) {
+  main#game-root {
+    margin: 4px 8px 8px !important;
+    padding: 8px 12px 10px !important;
+    max-width: none !important;
+  }
+  .shell-header { padding: 2px 9px !important; gap: 6px !important; }
+  .shell-back, .shell-help, .shell-restart, .shell-fs, .shell-more-btn {
+    min-height: 34px; padding: 2px 8px !important; font-size: 11px !important;
+  }
+  #arcade-quickbar .qb-btn { width: 34px !important; height: 34px !important; }
+}
+
+/* 浮层与提示：避让刘海 / 底部横条 / 固定 Tab */
+@media (max-width: 768px) {
+  .tut-overlay, .search-overlay {
+    padding-top: calc(14px + var(--nc-safe-t)) !important;
+    padding-bottom: calc(14px + var(--nc-safe-b)) !important;
+  }
+  .tut-modal, .search-box {
+    max-height: calc(100svh - 110px);
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  #arcade-toast {
+    bottom: calc(78px + var(--nc-safe-b)) !important;
+  }
+  body[data-game-id] #arcade-toast {
+    bottom: calc(86px + var(--nc-tabbar-h) + var(--nc-safe-b)) !important;
+  }
+}
+
+/* 触屏设备：可点元素统一 40px 下限（快捷条自带 36px 规格，不参与） */
+@media (pointer: coarse) {
+  #game-root button, #game-root [role="button"], #game-root select {
+    min-height: 40px;
+  }
+}
+
+/* 53 页原先各写一遍的 .seo-h1 视觉隐藏规则，统一收归此处 */
+.seo-h1{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ---------- 键盘可达性：游戏内自定义按钮也必须有清晰焦点环 ----------
+   53 个游戏各写各的按钮类名，统一用「#game-root / 浮层内的可交互元素」兜底，
+   不依赖具体类名；outline 用纸感主色，明暗两态都可见。 */
+#game-root button:focus-visible,
+#game-root [role="button"]:focus-visible,
+#game-root a:focus-visible,
+#game-root input:focus-visible,
+#game-root select:focus-visible,
+.tut-overlay button:focus-visible,
+.game-overlay button:focus-visible,
+[class$="-overlay"] button:focus-visible {
+  outline: 2px solid var(--ui-ac, #7c5cff) !important;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px rgb(var(--nc-cyan-rgb) / .18);
+}
